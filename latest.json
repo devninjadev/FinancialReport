@@ -39,7 +39,7 @@
       "id": "rates",
       "label": "금리·신용",
       "headline": "미국 10년물이 5% 근처",
-      "detail": "당일 신용·단기 조달 지표는 미확인입니다.",
+      "detail": "",
       "refs": [
         "tv"
       ],
@@ -370,11 +370,14 @@
       "id": "us",
       "level": 3,
       "headline": "미국 · 개장 전 기술주 선물 경계",
-      "body": "미국 4대 지수선물이 개장가를 밑돌고 나스닥100 선물이 −1.68%로 가장 약합니다. VIX 21.53로 관심 기준 25 아래입니다. 미국 현물 시장 폭과 당일 신용·단기 조달 스트레스는 미확인입니다.",
+      "body": "미국 지수선물 네 종목이 세션 개장가를 밑돌았고 나스닥100(−1.68%)이 가장 약했습니다. VIX는 21.53입니다. 12/9 정규장 순상승 종목은 NYSE +524, 나스닥 +912였습니다. 12/8 하이일드 스프레드는 3.60%p, SOFR는 3.91%였습니다.",
       "time": "12/10 19:00 KST 기준 · 정규장 이전",
       "refs": [
         "cboe",
-        "tv"
+        "breadth_nyse",
+        "breadth_nasdaq",
+        "fred_hy",
+        "sofr_nyfed"
       ]
     }
   ],
@@ -449,6 +452,26 @@
       "name": "Bybit · EWJUSDT",
       "detail": "iShares MSCI Japan ETF 기초 계약",
       "url": "https://announcements.bybit.com/en/article/new-listing-ewjusdt-perpetual-contract-with-up-to-10x-leverage-blt925ebab81e503215/"
+    },
+    "breadth_nyse": {
+      "name": "TradingView · NYSE 등락 종목",
+      "detail": "USI:ADD · 상승 종목 수에서 하락 종목 수를 뺀 값",
+      "url": "https://www.tradingview.com/symbols/USI-ADD/"
+    },
+    "breadth_nasdaq": {
+      "name": "TradingView · 나스닥 등락 종목",
+      "detail": "USI:ADDQ · 상승 종목 수에서 하락 종목 수를 뺀 값",
+      "url": "https://www.tradingview.com/symbols/USI-ADDQ/"
+    },
+    "fred_hy": {
+      "name": "FRED · 미국 하이일드 스프레드",
+      "detail": "ICE BofA OAS · 일별 종가",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    "sofr_nyfed": {
+      "name": "뉴욕 연은 · SOFR",
+      "detail": "담보부 익일 자금 조달 금리 · 일별 공표",
+      "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
     }
   }
 }
