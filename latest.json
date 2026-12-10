@@ -4,7 +4,7 @@
       "id": "equity",
       "label": "주식",
       "headline": "아시아 현물과 미국 선물의 방향이 엇갈림",
-      "detail": "장중과 종가, 현물과 선물 등 서로 다른 관측을 별도 표시합니다.",
+      "detail": "",
       "refs": [
         "tv"
       ],
@@ -41,7 +41,9 @@
       "headline": "미국 10년물이 5% 근처",
       "detail": "",
       "refs": [
-        "tv"
+        "tv",
+        "fred_hy",
+        "sofr_nyfed"
       ],
       "quotes": [
         {
@@ -51,6 +53,22 @@
           "delta": "−0.4bp",
           "time": "19:00 · 15분 봉",
           "basis": "피드의 직전 기준값 대비"
+        },
+        {
+          "name": "미국 하이일드 OAS",
+          "symbol": "FRED:BAMLH0A0HYM2",
+          "value": "3.60%p",
+          "delta": "−3bp",
+          "time": "12/08 관측",
+          "basis": "12/07 대비"
+        },
+        {
+          "name": "SOFR",
+          "symbol": "FRED:SOFR",
+          "value": "3.91%",
+          "delta": "0bp",
+          "time": "12/08 관측",
+          "basis": "12/07 대비"
         }
       ]
     },
@@ -58,7 +76,7 @@
       "id": "fx",
       "label": "외환",
       "headline": "달러지수와 달러/원 상승",
-      "detail": "달러/원은 현지 종가가 아닌 FX 피드 시세입니다.",
+      "detail": "",
       "refs": [
         "tv"
       ],
@@ -85,7 +103,7 @@
       "id": "commodities",
       "label": "원자재",
       "headline": "금 약세와 원유 소폭 상승",
-      "detail": "금 현물과 WTI 선물은 다른 시장의 관측입니다.",
+      "detail": "",
       "refs": [
         "tv"
       ],
@@ -112,7 +130,7 @@
       "id": "crypto",
       "label": "암호자산",
       "headline": "비트코인 약세",
-      "detail": "코인베이스 현물. 주가지수 변동과 수익률 기준이 다릅니다.",
+      "detail": "",
       "refs": [
         "tv"
       ],
@@ -133,7 +151,7 @@
     "session": "europe_us",
     "sessionLabel": "유럽 장중 · 미국 프리마켓",
     "headline": "유럽 주요 지수와 미국 지수선물 동반 약세",
-    "lead": "유럽 현물과 미국 개장 전 선물이 모두 약세입니다. 유로스톡스 50은 전일 종가 대비 −0.53%, 나스닥100 선물은 세션 개장가 대비 −1.68%입니다. 두 수치의 비교 기준은 다르며, 미국 CPI 발표가 다음 변수입니다. 아시아 대체 시세는 별도 탭에 표시했으며, 지역별 관측 시각은 서로 다릅니다."
+    "lead": "연준의 추가 긴축 신호가 유럽 기술주와 미국 주가지수 선물에 부담을 준 것으로 보입니다."
   },
   "news": [
     {
@@ -173,18 +191,25 @@
     }
   ],
   "outlook": {
-    "title": "유럽의 동반 약세가 미국 현물로 이어질지 확인",
-    "lead": "유럽 현물과 미국 선물이 나란히 약해졌지만 현지 시장 폭과 신용 자료는 아직 충분하지 않습니다. 미국 CPI 발표와 정규장 개장 뒤 매도 범위를 확인할 차례입니다.",
+    "title": "경계는 유지, 시장 전반의 위험회피 판단은 보류",
+    "lead": "긴축 전망에 유럽과 미국이 함께 밀렸습니다. CPI 이후 미국 현물의 하락 종목이 늘고 신용 스프레드까지 벌어지면, 기술주 중심 조정에서 시장 전반의 위험회피로 판단을 바꿀 근거가 됩니다.",
     "focus": [
       {
         "label": "달러 × 금",
-        "title": "달러 상승, 금 하락",
-        "detail": "달러지수 +0.20%, 금 현물 −1.87%. 금은 이 시각 주식 약세를 상쇄하지 못했습니다."
+        "title": "추가 인상 전망에 달러 강세, 금 약세",
+        "detail": "연준의 추가 인상 신호가 달러를 지지했고, 고금리가 오래갈 수 있다는 전망은 이자가 없는 금의 매력을 낮췄습니다.",
+        "refs": [
+          "fx_cause",
+          "gold_cause"
+        ]
       },
       {
         "label": "암호자산",
-        "title": "BTC 낙폭 확대",
-        "detail": "Coinbase 현물 −5.29%. 비주식 대체 지표로 주식 현물과 구분합니다."
+        "title": "연준 인상 뒤 비트코인 반등 둔화",
+        "detail": "연준이 추가 긴축을 시사한 뒤 반등이 꺾였습니다. CPI 발표를 앞두고 위험자산 매수세가 약해진 영향으로 보입니다.",
+        "refs": [
+          "crypto_cause"
+        ]
       }
     ],
     "watch": [
@@ -198,7 +223,11 @@
         "title": "미국 주식 정규장 개장",
         "description": "현물 거래가 시작된 뒤 기술주 밖으로 매도가 확산되는지 확인."
       }
-    ]
+    ],
+    "us": {
+      "title": "CPI 이후 기술주 밖으로 매도가 번지는지 볼 때",
+      "lead": "개장 뒤 하락 종목이 늘고 다음 하이일드 스프레드도 벌어지면, 기술주 중심 조정에서 시장 전반의 위험회피로 판단을 바꿀 근거가 됩니다."
+    }
   },
   "regions": [
     {
@@ -207,7 +236,7 @@
       "english": "ASIA",
       "session": "현물 마감 · ETF 무기한 참고",
       "headline": "아시아 현물 마감, 한국·일본 대체 선물",
-      "analysis": "EWY·EWJ는 MSCI 계열 한국·일본 ETF 기반으로 코스피·닛케이225와 동일 지수가 아닙니다. 홍콩·상하이는 확인된 대체 계약이 없어 현지 종가를 함께 표시합니다.",
+      "analysis": "",
       "refs": [
         "bybit_ewy",
         "bybit_ewj",
@@ -258,7 +287,7 @@
       "english": "EUROPE",
       "session": "장중 · 일부 지연",
       "headline": "유럽 3대 관측 지수 약세",
-      "analysis": "유로스톡스50, DAX, FTSE100이 전일 종가보다 낮게 거래됐습니다.",
+      "analysis": "연준의 추가 인상 신호가 금리에 민감한 유럽 기술주에 부담을 준 것으로 보입니다.",
       "refs": [
         "eu",
         "tv"
@@ -299,9 +328,11 @@
       "english": "UNITED STATES",
       "session": "미국 프리마켓 · 지수선물",
       "headline": "미국 4대 선물 하락",
-      "analysis": "정규장 현물값이 아닌 같은 세션 개장가 대비 변화입니다.",
+      "analysis": "연준이 추가 인상을 시사한 가운데, CPI 발표를 앞둔 경계감이 기술주 선물에 부담을 준 것으로 보입니다.",
       "refs": [
-        "tv"
+        "tv",
+        "us_cause",
+        "cpi"
       ],
       "quotes": [
         {
@@ -359,7 +390,7 @@
       "id": "europe",
       "level": 3,
       "headline": "유럽 · 주요 지수 동반 약세",
-      "body": "유로스톡스50 −0.53%, DAX −0.38%, FTSE100 −0.31%. 기술주 약세에 이어 주요 지수 동반 하락을 확인했습니다. VSTOXX와 현지 신용·조달 최신치는 미확인입니다.",
+      "body": "기술주에서 시작된 약세가 유로스톡스50·DAX·FTSE100으로 퍼져 경계 수준입니다. 유럽 변동성과 신용의 동반 악화는 아직 판단하기 이릅니다.",
       "time": "12/10 19:00 KST 기준 · 일부 지연",
       "refs": [
         "eu",
@@ -369,8 +400,8 @@
     {
       "id": "us",
       "level": 3,
-      "headline": "미국 · 개장 전 기술주 선물 경계",
-      "body": "미국 지수선물 네 종목이 세션 개장가를 밑돌았고 나스닥100(−1.68%)이 가장 약했습니다. VIX는 21.53입니다. 12/9 정규장 순상승 종목은 NYSE +524, 나스닥 +912였습니다. 12/8 하이일드 스프레드는 3.60%p, SOFR는 3.91%였습니다.",
+      "headline": "미국 · 기술주 선물 경계, 신용 전이 판단은 이르다",
+      "body": "나스닥100 선물이 가장 약했지만 전일 현물에선 상승 종목이 더 많았습니다. 연준 결정 전인 12/8 하이일드 스프레드는 3bp 좁아졌고 SOFR는 보합이어서, 현재 관측된 기술주 약세를 신용 스트레스까지 확대해 볼 근거는 부족합니다.",
       "time": "12/10 19:00 KST 기준 · 정규장 이전",
       "refs": [
         "cboe",
@@ -472,6 +503,26 @@
       "name": "뉴욕 연은 · SOFR",
       "detail": "담보부 익일 자금 조달 금리 · 일별 공표",
       "url": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+    },
+    "fx_cause": {
+      "name": "Reuters · 달러",
+      "detail": "연준의 추가 긴축 신호 이후 달러 흐름",
+      "url": "https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056"
+    },
+    "gold_cause": {
+      "name": "Reuters · 금",
+      "detail": "고금리 장기화 전망과 금 약세",
+      "url": "https://www.reuters.com/markets/europe/gold-falls-3-week-high-markets-assess-fed-decision-2026-12-10/"
+    },
+    "crypto_cause": {
+      "name": "The Block · 비트코인",
+      "detail": "연준 인상 직후 비트코인·이더 반등 둔화",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+    },
+    "us_cause": {
+      "name": "Reuters · 미국 선물",
+      "detail": "연준 긴축 전망·미국 CPI 발표 대기",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-10/"
     }
   }
 }
