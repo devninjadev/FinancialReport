@@ -12,7 +12,7 @@ type Region = { id: RegionId; name: string; english: string; session: string; he
 type News = { tag: string; time: string; title: string; fact: string; why: string; refs: readonly string[]; scope?: RegionId | "global" }
 type Asset = { id: string; label: string; headline: string; detail: string; refs: readonly string[]; quotes: readonly Quote[] }
 type Outlook = { title: string; lead: string; focus: readonly { label: string; title: string; detail: string; refs?: readonly string[] }[]; watch: readonly { label: string; title: string; description: string }[]; us?: { title: string; lead: string } }
-type Meta = { asOf: string; session: RegionId | "europe_us" | "closed"; sessionLabel: string; headline: string; lead: string }
+type Meta = { asOf: string; updatedAt?: string; session: RegionId | "europe_us" | "closed"; sessionLabel: string; headline: string; lead: string }
 
 export type Board = {
   meta: Meta; signals: readonly Signal[]; risk: readonly RegionalRisk[]; regions: readonly Region[]
@@ -37,7 +37,8 @@ export function decodeBoard(values: Record<string, unknown>): Board | null {
   if (!object(meta) || !strings(meta,["asOf","sessionLabel","headline","lead"]) ||
     !(isId(meta.session) || meta.session==="europe_us" || meta.session==="closed") || typeof meta.asOf!=="string" ||
     !/(Z|[+-]\d\d:\d\d)$/.test(meta.asOf) || !Number.isFinite(Date.parse(meta.asOf)) ||
-    Date.parse(meta.asOf) > Date.now()+300_000) return null
+    Date.parse(meta.asOf) > Date.now()+300_000 ||
+    (meta.updatedAt!==undefined && (typeof meta.updatedAt!=="string" || !/(Z|[+-]\d\d:\d\d)$/.test(meta.updatedAt) || !Number.isFinite(Date.parse(meta.updatedAt)) || Date.parse(meta.updatedAt) > Date.now()+300_000))) return null
   if (!Array.isArray(signals) || signals.length!==4 || !list(signals,x=>strings(x,["name","value","delta","time"]))) return null
   if (!Array.isArray(risk) || risk.length!==3 || new Set(risk.map(x=>x?.id)).size!==3 ||
     !list(risk,x=>object(x)&&isId(x.id)&&strings(x,["headline","body","time"])&&links(x.refs)&&(x.level===null||(typeof x.level==="number"&&Number.isInteger(x.level)&&x.level>=1&&x.level<=5)))) return null
@@ -51,6 +52,14 @@ export function decodeBoard(values: Record<string, unknown>): Board | null {
     !list(outlook.watch,x=>strings(x,["label","title","description"]))) return null
   if (!object(sources)||!Object.entries(sources).every(([key,x])=>/^[a-zA-Z0-9_-]{1,48}$/.test(key)&&strings(x,["name","detail","url"])&&object(x)&&safeUrl(x.url))) return null
   return values as Board
+}
+
+// A retried data fetch can return a cached edit of the same observation.
+export function preferCurrentReport(previous: Board, incoming: Board) {
+  const diff = Date.parse(incoming.meta.asOf)-Date.parse(previous.meta.asOf)
+  if (diff!==0) return diff>0?incoming:previous
+  const revision = (b: Board) => Date.parse(b.meta.updatedAt ?? b.meta.asOf)
+  return revision(incoming)>=revision(previous)?incoming:previous
 }
 
 const kst = new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"})

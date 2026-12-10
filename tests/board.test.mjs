@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs"
 import assert from "node:assert/strict"
 import test from "node:test"
-import {decodeBoard, presentBoard} from "../src/board.ts"
+import {decodeBoard, presentBoard, preferCurrentReport} from "../src/board.ts"
 const seed = JSON.parse(readFileSync(new URL("../src/seed.json",import.meta.url),"utf-8"))
 
 test("seed remains safe and complete and has both genuine Asia substitutes",()=>{
@@ -36,4 +36,13 @@ test("US handoff shows the independently written conclusion, not the risk text",
   assert.equal(after.assets.find(x=>x.id==="equity").detail,"")
   assert.ok(after.outlook.focus[0].refs.every(k=>Object.hasOwn(after.sources,k)))
   assert.equal(decodeBoard({...seed,outlook:{...seed.outlook,us:{title:"missing lead"}}}),null)
+})
+
+test("a cached payload cannot overwrite a newer editorial revision at the same observation time",()=>{
+  const {updatedAt,...olderMeta} = seed.meta
+  const cached = {...seed,meta:{...olderMeta,headline:"Older cached copy"}}
+  assert.equal(preferCurrentReport(seed,cached),seed)
+  assert.equal(preferCurrentReport(cached,seed),seed)
+  const later={...cached,meta:{...cached.meta,asOf:"2026-12-10T19:45:00+09:00"}}
+  assert.equal(preferCurrentReport(seed,later),later)
 })

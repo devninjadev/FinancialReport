@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
-import { decodeBoard, presentBoard, type Board } from "./board"
+import { decodeBoard, presentBoard, preferCurrentReport, type Board } from "./board"
 import seed from "./seed.json"
 
-const endpoint = "https://raw.githubusercontent.com/devninjadev/FinancialReport/market-data/latest.json"
+const endpoint = "https://raw.githubusercontent.com/devninjadev/FinancialReport/refs/heads/market-data/latest.json"
 const checked = decodeBoard(seed)
 if (!checked) throw new Error("Invalid bundled market snapshot")
 const initial: Board = checked
@@ -30,7 +30,7 @@ export function useBoard() {
         const data = decodeBoard(value)
         if (!data) throw Error("Invalid snapshot")
         if (canceled) return
-        setBoard(previous=>Date.parse(data.meta.asOf)>=Date.parse(previous.meta.asOf)?data:previous)
+        setBoard(previous=>preferCurrentReport(previous,data))
         setLoaded(true)
         setStatus("success")
       } catch {
