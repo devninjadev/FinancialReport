@@ -126,7 +126,7 @@ function App() {
         <div className="cold-art" aria-hidden="true"/>
         <div className="feature-inner">
           <h2>{meta.headline}</h2>
-          <p>{meta.lead}</p>
+          {meta.lead.trim() && <p>{meta.lead}</p>}
         </div>
       </div>
       {(!loaded||stale) && <p className="feed-note" role="status">{!loaded?(status==="loading"?"시황 데이터를 불러오는 중 · 초기 스냅샷 표시":"갱신 데이터를 읽지 못해 저장된 스냅샷을 표시합니다."):"새 스냅샷 대기 중 · 마지막 확인값을 표시합니다."}</p>}
@@ -137,7 +137,7 @@ function App() {
     </header>
 
     <nav className="nav" aria-label="보고서 바로가기">
-      {nav.map(([id,label])=><button type="button" key={id} onClick={()=>visit(id)}>{label}</button>)}
+      {nav.filter(([id])=>id!=="cross"||board.outlook.focus.length>0).map(([id,label])=><button type="button" key={id} onClick={()=>visit(id)}>{label}</button>)}
     </nav>
 
     <div className="body">
@@ -166,8 +166,8 @@ function App() {
           </button>)}
         </div>
         <article className="analysis-card" aria-live="polite">
-          <div className="meta"><span className="tag">{activeRegion.session}</span><span>각 지표의 비교 기준은 아래 표 참조</span></div>
-          <h3>{activeRegion.headline}</h3><p>{activeRegion.analysis}</p>
+          <div className="meta"><span className="tag">{activeRegion.session}</span></div>
+          <h3>{activeRegion.headline}</h3>{activeRegion.analysis.trim() && activeRegion.analysis.trim()!==meta.lead.trim() && <p>{activeRegion.analysis}</p>}
           <QuoteList quotes={activeRegion.quotes}/><References items={activeRegion.refs} sources={sources}/>
         </article>
       </Section>
@@ -177,21 +177,21 @@ function App() {
           {board.assets.map(a=><button key={a.id} type="button" aria-pressed={activeAsset.id===a.id} onClick={()=>setAsset(a.id)}>{a.label}</button>)}
         </div>
         <article className="analysis-card" aria-live="polite">
-          <h3>{activeAsset.headline}</h3><p>{activeAsset.detail}</p>
+          <h3>{activeAsset.headline}</h3>{activeAsset.detail.trim() && <p>{activeAsset.detail}</p>}
           <QuoteList quotes={activeAsset.quotes}/><References items={activeAsset.refs} sources={sources}/>
         </article>
       </Section>
 
-      <Section id="cross" n="05" label="NON-EQUITY FOCUS" title="주식 밖에서 볼 신호">
+      {board.outlook.focus.length>0 && <Section id="cross" n="05" label="NON-EQUITY FOCUS" title="주식 밖에서 볼 신호">
         <div className="focus-grid">{board.outlook.focus.map(x=>
-          <article className="focus-card" key={x.title}><span className="tag">{x.label}</span><h3>{x.title}</h3><p>{x.detail}</p></article>
+          <article className="focus-card" key={x.title}><span className="tag">{x.label}</span><h3>{x.title}</h3>{x.detail.trim()&&<p>{x.detail}</p>}{x.refs?.length ? <References items={x.refs} sources={sources}/> : null}</article>
         )}</div>
-      </Section>
+      </Section>}
 
       <Section id="conclusion" n="06" label="THE TAKEAWAY" title="결론 및 다음 체크포인트">
         <div className="takeaway"><div className="takeaway-kicker">DESK VIEW <span>·</span> {time}</div>
           <h3>{board.outlook.title}</h3>
-          <p>{board.outlook.lead}</p>
+          {board.outlook.lead.trim() && <p>{board.outlook.lead}</p>}
           <ol>{board.outlook.watch.map(x=><li key={x.title}><small>{x.label}</small><strong>{x.title}</strong><span>{x.description}</span></li>)}</ol>
         </div>
       </Section>

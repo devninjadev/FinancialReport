@@ -11,7 +11,7 @@ export type RegionalRisk = {
 type Region = { id: RegionId; name: string; english: string; session: string; headline: string; analysis: string; refs: readonly string[]; quotes: readonly Quote[] }
 type News = { tag: string; time: string; title: string; fact: string; why: string; refs: readonly string[]; scope?: RegionId | "global" }
 type Asset = { id: string; label: string; headline: string; detail: string; refs: readonly string[]; quotes: readonly Quote[] }
-type Outlook = { title: string; lead: string; focus: readonly { label: string; title: string; detail: string }[]; watch: readonly { label: string; title: string; description: string }[] }
+type Outlook = { title: string; lead: string; focus: readonly { label: string; title: string; detail: string; refs?: readonly string[] }[]; watch: readonly { label: string; title: string; description: string }[]; us?: { title: string; lead: string } }
 type Meta = { asOf: string; session: RegionId | "europe_us" | "closed"; sessionLabel: string; headline: string; lead: string }
 
 export type Board = {
@@ -46,7 +46,8 @@ export function decodeBoard(values: Record<string, unknown>): Board | null {
   if (!list(news,x=>object(x)&&strings(x,["tag","time","title","fact","why"])&&links(x.refs))) return null
   if (!Array.isArray(assets)||assets.length===0|| !list(assets,x=>object(x)&&strings(x,["id","label","headline","detail"])&&links(x.refs)&&rows(x.quotes))) return null
   if (!object(outlook)||!strings(outlook,["title","lead"])||
-    !list(outlook.focus,x=>strings(x,["label","title","detail"]))||
+    !list(outlook.focus,x=>strings(x,["label","title","detail"])&&object(x)&&(x.refs===undefined||links(x.refs)))||
+    (outlook.us!==undefined&&!strings(outlook.us,["title","lead"]))||
     !list(outlook.watch,x=>strings(x,["label","title","description"]))) return null
   if (!object(sources)||!Object.entries(sources).every(([key,x])=>/^[a-zA-Z0-9_-]{1,48}$/.test(key)&&strings(x,["name","detail","url"])&&object(x)&&safeUrl(x.url))) return null
   return values as Board
@@ -68,6 +69,7 @@ export function presentBoard(board: Board, now: number): Board {
   const us = board.regions.find(x=>x.id==="us")
   const risk = board.risk.find(x=>x.id==="us")
   if (!us || !risk) return board
+  const conclusion = board.outlook.us ?? {title:"미국 시장 체크포인트",lead:""}
   const signals: Signal[] = us.quotes.slice(0,4).map(x=>({
     name:x.name,value:x.value,delta:x.delta,
     time:x.time.replace(/^(\d{2}:\d{2})(?! KST)/,"$1 KST")+(x.basis?" · "+x.basis:"")
@@ -77,7 +79,7 @@ export function presentBoard(board: Board, now: number): Board {
     ...board,signals,
     meta:{...board.meta,session:"us",sessionLabel:us.session,headline:us.headline,lead:us.analysis},
     news:board.news.filter(x=>x.scope==="us"),
-    assets:board.assets.map(x=>x.id==="equity"?{...x,headline:us.headline,detail:us.analysis,quotes:us.quotes,refs:us.refs}:x),
-    outlook:{...board.outlook,title:risk.headline,lead:risk.body},
+    assets:board.assets.map(x=>x.id==="equity"?{...x,headline:us.headline,detail:"",quotes:us.quotes,refs:us.refs}:x),
+    outlook:{...board.outlook,...conclusion},
   }
 }

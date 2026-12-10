@@ -27,3 +27,13 @@ test("closed market stays closed and malformed output is rejected",()=>{
   assert.equal(decodeBoard({...seed,signals:seed.signals.slice(1)}),null)
   assert.equal(decodeBoard({...seed,sources:{unsafe:{name:"unsafe",detail:"",url:"javascript:alert(1)"}}}),null)
 })
+
+test("US handoff shows the independently written conclusion, not the risk text",()=>{
+  const after=presentBoard(seed,Date.parse("2026-12-10T20:01:00+09:00"))
+  assert.equal(after.outlook.title,seed.outlook.us.title)
+  assert.equal(after.outlook.lead,seed.outlook.us.lead)
+  assert.notEqual(after.outlook.lead,seed.risk.find(x=>x.id==="us").body)
+  assert.equal(after.assets.find(x=>x.id==="equity").detail,"")
+  assert.ok(after.outlook.focus[0].refs.every(k=>Object.hasOwn(after.sources,k)))
+  assert.equal(decodeBoard({...seed,outlook:{...seed.outlook,us:{title:"missing lead"}}}),null)
+})
