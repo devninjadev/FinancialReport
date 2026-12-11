@@ -20,6 +20,9 @@ export type Board = {
 }
 const object = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v)
 const strings = (value: unknown, fields: readonly string[]) => object(value) && fields.every(k => typeof value[k] === "string")
+const nonBlank = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0
+const hasConclusion = (v: unknown): v is { title: string; lead: string } =>
+  object(v) && nonBlank(v.title) && nonBlank(v.lead)
 const isId = (x: unknown): x is RegionId => typeof x === "string" && regionIds.includes(x as RegionId)
 const list = (v: unknown, predicate: (x: unknown) => boolean) => Array.isArray(v) && v.every(predicate)
 const links = (v: unknown) => list(v, x=>typeof x==="string")
@@ -54,6 +57,15 @@ export function decodeBoard(values: Record<string, unknown>): Board | null {
   return values as Board
 }
 
+// Use after decodeBoard and before writing a new snapshot, not on live reads.
+export function outlookPublishError(board: Board): string | null {
+  if (!hasConclusion(board.outlook)) return "outlook.title and outlook.lead are required"
+  if (board.meta.session === "europe_us" && !hasConclusion(board.outlook.us)) {
+    return "outlook.us.title and outlook.us.lead are required for europe_us"
+  }
+  return null
+}
+
 // A retried data fetch can return a cached edit of the same observation.
 export function preferCurrentReport(previous: Board, incoming: Board) {
   const diff = Date.parse(incoming.meta.asOf)-Date.parse(previous.meta.asOf)
@@ -78,7 +90,10 @@ export function presentBoard(board: Board, now: number): Board {
   const us = board.regions.find(x=>x.id==="us")
   const risk = board.risk.find(x=>x.id==="us")
   if (!us || !risk) return board
-  const conclusion = board.outlook.us ?? {title:"미국 시장 체크포인트",lead:""}
+  const conclusion = hasConclusion(board.outlook.us) ? board.outlook.us : {
+    title: "미국 전용 결론 미제공",
+    lead: "이 합동판에는 미국 전용 결론이 없습니다. 미국 시세와 위험 카드는 확인할 수 있습니다.",
+  }
   const signals: Signal[] = us.quotes.slice(0,4).map(x=>({
     name:x.name,value:x.value,delta:x.delta,
     time:x.time.replace(/^(\d{2}:\d{2})(?! KST)/,"$1 KST")+(x.basis?" · "+x.basis:"")
