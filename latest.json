@@ -1,79 +1,78 @@
 {
   "meta": {
-    "asOf": "2026-12-12T05:15:00+09:00",
-    "session": "us",
-    "sessionLabel": "미국 정규장 후반",
-    "headline": "미국 기술주 반등 지속, 다우는 약세 전환",
+    "asOf": "2026-12-12T07:15:00+09:00",
+    "session": "closed",
+    "sessionLabel": "주말 · 토큰화 무기한 선물",
+    "headline": "주말 거래 전환, 주요 ETF 무기한 소폭 하락",
     "lead": ""
   },
   "signals": [
     {
-      "name": "나스닥100",
-      "value": "26,320.16 pt",
-      "delta": "+1.31%",
-      "time": "12/12 04:59 KST · MetaCap"
+      "name": "SPY ETF 무기한",
+      "value": "707.81 USDT",
+      "delta": "−0.21%",
+      "time": "12/12 07:15 KST · Binance · 15분 완료 봉 · 동일 계약 3시간 대비"
     },
     {
-      "name": "S&P 500",
-      "value": "7,072.14 pt",
-      "delta": "+0.36%",
-      "time": "12/12 05:06 KST · IsTheDow · 지연 가능"
+      "name": "QQQ ETF 무기한",
+      "value": "641.86 USDT",
+      "delta": "−0.19%",
+      "time": "12/12 07:15 KST · Binance · 15분 완료 봉 · 동일 계약 3시간 대비"
     },
     {
-      "name": "VIX",
-      "value": "24.00",
-      "delta": "−2.23pt",
-      "time": "12/12 05:06 KST · IsTheDow · 지연 가능"
+      "name": "EWY 한국 ETF 무기한",
+      "value": "142.87 USDT",
+      "delta": "−0.09%",
+      "time": "12/12 07:15 KST · Binance · 15분 완료 봉 · 동일 계약 3시간 대비"
     },
     {
-      "name": "미국 10년물",
-      "value": "4.883%",
-      "delta": "−4.6bp",
-      "time": "12/12 05:06 KST · IsTheDow · 지연 가능"
+      "name": "EWJ 일본 ETF 무기한",
+      "value": "87.28 USDT",
+      "delta": "−0.21%",
+      "time": "12/12 07:15 KST · Binance · 15분 완료 봉 · 동일 계약 3시간 대비"
     }
   ],
   "risk": [
     {
       "id": "asia",
       "level": 4,
-      "headline": "아시아 · 현물 마감 기준 위험 높음",
-      "body": "코스피는 하락 종목이 상승 종목보다 6배 이상 많았고, 닛케이225도 225개 중 207개가 내리면서 현지 변동성이 커졌습니다.",
+      "headline": "아시아 · 금요일 현물 기준 위험 높음",
+      "body": "한국·일본에서 하락 종목이 압도적으로 많았고 닛케이 변동성도 상승했습니다.",
       "time": "12/11 아시아 현물 마감",
       "refs": [
         "kospi",
         "kr_breadth",
         "nikk_close",
         "jpvi",
-        "hk_close",
         "hk_rthk"
       ]
     },
     {
       "id": "europe",
       "level": 3,
-      "headline": "유럽 · 주식 약세로 경계",
-      "body": "유로스톡스50과 DAX가 하락 마감했고 VSTOXX 12월물은 01:00 KST에 전일보다 높았습니다. 독일 장기금리 하락은 반대 신호였습니다.",
-      "time": "12/12 유럽 현물 마감",
+      "headline": "유럽 · 금요일 현물 기준 경계",
+      "body": "유로존·독일·영국 대표 지수가 하락 마감했습니다. 은행주와 에너지주가 약했고, 독일 장기금리 하락은 반대 신호였습니다.",
+      "time": "12/12 유럽 현물 마감 · 독일 금리 03:15 KST 관측",
       "refs": [
         "euro_official",
         "sx_close",
         "dax",
-        "eurvol",
+        "ftse_cls",
         "bund"
       ]
     },
     {
       "id": "us",
-      "level": null,
-      "headline": "미국 · 기술주 반등, 시장 전체 위험 완화는 잠정",
-      "body": "04:45 KST 보도에서는 양 거래소 모두 상승 종목이 우세했습니다. 이후 공개 시세에서 다우는 하락했고 VIX는 24였습니다. 12/10 하이일드 OAS 3.76%p, SOFR 4.15%.",
-      "time": "12/12 05:06 KST 공개 시세 기준 · 미국 정규장",
+      "level": 3,
+      "headline": "미국 · 금요일 반등에도 경계",
+      "body": "S&P 500은 올랐지만 NYSE는 하락 종목이 더 많았고, 나스닥은 상승 종목이 142개 더 많았습니다. VIX는 05:06 KST 24.00. 12/10 하이일드 OAS 3.76%p, SOFR 4.15%.",
+      "time": "12/12 06:00 KST 미국 현물 마감",
       "refs": [
-        "us_mkt_1506",
-        "ibd_afternoon",
-        "cboe",
+        "ap_cls",
+        "rt_cls",
         "fred_hy",
-        "sofr_ny"
+        "sofr_ny",
+        "us_mkt_1506"
       ]
     }
   ],
@@ -82,37 +81,33 @@
       "id": "asia",
       "name": "아시아",
       "english": "ASIA",
-      "session": "현물 마감 · 무기한·싱가포르 야간 선물",
-      "headline": "한국·일본·홍콩 현물 하락 마감",
+      "session": "현물 휴장 · ETF 무기한 별도 관찰",
+      "headline": "한국·일본 ETF 무기한 체결 확인",
       "analysis": "",
       "refs": [
-        "bybit_ewy",
-        "hkex_fut",
-        "sgx",
-        "ap_asia",
-        "nikk_close",
-        "bybit_ewy_tv",
+        "bn_etf",
+        "bn_k",
         "hk_close",
         "hk_rthk"
       ],
       "quotes": [
         {
-          "name": "한국 EWY 무기한",
-          "symbol": "BYBIT:EWYUSDT.P",
-          "value": "142.91 USDT",
-          "delta": "+0.70%",
-          "time": "12/12 03:15 KST · Bybit · 15분 완료 봉 · 이전 관측",
-          "basis": "동일 상품 3시간 전 완료 봉 대비 · iShares MSCI South Korea ETF",
+          "name": "EWY 한국 ETF 무기한",
+          "symbol": "BINANCE:EWYUSDT.P",
+          "value": "142.87 USDT",
+          "delta": "−0.09%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
-          "name": "닛케이225",
-          "symbol": "TVC:NI225",
-          "value": "57,564.61",
-          "delta": "−3.76%",
-          "time": "12/11 15:30 KST · Nikkei 공식 종가",
-          "basis": "전 거래일 종가 대비",
-          "kind": "close"
+          "name": "EWJ 일본 ETF 무기한",
+          "symbol": "BINANCE:EWJUSDT.P",
+          "value": "87.28 USDT",
+          "delta": "−0.21%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares MSCI Japan ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
           "name": "항셍지수",
@@ -122,15 +117,6 @@
           "time": "12/11 홍콩 현물 종가 · HKEX 17:29 KST 갱신",
           "basis": "전 거래일 종가 대비",
           "kind": "close"
-        },
-        {
-          "name": "FTSE 중국 A50 선물",
-          "symbol": "SGX:CN1!",
-          "value": "12,726 pt",
-          "delta": "+0.53%",
-          "time": "12/12 03:00 KST · SGX · 15분 완료 봉 · 10분 지연 · 이전 관측",
-          "basis": "12/11 17:45 KST 동일 세션 개장가 대비 · FTSE China A50 지수 · 야간 세션",
-          "kind": "futures"
         }
       ]
     },
@@ -138,18 +124,16 @@
       "id": "europe",
       "name": "유럽",
       "english": "EUROPE",
-      "session": "유럽 현물 마감 · 영국 정규 선물",
-      "headline": "유로스톡스50·독일 DAX 하락 마감",
+      "session": "현물·주요 정규 선물 마감",
+      "headline": "유로존·독일·영국 현물 약세 마감",
       "analysis": "",
       "refs": [
         "euro_official",
+        "sx_close",
         "dax",
         "xetra",
-        "ice_ftse",
-        "ice_ftse_tv",
         "ftse_hours",
-        "europe_mid",
-        "sx_close"
+        "ftse_cls"
       ],
       "quotes": [
         {
@@ -171,13 +155,13 @@
           "kind": "close"
         },
         {
-          "name": "FTSE 100 선물",
-          "symbol": "ICEEUR:Z1!",
-          "value": "10,791.00 pt",
-          "delta": "+0.49%",
-          "time": "12/12 03:00 KST · ICE Futures Europe · 15분 완료 봉 · 15분 지연 · 이전 관측",
-          "basis": "동일 상품 3시간 전 완료 봉 대비 · FTSE 100 지수 · 연속선물",
-          "kind": "futures"
+          "name": "영국 FTSE 100",
+          "symbol": "TVC:UKX",
+          "value": "10,790.92 pt",
+          "delta": "−0.79%",
+          "time": "12/12 01:30 KST · 런던 정규장 종가",
+          "basis": "전 거래일 종가 대비",
+          "kind": "close"
         }
       ]
     },
@@ -185,66 +169,68 @@
       "id": "us",
       "name": "미국",
       "english": "UNITED STATES",
-      "session": "미국 정규장 · 12/11 동부시간",
-      "headline": "기술주 우세 · 다우 장중 약세 전환",
+      "session": "현물·CME 지수선물 마감",
+      "headline": "SPY·QQQ·IWM ETF 무기한 체결 확인",
       "analysis": "",
       "refs": [
-        "us_mkt_1506",
-        "us_ndx_1459",
+        "bn_etf",
+        "bn_iwm",
+        "bn_k",
+        "ap_cls",
         "nyse",
-        "nasdaq_hours"
+        "nasdaq_hours",
+        "cme_hours"
       ],
       "quotes": [
         {
-          "name": "S&P 500",
-          "symbol": "SP:SPX",
-          "value": "7,072.14 pt",
-          "delta": "+0.36%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
-          "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "name": "SPY ETF 무기한",
+          "symbol": "BINANCE:SPYUSDT.P",
+          "value": "707.81 USDT",
+          "delta": "−0.21%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "SPDR S&P 500 ETF Trust · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
-          "name": "나스닥100",
-          "symbol": "NASDAQ:NDX",
-          "value": "26,320.16 pt",
-          "delta": "+1.31%",
-          "time": "12/12 04:59 KST · MetaCap",
-          "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "name": "QQQ ETF 무기한",
+          "symbol": "BINANCE:QQQUSDT.P",
+          "value": "641.86 USDT",
+          "delta": "−0.19%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "Invesco QQQ ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
+        },
+        {
+          "name": "IWM ETF 무기한",
+          "symbol": "BINANCE:IWMUSDT.P",
+          "value": "263.97 USDT",
+          "delta": "−0.36%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares Russell 2000 ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
           "name": "다우존스 산업평균",
           "symbol": "DJ:DJI",
-          "value": "49,090.64 pt",
-          "delta": "−0.12%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
+          "value": "48,993.88 pt",
+          "delta": "−0.31%",
+          "time": "12/12 06:00 KST · 미국 정규장 종가",
           "basis": "전 거래일 종가 대비",
-          "kind": "cash"
-        },
-        {
-          "name": "러셀2000",
-          "symbol": "TVC:RUT",
-          "value": "2,653.32 pt",
-          "delta": "+0.01%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
-          "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "kind": "close"
         }
       ]
     }
   ],
   "news": [
     {
-      "tag": "미국 금융안정",
-      "time": "12/12 04:15 KST · 연설 일정",
-      "title": "연준 쿡 이사, AI 인프라의 복잡한 자금조달 구조에 주목",
-      "fact": "쿡 이사는 연준 금융안정보고서가 AI 투자 확대에 수반되는 복잡한 자금조달 구조와 레버리지도 살폈다고 설명했습니다.",
-      "why": "기업 자산 가격이 하락할 때 차입과 자금조달 제약이 충격을 키울 수 있어, 기술주 반등과 신용시장 안정은 따로 확인할 필요가 있습니다.",
+      "tag": "미국 금요일 마감",
+      "time": "12/12 06:00 KST",
+      "title": "반도체는 반등했지만 뉴욕증권거래소 시장 폭은 약화",
+      "fact": "필라델피아 반도체지수는 상승했고 에너지주는 약세를 보였습니다. S&P 500은 올랐지만 다우와 러셀2000은 내렸습니다.",
+      "why": "기술주가 주도한 반등과 주식시장 전체의 회복을 구분할 필요가 있습니다.",
       "refs": [
-        "fed_cook",
-        "fed_cal",
-        "fed_stability"
+        "rt_cls",
+        "ap_cls"
       ],
       "scope": "us"
     }
@@ -253,145 +239,121 @@
     {
       "id": "equity",
       "label": "주식",
-      "headline": "미국 기술주 강세 · 다우는 약세",
+      "headline": "미국 금요일 기술주 반등 · 시장 폭 혼조",
       "detail": "",
       "refs": [
-        "us_mkt_1506",
-        "us_ndx_1459",
-        "ibd_afternoon",
-        "breadth_nyse",
-        "breadth_nasdaq",
-        "euro_official",
-        "sx_close",
-        "dax",
-        "ice_ftse_tv",
-        "kospi",
-        "nikk_close"
+        "ap_cls",
+        "rt_cls",
+        "bn_etf",
+        "bn_iwm",
+        "bn_k"
       ],
       "quotes": [
         {
           "name": "S&P 500",
           "symbol": "SP:SPX",
-          "value": "7,072.14 pt",
-          "delta": "+0.36%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
+          "value": "7,066.17 pt",
+          "delta": "+0.28%",
+          "time": "12/12 06:00 KST · 미국 정규장 종가",
           "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "kind": "close"
         },
         {
-          "name": "나스닥100",
-          "symbol": "NASDAQ:NDX",
-          "value": "26,320.16 pt",
-          "delta": "+1.31%",
-          "time": "12/12 04:59 KST · MetaCap",
+          "name": "나스닥종합",
+          "symbol": "NASDAQ:IXIC",
+          "value": "23,587.96 pt",
+          "delta": "+1.09%",
+          "time": "12/12 06:00 KST · 미국 정규장 종가",
           "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "kind": "close"
         },
         {
           "name": "다우존스 산업평균",
           "symbol": "DJ:DJI",
-          "value": "49,090.64 pt",
-          "delta": "−0.12%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
+          "value": "48,993.88 pt",
+          "delta": "−0.31%",
+          "time": "12/12 06:00 KST · 미국 정규장 종가",
           "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "kind": "close"
         },
         {
           "name": "러셀2000",
           "symbol": "TVC:RUT",
-          "value": "2,653.32 pt",
-          "delta": "+0.01%",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
+          "value": "2,646.16 pt",
+          "delta": "−0.26%",
+          "time": "12/12 06:00 KST · 미국 정규장 종가",
           "basis": "전 거래일 종가 대비",
-          "kind": "cash"
+          "kind": "close"
         },
         {
-          "name": "NYSE 상승 대 하락 종목",
-          "symbol": "NYSE A/D ratio",
-          "value": "약 4:3",
+          "name": "NYSE 하락 대 상승 종목",
+          "symbol": "NYSE D/A ratio",
+          "value": "약 1.05:1",
           "delta": "",
-          "time": "12/12 04:45 KST · IBD 보도 시각",
-          "basis": "상승 종목 : 하락 종목 · 보도 근사치",
-          "kind": "cash"
-        },
-        {
-          "name": "나스닥 상승 대 하락 종목",
-          "symbol": "Nasdaq A/D ratio",
-          "value": "약 7:6",
-          "delta": "",
-          "time": "12/12 04:45 KST · IBD 보도 시각",
-          "basis": "상승 종목 : 하락 종목 · 보도 근사치",
-          "kind": "cash"
-        },
-        {
-          "name": "NYSE 순상승 종목",
-          "symbol": "USI:ADD",
-          "value": "+319",
-          "delta": "",
-          "time": "12/12 01:15 KST · NYSE · 15분 완료 봉 · 이전 관측",
-          "basis": "상승 종목 수 − 하락 종목 수",
-          "kind": "cash"
+          "time": "12/12 06:00 KST · Reuters 마감 집계",
+          "basis": "하락 종목 : 상승 종목",
+          "kind": "close"
         },
         {
           "name": "나스닥 순상승 종목",
-          "symbol": "USI:ADDQ",
-          "value": "+776",
+          "symbol": "Nasdaq net advances",
+          "value": "+142",
           "delta": "",
-          "time": "12/12 03:15 KST · 나스닥 · 15분 완료 봉 · 이전 관측",
-          "basis": "상승 종목 수 − 하락 종목 수",
-          "kind": "cash"
-        },
-        {
-          "name": "유로스톡스50",
-          "symbol": "TVC:SX5E",
-          "value": "6,075.43 pt",
-          "delta": "−0.74%",
-          "time": "12/12 02:00 KST · STOXX 정규 산출 종료",
-          "basis": "전 거래일 종가 대비",
+          "time": "12/12 06:00 KST · Reuters 마감 집계",
+          "basis": "2,517개 상승 − 2,375개 하락",
           "kind": "close"
         },
         {
-          "name": "독일 DAX",
-          "symbol": "XETR:DAX",
-          "value": "25,315.60 pt",
-          "delta": "−1.13%",
-          "time": "12/12 01:30 KST · Xetra 정규장 종가",
-          "basis": "12/10 종가 대비",
-          "kind": "close"
+          "name": "SPY ETF 무기한",
+          "symbol": "BINANCE:SPYUSDT.P",
+          "value": "707.81 USDT",
+          "delta": "−0.21%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "SPDR S&P 500 ETF Trust · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
-          "name": "FTSE 100 선물",
-          "symbol": "ICEEUR:Z1!",
-          "value": "10,791.00 pt",
-          "delta": "+0.49%",
-          "time": "12/12 03:00 KST · ICE Futures Europe · 15분 완료 봉 · 15분 지연 · 이전 관측",
-          "basis": "동일 상품 3시간 전 완료 봉 대비 · FTSE 100 지수 · 연속선물",
-          "kind": "futures"
+          "name": "QQQ ETF 무기한",
+          "symbol": "BINANCE:QQQUSDT.P",
+          "value": "641.86 USDT",
+          "delta": "−0.19%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "Invesco QQQ ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
-          "name": "코스피",
-          "symbol": "KRX:KOSPI",
-          "value": "5,064.32",
-          "delta": "−5.36%",
-          "time": "12/11 15:30 KST · KRX 종가",
-          "basis": "전 거래일 종가 대비",
-          "kind": "close"
+          "name": "IWM ETF 무기한",
+          "symbol": "BINANCE:IWMUSDT.P",
+          "value": "263.97 USDT",
+          "delta": "−0.36%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares Russell 2000 ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
-          "name": "닛케이225",
-          "symbol": "TVC:NI225",
-          "value": "57,564.61",
-          "delta": "−3.76%",
-          "time": "12/11 15:30 KST · Nikkei 공식 종가",
-          "basis": "전 거래일 종가 대비",
-          "kind": "close"
+          "name": "EWY 한국 ETF 무기한",
+          "symbol": "BINANCE:EWYUSDT.P",
+          "value": "142.87 USDT",
+          "delta": "−0.09%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
+        },
+        {
+          "name": "EWJ 일본 ETF 무기한",
+          "symbol": "BINANCE:EWJUSDT.P",
+          "value": "87.28 USDT",
+          "delta": "−0.21%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "iShares MSCI Japan ETF · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         }
       ]
     },
     {
       "id": "rates",
       "label": "금리·신용",
-      "headline": "미국 장기금리 하락 · 12/10 신용 스프레드 확대",
+      "headline": "미 국채 10년물 4.882% · 신용은 12/10 관측",
       "detail": "SOFR 상승 폭은 연준이 지급준비금 이자율을 올린 폭과 거의 같았습니다. 두 금리의 차이가 벌어지지 않아 이번 SOFR 상승만으로 단기 조달 스트레스가 커졌다고 보기는 어렵습니다.",
       "refs": [
         "us10",
@@ -403,25 +365,26 @@
         "sofr_ny",
         "fed_iorb",
         "iorb_fred",
-        "us_mkt_1506"
+        "us_mkt_1506",
+        "ust_cls"
       ],
       "quotes": [
         {
           "name": "미국 10년물",
-          "symbol": "TVC:US10Y",
-          "value": "4.883%",
-          "delta": "−4.6bp",
-          "time": "12/12 05:06 KST · IsTheDow · 지연 가능",
-          "basis": "전 거래일 종가 대비",
+          "symbol": "US10Y",
+          "value": "4.882%",
+          "delta": "",
+          "time": "12/12 06:40 KST · WSJ 보도",
+          "basis": "12/11 미국장 마감 무렵 수익률",
           "kind": "cash"
         },
         {
           "name": "미국 2년물",
-          "symbol": "TVC:US02Y",
-          "value": "4.708%",
-          "delta": "−4.9bp",
-          "time": "12/12 01:15 KST · 15분 완료 봉 · 이전 관측",
-          "basis": "12/10 종가 대비",
+          "symbol": "US02Y",
+          "value": "4.755%",
+          "delta": "",
+          "time": "12/12 06:40 KST · WSJ 보도",
+          "basis": "12/11 미국장 마감 무렵 수익률",
           "kind": "cash"
         },
         {
@@ -463,7 +426,7 @@
     {
       "id": "fx",
       "label": "외환",
-      "headline": "달러·원화 시세는 이전 관측",
+      "headline": "달러지수·달러/원은 금요일 관측",
       "detail": "",
       "refs": [
         "dxy",
@@ -493,70 +456,70 @@
     {
       "id": "commodities",
       "label": "원자재",
-      "headline": "금 현물 반등 · WTI 약세",
-      "detail": "달러와 미 국채금리가 하락하면서 금의 보유 기회비용과 비달러권 투자자의 매입 부담이 낮아졌다는 해석이 나왔습니다.",
+      "headline": "금·WTI 연계 무기한 거래",
+      "detail": "",
       "refs": [
-        "gold",
-        "wti",
-        "ibd_afternoon",
-        "reuters_gold"
+        "bn_au",
+        "bn_cl",
+        "bn_k"
       ],
       "quotes": [
         {
-          "name": "금 현물",
-          "symbol": "XAUUSD",
-          "value": "3,726.90 USD/oz",
-          "delta": "+1.2%",
-          "time": "12/12 04:03 KST · Reuters 관측",
-          "basis": "Reuters 보도 기준 당일 등락",
-          "kind": "cash"
+          "name": "금 연계 무기한",
+          "symbol": "BINANCE:XAUUSDT.P",
+          "value": "3,733.12 USDT/oz",
+          "delta": "+0.15%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "금 연계 · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         },
         {
-          "name": "WTI 선물",
-          "symbol": "NYMEX:CL1!",
-          "value": "약 77.20 USD/bbl",
-          "delta": "",
-          "time": "12/12 04:45 KST · IBD 보도 시각",
-          "basis": "WTI 선물 · 보도 근사치",
-          "kind": "futures"
+          "name": "WTI 연계 무기한",
+          "symbol": "BINANCE:CLUSDT.P",
+          "value": "76.29 USDT/bbl",
+          "delta": "−0.60%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "WTI 원유 연계 · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         }
       ]
     },
     {
       "id": "crypto",
       "label": "암호자산",
-      "headline": "비트코인 이전 관측",
+      "headline": "비트코인 무기한 별도 관찰",
       "detail": "",
       "refs": [
-        "btc"
+        "bn_btc",
+        "bn_k"
       ],
       "quotes": [
         {
-          "name": "비트코인",
-          "symbol": "COINBASE:BTCUSD",
-          "value": "46,557.86 USD",
-          "delta": "−0.37%",
-          "time": "12/12 01:15 KST · Coinbase · 15분 완료 봉 · 이전 관측",
-          "basis": "동일 상품 3시간 전 완료 봉 대비",
-          "kind": "cash"
+          "name": "비트코인 무기한",
+          "symbol": "BINANCE:BTCUSDT.P",
+          "value": "46,600.00 USDT",
+          "delta": "−0.50%",
+          "time": "12/12 07:15 KST · Binance · 15분 완료 봉",
+          "basis": "BTC/USDT · 동일 계약 3시간 전 완료 봉 대비",
+          "kind": "perpetual"
         }
       ]
     }
   ],
   "outlook": {
-    "title": "대형 기술주 반등과 시장 전반의 회복을 구분",
-    "lead": "나스닥100의 반등에도 다우가 약세로 돌아서고 러셀2000이 보합권이어서 회복이 고르게 퍼졌다고 보기는 어렵습니다. 마감 때 두 거래소에서 상승 종목이 우세하고 러셀2000이 보합권을 벗어나 상승하면 회복 판단을 강화하겠습니다. 반대로 시장 폭이 다시 음수로 돌아서고 VIX가 25를 넘으면 위험을 높여 보겠습니다.",
+    "title": "주말 계약은 따로 보고, 위험 판단은 월요일 현물로",
+    "lead": "금요일 미국 반등은 거래소별 시장 폭이 엇갈렸고, 주말 ETF 계약의 움직임만으로 이를 뒤집기는 어렵습니다. 월요일 NYSE와 나스닥에서 동시에 상승 종목이 우세하고 러셀2000도 전일 종가를 웃돌면 회복 판단을 강화하겠습니다. 하이일드 스프레드가 금요일 이후에도 확대되면 주가 반등과 별개로 신용 경계를 높이겠습니다.",
     "focus": [],
     "watch": [
       {
-        "label": "06:00 KST",
-        "title": "미국 현물 마감",
-        "description": "NYSE·나스닥 시장 폭과 러셀2000, VIX를 함께 확인."
+        "label": "12/14 미국 정규장",
+        "title": "양 거래소 시장 폭과 소형주",
+        "description": "NYSE·나스닥 순상승 종목과 러셀2000을 함께 확인."
       },
       {
         "label": "다음 공표",
-        "title": "회사채와 단기 조달",
-        "description": "하이일드 OAS가 더 벌어지는지, SOFR가 지급준비금 이자율을 지속적으로 웃도는지 확인."
+        "title": "하이일드 OAS와 SOFR",
+        "description": "회사채 스프레드가 더 벌어지는지, SOFR가 지급준비금 이자율 대비 높아지는지 확인."
       }
     ]
   },
@@ -570,16 +533,6 @@
       "name": "TradingView · 달러지수",
       "detail": "완료 봉 또는 종가",
       "url": "https://www.tradingview.com/symbols/TVC-DXY/"
-    },
-    "gold": {
-      "name": "TradingView · 금 현물",
-      "detail": "완료 봉 또는 종가",
-      "url": "https://www.tradingview.com/symbols/FOREXCOM-XAUUSD/"
-    },
-    "btc": {
-      "name": "TradingView · Coinbase BTCUSD",
-      "detail": "완료 봉 또는 종가",
-      "url": "https://www.tradingview.com/symbols/COINBASE-BTCUSD/"
     },
     "bund": {
       "name": "TradingView · 독일 10년물",
@@ -595,16 +548,6 @@
       "name": "TradingView · 달러/원",
       "detail": "완료 봉 또는 종가",
       "url": "https://www.tradingview.com/symbols/FX_IDC-USDKRW/"
-    },
-    "breadth_nyse": {
-      "name": "TradingView · NYSE 등락 종목",
-      "detail": "USI:ADD · 상승 종목 수에서 하락 종목 수를 뺀 값",
-      "url": "https://www.tradingview.com/symbols/USI-ADD/"
-    },
-    "breadth_nasdaq": {
-      "name": "TradingView · 나스닥 등락 종목",
-      "detail": "USI:ADDQ · 상승 종목 수에서 하락 종목 수를 뺀 값",
-      "url": "https://www.tradingview.com/symbols/USI-ADDQ/"
     },
     "fred_hy": {
       "name": "FRED · 미국 하이일드 스프레드",
@@ -625,11 +568,6 @@
       "name": "Nikkei · 닛케이225 변동성지수",
       "detail": "12/11 15:50 KST 관측",
       "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225vi"
-    },
-    "wti": {
-      "name": "TradingView · WTI 선물",
-      "detail": "15분 완료 봉 및 같은 세션 개장가",
-      "url": "https://www.tradingview.com/symbols/NYMEX-CL1!/"
     },
     "kospi": {
       "name": "TradingView · 코스피",
@@ -656,40 +594,10 @@
       "detail": "글로벌 거래 세션과 정규장",
       "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
     },
-    "ap_asia": {
-      "name": "AP · 아시아 마감",
-      "detail": "한국·일본 지수 마감과 업종 반응",
-      "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
-    },
     "nikk_close": {
       "name": "Nikkei · 닛케이225 공식 종가",
       "detail": "12/11 57,564.61",
       "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225"
-    },
-    "sgx": {
-      "name": "SGX · FTSE China A50 선물 명세",
-      "detail": "싱가포르 현지 야간 거래 16:45–05:15",
-      "url": "https://www.sgx.com/derivatives/products/chinaA50"
-    },
-    "hkex_fut": {
-      "name": "HKEX · 항셍 선물 명세",
-      "detail": "홍콩 현지 야간 거래 17:00–03:00",
-      "url": "https://www.hkex.com.hk/Products/Listed-Derivatives/Equity-Index/Hang-Seng-Index-(HSI)/Hang-Seng-Index-Futures?sc_lang=en"
-    },
-    "bybit_ewy": {
-      "name": "Bybit · EWYUSDT 상장",
-      "detail": "iShares MSCI South Korea ETF 기초 계약",
-      "url": "https://announcements.bybit.com/en/article/new-listing-ewyusdt-perpetual-contract-with-up-to-10x-leverage-bltc949ea50b43fc597/"
-    },
-    "europe_mid": {
-      "name": "Reuters · 유럽 오전장",
-      "detail": "12/11 유럽장 에너지·은행주 약세",
-      "url": "https://www.reuters.com/markets/europe/european-shares-head-weekly-loss-hawkish-fed-outlook-ai-concerns-weigh-2026-12-11/"
-    },
-    "bybit_ewy_tv": {
-      "name": "TradingView · EWY 무기한",
-      "detail": "동일 계약 15분 완료 봉",
-      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
     },
     "sofr_ny": {
       "name": "뉴욕 연은 · SOFR 원자료",
@@ -705,16 +613,6 @@
       "name": "12/11 한국 증시 마감 집계",
       "detail": "코스피 상승·하락 종목 수",
       "url": "https://haninvest.co.kr/posts/close-2026-12-11"
-    },
-    "ice_ftse": {
-      "name": "ICE Futures Europe · FTSE 100 선물",
-      "detail": "기초지수·거래 시간",
-      "url": "https://www.ice.com/products/38716764/FTSE-100-Index-Future"
-    },
-    "ice_ftse_tv": {
-      "name": "TradingView · FTSE 100 정규 선물",
-      "detail": "15분 완료 봉과 같은 계약 3시간 비교",
-      "url": "https://www.tradingview.com/symbols/ICEEUR-Z1!/"
     },
     "euro_official": {
       "name": "STOXX · 유로스톡스50",
@@ -736,21 +634,6 @@
       "detail": "12/11 15:06 미 동부 기준 공개 스냅샷 · 시세 지연 가능",
       "url": "https://www.isthedow.com/stock-market-today"
     },
-    "ibd_afternoon": {
-      "name": "IBD · 미국 오후 시장 폭",
-      "detail": "12/11 14:45 ET 보도 · 상승 대 하락 종목 비율",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/"
-    },
-    "fed_cook": {
-      "name": "연준 · 리사 쿡 연설 원문",
-      "detail": "12/11 뉴욕 · AI 금융 연계와 금융안정",
-      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
-    },
-    "fed_cal": {
-      "name": "연준 · 2026년 12월 일정",
-      "detail": "12/11 14:15 ET 쿡 이사 연설",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
     "hk_close": {
       "name": "HKEX · 항셍 시장 개요",
       "detail": "12/11 HKT 16:29 갱신 · 홍콩 현물장 마감 수치",
@@ -766,25 +649,60 @@
       "detail": "12/11 종가 6,075.43, STOXX 공개 수치와 일치",
       "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-0-74-prozent-lower-as-ai-fears-persist/70666389"
     },
-    "reuters_gold": {
-      "name": "Reuters · 금 현물",
-      "detail": "12/11 14:03 ET 금 현물 관측과 국채금리·달러 움직임",
-      "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/"
+    "bn_etf": {
+      "name": "Binance · ETF 계약 명세",
+      "detail": "SPY·QQQ·EWY·EWJ 기초자산 및 USDT 결제",
+      "url": "https://www.binance.com/en/academy/articles/etf-contracts-you-can-trade-on-binance-futures"
     },
-    "fed_stability": {
-      "name": "연준 · 금융안정보고서",
-      "detail": "2026년 11월판 · AI 금융 구조와 위험 전이",
-      "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-near-term-risks-to-the-financial-system.htm"
+    "bn_k": {
+      "name": "Binance · 체결 봉 API",
+      "detail": "실거래가 있는 15분 완료 봉",
+      "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Kline-Candlestick-Data"
     },
-    "cboe": {
-      "name": "Cboe · VIX 지수",
-      "detail": "미국 주식 옵션 내재 변동성 지수",
-      "url": "https://www.cboe.com/tradable-products/vix/"
+    "bn_iwm": {
+      "name": "Binance · IWMUSDT",
+      "detail": "iShares Russell 2000 ETF 연계 무기한",
+      "url": "https://www.binance.com/en/futures/IWMUSDT"
     },
-    "us_ndx_1459": {
-      "name": "MetaCap · 나스닥100 장중 시세",
-      "detail": "12/11 14:59 EST 스냅샷",
-      "url": "https://metacap.si/markets/"
+    "bn_cl": {
+      "name": "Binance · CLUSDT 명세",
+      "detail": "WTI 원유 배럴당 USDT",
+      "url": "https://www.binance.com/en/support/announcement/detail/e7a10ca855524655ab3dea73add40ef4"
+    },
+    "bn_au": {
+      "name": "Binance · XAUUSDT",
+      "detail": "금 트로이온스당 USDT",
+      "url": "https://www.binance.com/en/futures/XAUUSDT"
+    },
+    "bn_btc": {
+      "name": "Binance · BTCUSDT",
+      "detail": "BTC/USDT 무기한 선물",
+      "url": "https://www.binance.com/en/futures/BTCUSDT"
+    },
+    "cme_hours": {
+      "name": "CME Group · 지수선물 거래시간",
+      "detail": "금요일 중부 16:00 종료 · 토요일 07:00 KST",
+      "url": "https://www.cmegroup.com/markets/equities/sp-500-and-nasdaq-100-futures.html"
+    },
+    "ap_cls": {
+      "name": "AP · 미국 12/11 금요일 종가",
+      "detail": "S&P 500·다우·나스닥종합·러셀2000",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+    },
+    "rt_cls": {
+      "name": "Reuters · 미국 12/11 마감",
+      "detail": "지수 종가·시장 폭·반도체와 에너지주",
+      "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/"
+    },
+    "ftse_cls": {
+      "name": "Reuters · FTSE 100 마감",
+      "detail": "12/11 런던 종가",
+      "url": "https://www.reuters.com/world/uk/ftse-100-falls-over-1-bank-energy-stocks-decline-2026-12-11/"
+    },
+    "ust_cls": {
+      "name": "WSJ · 12/11 미국 국채",
+      "detail": "마감 무렵 2년·10년 금리",
+      "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a"
     }
   }
 }
