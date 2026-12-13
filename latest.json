@@ -1,35 +1,35 @@
 {
   "meta": {
-    "asOf": "2026-12-14T03:15:00+09:00",
+    "asOf": "2026-12-14T05:15:00+09:00",
     "session": "closed",
     "sessionLabel": "주말 · 토큰화 무기한 선물",
-    "headline": "한국 200 약세, 미국 S&P 500·나스닥100 연계 계약은 엇갈려",
+    "headline": "한국 200 하락폭 축소, 미국·영국 대표 연계 계약 보합권",
     "lead": ""
   },
   "signals": [
     {
       "name": "한국 200 무기한",
-      "value": "795.27 pt",
-      "delta": "−0.28%",
-      "time": "12/14 03:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉 · 한국 200 지수 · KRW 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비"
+      "value": "795.48 pt",
+      "delta": "−0.07%",
+      "time": "12/14 05:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉 · 한국 200 지수 · KRW 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비"
     },
     {
       "name": "S&P 500 무기한",
-      "value": "7,095.30 USDT",
-      "delta": "−0.18%",
-      "time": "12/14 03:15 KST · MEXC · 15분 완료 봉 · S&P 500 지수 · 동일 계약 3시간 전 완료 봉 대비"
+      "value": "7,096.00 USDT",
+      "delta": "+0.01%",
+      "time": "12/14 05:15 KST · MEXC · 15분 완료 봉 · S&P 500 지수 · 동일 계약 3시간 전 완료 봉 대비"
     },
     {
       "name": "나스닥100 무기한",
-      "value": "26,406 USDT",
-      "delta": "+0.06%",
-      "time": "12/14 03:15 KST · MEXC · 15분 완료 봉 · 나스닥100 지수 · 동일 계약 3시간 전 완료 봉 대비"
+      "value": "26,410 USDT",
+      "delta": "+0.08%",
+      "time": "12/14 05:15 KST · MEXC · 15분 완료 봉 · 나스닥100 지수 · 동일 계약 3시간 전 완료 봉 대비"
     },
     {
       "name": "FTSE 100 무기한",
-      "value": "13,811.13 USDT",
+      "value": "13,811.10 USDT",
       "delta": "0.00%",
-      "time": "12/14 03:15 KST · Toobit · 15분 완료 봉 · FTSE 100 지수 연계 계약 표시가(현물 지수값 아님) · 동일 계약 3시간 전 완료 봉 대비"
+      "time": "12/14 05:15 KST · Toobit · 15분 완료 봉 · FTSE 100 지수 연계 계약 표시가(현물 지수값 아님) · 동일 계약 3시간 전 완료 봉 대비"
     }
   ],
   "risk": [
@@ -90,7 +90,7 @@
       "name": "아시아",
       "english": "ASIA",
       "session": "현물 휴장 · 무기한 선물 별도 관찰",
-      "headline": "한국 200 연계 계약 약세, 일본·대만·홍콩 대표 계약은 보합권",
+      "headline": "한국 200 소폭 하락, 일본·대만·홍콩 대표 연계 계약 보합권",
       "analysis": "",
       "refs": [
         "hk_close",
@@ -113,38 +113,38 @@
         {
           "name": "한국 200 무기한",
           "symbol": "HIP3XYZ:KR200USDC.P",
-          "value": "795.27 pt",
-          "delta": "−0.28%",
-          "time": "12/14 03:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
+          "value": "795.48 pt",
+          "delta": "−0.07%",
+          "time": "12/14 05:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
           "basis": "한국 200 지수 · KRW 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "일본 225 무기한",
           "symbol": "HIP3XYZ:JP225USDC.P",
-          "value": "58,450 pt",
-          "delta": "−0.04%",
-          "time": "12/14 03:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
-          "basis": "일본 225 지수 · JPY 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비",
+          "value": "58,484 pt",
+          "delta": "0.00%",
+          "time": "12/14 05:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
+          "basis": "일본 225 지수 · JPY 기준 포인트 · USDC 결제 · 동일 계약 12/14 01:45 KST 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "대만 가권지수 무기한",
           "symbol": "TOOBIT:TW88USDT.P",
-          "value": "3,080.56 USDT",
+          "value": "3,080.52 USDT",
           "kind": "perpetual",
-          "time": "12/14 03:15 KST · Toobit · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Toobit · 15분 완료 봉",
           "basis": "대만 가권지수 연계 계약 표시가(현물 지수값 아님) · 동일 계약 3시간 전 완료 봉 대비",
           "delta": "0.00%"
         },
         {
           "name": "항셍지수 무기한",
           "symbol": "BITGET:HSIUSDT.P",
-          "value": "22,287.00 USDT",
+          "value": "22,288.00 USDT",
           "kind": "perpetual",
-          "time": "12/14 03:15 KST · Bitget · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Bitget · 15분 완료 봉",
           "basis": "홍콩 항셍지수 · 동일 계약 3시간 전 완료 봉 대비",
-          "delta": "0.00%"
+          "delta": "+0.01%"
         }
       ]
     },
@@ -189,9 +189,9 @@
         {
           "name": "FTSE 100 무기한",
           "symbol": "TOOBIT:UK100USDT.P",
-          "value": "13,811.13 USDT",
+          "value": "13,811.10 USDT",
           "kind": "perpetual",
-          "time": "12/14 03:15 KST · Toobit · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Toobit · 15분 완료 봉",
           "basis": "FTSE 100 지수 연계 계약 표시가(현물 지수값 아님) · 동일 계약 3시간 전 완료 봉 대비",
           "delta": "0.00%"
         }
@@ -202,7 +202,7 @@
       "name": "미국",
       "english": "UNITED STATES",
       "session": "현물·CME 지수선물 휴장 · CME 08:00 KST 재개",
-      "headline": "S&P 500 연계 계약 약세, 나스닥100은 소폭 상승",
+      "headline": "S&P 500·나스닥100 소폭 상승, 다우·러셀2000 보합권",
       "analysis": "",
       "refs": [
         "cme_hours",
@@ -224,57 +224,43 @@
         {
           "name": "S&P 500 무기한",
           "symbol": "MEXC:SP500USDT.P",
-          "value": "7,095.30 USDT",
-          "delta": "−0.18%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "7,096.00 USDT",
+          "delta": "+0.01%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "S&P 500 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "나스닥100 무기한",
           "symbol": "MEXC:NAS100USDT.P",
-          "value": "26,406 USDT",
-          "delta": "+0.06%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "26,410 USDT",
+          "delta": "+0.08%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "나스닥100 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "다우 무기한",
           "symbol": "MEXC:US30USDT.P",
-          "value": "49,090.84 USDT",
-          "delta": "0.00%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "49,074.81 USDT",
+          "delta": "−0.03%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "다우존스 산업평균지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "러셀2000 무기한",
           "symbol": "TOOBIT:US2000USDT.P",
-          "value": "2,609.65 USDT",
+          "value": "2,609.71 USDT",
           "kind": "perpetual",
-          "time": "12/14 03:15 KST · Toobit · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Toobit · 15분 완료 봉",
           "basis": "러셀2000 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "delta": "0.00%"
         }
       ]
     }
   ],
-  "news": [
-    {
-      "tag": "글로벌 · 걸프 증시",
-      "time": "12/13 22:40 KST · Reuters 보도",
-      "title": "일요일 걸프 증시 약세, 원유 정규 거래 재개 주목",
-      "fact": "일요일 사우디 타다울 지수는 0.35%, 카타르 대표지수는 0.47% 하락해 마감했습니다.",
-      "why": "해상 운송 문제가 공급 우려로 이어지는지는 원유 정규 거래에서 확인할 사안입니다. 걸프 주가 하락만으로 원유의 첫 거래 방향을 판단하기는 어렵습니다.",
-      "refs": [
-        "spa_saudi",
-        "qna_close",
-        "gulf_stocks_rt"
-      ],
-      "scope": "global"
-    }
-  ],
+  "news": [],
   "assets": [
     {
       "id": "equity",
@@ -369,63 +355,63 @@
         {
           "name": "S&P 500 무기한",
           "symbol": "MEXC:SP500USDT.P",
-          "value": "7,095.30 USDT",
-          "delta": "−0.18%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "7,096.00 USDT",
+          "delta": "+0.01%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "S&P 500 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "나스닥100 무기한",
           "symbol": "MEXC:NAS100USDT.P",
-          "value": "26,406 USDT",
-          "delta": "+0.06%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "26,410 USDT",
+          "delta": "+0.08%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "나스닥100 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "한국 200 무기한",
           "symbol": "HIP3XYZ:KR200USDC.P",
-          "value": "795.27 pt",
-          "delta": "−0.28%",
-          "time": "12/14 03:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
+          "value": "795.48 pt",
+          "delta": "−0.07%",
+          "time": "12/14 05:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
           "basis": "한국 200 지수 · KRW 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "일본 225 무기한",
           "symbol": "HIP3XYZ:JP225USDC.P",
-          "value": "58,450 pt",
-          "delta": "−0.04%",
-          "time": "12/14 03:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
-          "basis": "일본 225 지수 · JPY 기준 포인트 · USDC 결제 · 동일 계약 3시간 전 완료 봉 대비",
+          "value": "58,484 pt",
+          "delta": "0.00%",
+          "time": "12/14 05:15 KST · Trade[XYZ] · Hyperliquid · 15분 완료 봉",
+          "basis": "일본 225 지수 · JPY 기준 포인트 · USDC 결제 · 동일 계약 12/14 01:45 KST 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "다우 무기한",
           "symbol": "MEXC:US30USDT.P",
-          "value": "49,090.84 USDT",
-          "delta": "0.00%",
-          "time": "12/14 03:15 KST · MEXC · 15분 완료 봉",
+          "value": "49,074.81 USDT",
+          "delta": "−0.03%",
+          "time": "12/14 05:15 KST · MEXC · 15분 완료 봉",
           "basis": "다우존스 산업평균지수 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "러셀2000 무기한",
           "symbol": "TOOBIT:US2000USDT.P",
-          "value": "2,609.65 USDT",
+          "value": "2,609.71 USDT",
           "kind": "perpetual",
-          "time": "12/14 03:15 KST · Toobit · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Toobit · 15분 완료 봉",
           "basis": "러셀2000 지수 · 동일 계약 3시간 전 완료 봉 대비",
           "delta": "0.00%"
         },
         {
           "name": "IWM ETF 연계 무기한",
           "symbol": "BINANCE:IWMUSDT.P",
-          "value": "264.56 USDT",
-          "delta": "−0.04%",
-          "time": "12/14 03:15 KST · Binance · 15분 완료 봉",
+          "value": "264.53 USDT",
+          "delta": "0.00%",
+          "time": "12/14 05:15 KST · Binance · 15분 완료 봉",
           "basis": "iShares Russell 2000 ETF(IWM) · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         }
@@ -546,7 +532,7 @@
     {
       "id": "commodities",
       "label": "원자재",
-      "headline": "WTI 연계 무기한 하락, 금 연계는 보합권",
+      "headline": "금·WTI 연계 무기한 보합권",
       "detail": "",
       "refs": [
         "bn_k",
@@ -560,18 +546,18 @@
         {
           "name": "금 연계 무기한",
           "symbol": "BINANCE:XAUUSDT.P",
-          "value": "3,734.07 USDT/oz",
+          "value": "3,733.90 USDT/oz",
           "delta": "−0.01%",
-          "time": "12/14 03:15 KST · Binance · 15분 완료 봉",
+          "time": "12/14 05:15 KST · Binance · 15분 완료 봉",
           "basis": "금 트로이온스 연계 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "WTI 연계 무기한",
           "symbol": "BINANCE:CLUSDT.P",
-          "value": "76.37 USDT/bbl",
-          "delta": "−0.31%",
-          "time": "12/14 03:15 KST · Binance · 15분 완료 봉",
+          "value": "76.57 USDT/bbl",
+          "delta": "+0.03%",
+          "time": "12/14 05:15 KST · Binance · 15분 완료 봉",
           "basis": "WTI 원유 배럴 연계 · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         }
@@ -592,9 +578,9 @@
         {
           "name": "비트코인 무기한",
           "symbol": "BINANCE:BTCUSDT.P",
-          "value": "47,950.00 USDT",
-          "delta": "0.00%",
-          "time": "12/14 03:15 KST · Binance · 15분 완료 봉",
+          "value": "47,898.30 USDT",
+          "delta": "+0.57%",
+          "time": "12/14 05:15 KST · Binance · 15분 완료 봉",
           "basis": "BTC/USDT · 동일 계약 3시간 전 완료 봉 대비",
           "kind": "perpetual"
         }
@@ -602,8 +588,8 @@
     }
   ],
   "outlook": {
-    "title": "한국 약세가 아시아 전반으로 번졌다는 증거는 아직 없다",
-    "lead": "한국 200 연계 계약은 약했지만 일본·대만·홍콩의 대표 계약은 보합권이었고, WTI 연계 계약도 내려 원유 공급 충격과 일치하는 움직임은 아니었습니다. 08:00 KST 거래 재개 뒤 WTI 근월물이 금요일 같은 월물 정산가를 웃돌고, 서울·도쿄 개장 첫 한 시간에 양쪽 모두 하락 종목이 우세하면 원유를 통한 전이 가능성을 다시 살피겠습니다.",
+    "title": "주말 계약에서 광범위한 매도 신호는 확인되지 않았다",
+    "lead": "한국 200 연계 계약의 하락폭이 앞선 관측보다 줄었고, WTI 연계 계약은 보합권이었습니다. 08:00 KST 재개 뒤 CME WTI 근월물이 금요일 같은 월물 정산가를 웃돈 채 첫 한 시간을 마치고, 서울·도쿄 현물 개장 첫 한 시간에 두 시장 모두 하락 종목이 우세하면 원유 공급 우려의 전이 가능성을 다시 보겠습니다.",
     "focus": [],
     "watch": [
       {
@@ -948,21 +934,6 @@
       "name": "TradingView · Binance IWM 무기한",
       "detail": "12/13 거래량 확인 15분 완료 봉",
       "url": "https://www.tradingview.com/symbols/BINANCE-IWMUSDT.P/"
-    },
-    "gulf_stocks_rt": {
-      "name": "Reuters · 12/13 걸프 증시 마감 보도",
-      "detail": "사우디·카타르 지수와 해상 운송 불확실성",
-      "url": "https://www.reuters.com/world/middle-east/gulf-bourses-retreat-shipping-risks-saudi-houthi-hostilities-weigh-2026-12-13/"
-    },
-    "spa_saudi": {
-      "name": "사우디 국영통신 SPA · 12/13 증시 마감",
-      "detail": "타다울 종가 10,110.56, 35.37포인트 하락",
-      "url": "https://www.spa.gov.sa/en/N2750411"
-    },
-    "qna_close": {
-      "name": "카타르 국영통신 QNA · 12/13 증시 마감",
-      "detail": "카타르 대표지수 0.47% 하락 마감",
-      "url": "https://qna.org.qa/ar-QA/news/news-details?date=13%2F12%2F2026&id=%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85%D9%86%D8%AE%D9%81%D8%B6%D8%A7"
     },
     "cme_wti": {
       "name": "CME Group · WTI 원유 선물",
