@@ -1,58 +1,59 @@
 {
   "meta": {
-    "asOf": "2026-12-17T05:15:00+09:00",
-    "session": "us",
-    "sessionLabel": "미국 · 정규장",
-    "headline": "미국 기술주 주도 반등, VIX는 전일보다 낮아",
+    "asOf": "2026-12-17T07:15:00+09:00",
+    "session": "asia",
+    "sessionLabel": "아시아 · 개장 전 · 뉴질랜드 정규장",
+    "headline": "뉴질랜드 성장 전망 하회, 한국·일본 개장 대기",
     "lead": ""
   },
   "signals": [
     {
-      "name": "나스닥100",
-      "value": "26,227.24 pt",
-      "delta": "+1.94%",
-      "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능 · 12/15 동일 지수 정규장 종가 대비"
+      "name": "S&P/NZX 50",
+      "value": "14,190.58 pt",
+      "delta": "−0.08%",
+      "time": "12/17 07:11 KST · NZX 공개 시각 · 20분 지연 · 총수익 지수 · 12/16 동일 지수 정규장 종가 대비"
     },
     {
-      "name": "S&P 500",
-      "value": "6,971.91 pt",
-      "delta": "+1.14%",
-      "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능 · 12/15 동일 지수 정규장 종가 대비"
+      "name": "코스피",
+      "value": "5,039.69 pt",
+      "delta": "+0.59%",
+      "time": "12/16 15:30 KST · KRX 마감 · 12/15 동일 지수 정규장 종가 대비"
     },
     {
-      "name": "러셀2000",
-      "value": "2,607.42 pt",
-      "delta": "+0.85%",
-      "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능 · 12/15 동일 지수 정규장 종가 대비"
+      "name": "닛케이225 연계 무기한",
+      "value": "58,272.00 USDT",
+      "delta": "+0.81%",
+      "time": "12/17 03:15 KST · MEXC · 체결 15분 완료 봉 · 마지막 확인 · 닛케이225 지수 연계 · 12/17 01:15 KST 동일 계약 완료 봉 대비"
     },
     {
-      "name": "VIX",
-      "value": "23.57 pt",
-      "delta": "−1.83 pt",
-      "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능 · 12/15 동일 지수 정규장 종가 대비"
+      "name": "항셍지수",
+      "value": "21,956.81 pt",
+      "delta": "−0.77%",
+      "time": "12/16 17:08 KST 마감 · HKEX 17:29 KST 확인 · 12/15 동일 지수 정규장 종가 대비"
     }
   ],
   "risk": [
     {
       "id": "asia",
-      "level": 3,
-      "headline": "아시아 · 경계, 일본 매도 압력 우세",
-      "body": "도쿄 프라임은 하락 1,165개·상승 343개로 마감했습니다. 한국과 대만은 상승했으나 홍콩은 하락했습니다.",
-      "time": "12/16 15:30 KST 도쿄 마감 · 12/16 17:29 KST 홍콩 종가 확인",
+      "level": null,
+      "headline": "아시아 · 잠정 경계, 일본과 홍콩의 매도 압력",
+      "body": "도쿄 프라임은 전 거래일 하락 1,165개·상승 343개였습니다. 한국과 대만은 상승 마감했고, 거래 중인 뉴질랜드에서는 소형주가 대형주보다 약합니다.",
+      "time": "12/16 도쿄 마감 · 12/17 07:11 KST NZX 공개",
       "refs": [
         "jp_breadth17",
         "q17_KRXKOSPI",
         "q17_TWSEIX0001",
+        "hk_close05",
         "q17_HSIVHSI",
         "q03_FX_IDCUSDKRW",
-        "hk_close05"
+        "nzx07"
       ]
     },
     {
       "id": "europe",
       "level": null,
-      "headline": "유럽 · 잠정 경계, 주식 약세와 신용의 온도차",
-      "body": "유럽 광역지수는 3주 저점에 마감했습니다. VSTOXX 2월물은 하락했고 유로 하이일드 OAS는 3.67%p(12/15)입니다. 종목별 시장 폭을 확인하지 못해 가격 기준 판단은 잠정입니다.",
+      "headline": "유럽 · 잠정 경계, 주식 약세 마감",
+      "body": "STOXX 600이 3주 저점에 마감했습니다. VSTOXX 2월물은 마지막 비교에서 하락했고 유로 하이일드 OAS는 3.67%p(12/15)였습니다. 종목별 시장 폭은 미확인입니다.",
       "time": "12/16 유럽 현물 마감 · 12/17 03:00 KST VSTOXX 선물 관측",
       "refs": [
         "eu_close03",
@@ -64,16 +65,16 @@
     {
       "id": "us",
       "level": null,
-      "headline": "미국 · 잠정 주의, 주식 변동성 완화",
-      "body": "VIX 23.57(04:44 KST). 03:44 KST 보통주·ADR 집계는 NYSE 상승 우세, 나스닥 하락 우세였습니다. 05:15 KST 두 거래소 시장 폭은 미확인입니다. 미 10년물 4.867%(01:28 KST 보도), OAS 3.91%p(12/15), SOFR 4.20%(12/15).",
-      "time": "12/17 05:15 KST 기준 · 뉴욕 정규장",
+      "headline": "미국 · 잠정 주의, 반도체 주도 반등",
+      "body": "VIX 23.45(05:35 KST). 마감 상승/하락 비율은 Reuters 집계로 NYSE 1.00배·나스닥 1.19배입니다. 미 10년물 4.895%(05:00 KST), OAS 3.91%p(12/15), SOFR 4.20%(12/15).",
+      "time": "12/17 06:00 KST · 뉴욕 12/16 정규장 마감",
       "refs": [
-        "index05",
-        "breadth05",
-        "tres05",
+        "ap07",
+        "breadth07",
+        "vix07",
+        "us_yield07",
         "oas_us03",
-        "ny_sofr23",
-        "ny05"
+        "ny_sofr23"
       ]
     }
   ],
@@ -82,8 +83,8 @@
       "id": "asia",
       "name": "아시아",
       "english": "Asia",
-      "session": "아시아 현물 마감 · 항셍 야간 선물 마감",
-      "headline": "도쿄 하락 종목 우세, 한국·대만은 상승 마감",
+      "session": "뉴질랜드 정규장 · 한국·일본·호주 개장 전",
+      "headline": "뉴질랜드 장 초반 소폭 하락, 한국·일본 개장 대기",
       "analysis": "",
       "refs": [
         "q01_BYBITEWYUSDTP",
@@ -111,9 +112,20 @@
         "jp22517",
         "toobit_index",
         "hk_close05",
-        "hsi_feed05"
+        "hsi_feed05",
+        "nzx07",
+        "nz_gdp07"
       ],
       "quotes": [
+        {
+          "name": "S&P/NZX 50",
+          "symbol": "NZX:NZ50G",
+          "value": "14,190.58 pt",
+          "delta": "−0.08%",
+          "time": "12/17 07:11 KST · NZX 공개 시각 · 20분 지연",
+          "basis": "총수익 지수 · 12/16 동일 지수 정규장 종가 대비",
+          "kind": "cash"
+        },
         {
           "name": "EWY ETF 무기한",
           "symbol": "BYBIT:EWYUSDT.P",
@@ -214,15 +226,6 @@
           "kind": "close"
         },
         {
-          "name": "S&P/NZX 50",
-          "symbol": "NZX:NZ50G",
-          "value": "14,201.70 pt",
-          "delta": "−0.19%",
-          "time": "12/16 13:00 KST 전후 · NZX 마감 경매 · 거래소 13:57 KST 확인",
-          "basis": "총수익 지수 · 12/15 동일 지수 정규장 종가 대비",
-          "kind": "close"
-        },
-        {
           "name": "항셍지수",
           "symbol": "HSI:HSI",
           "value": "21,956.81 pt",
@@ -239,7 +242,7 @@
       "english": "Europe",
       "session": "유럽 현물 마감 · 무기한 선물 마지막 확인",
       "headline": "유럽 광역지수 약세 마감",
-      "analysis": "유로존 기업들은 높은 차입비용이 고객 수요를 제약한다고 응답했습니다. 경기 둔화와 자금조달 부담이 겹치면 기업 이익 전망에도 압력이 이어질 수 있습니다.",
+      "analysis": "유로존 PMI에 따르면 높은 차입비용이 고객 수요를 제약했습니다. 수요 둔화가 이어지면 매출과 이익 전망이 함께 압박받을 수 있습니다.",
       "refs": [
         "q03_TOOBITGER40USDTP",
         "ger03",
@@ -338,50 +341,52 @@
       "id": "us",
       "name": "미국",
       "english": "US",
-      "session": "미국 정규장 · 뉴욕 15:15 EST",
-      "headline": "대형 기술주가 반등을 주도",
-      "analysis": "애플의 메모리 구매 약정은 마이크론 버지니아 공장의 장기 수요를 구체화했습니다. AP는 마이크론을 오후 지수 반등에 크게 기여한 종목 중 하나로 꼽았습니다.",
+      "session": "미국 정규장 마감 · 뉴욕 17:15 EST",
+      "headline": "반도체 주도 반등으로 마감",
+      "analysis": "애플의 장기 메모리 구매 약정이 마이크론의 생산 확대에 대한 수요 근거를 보탰습니다. Reuters의 마감 집계에서는 나스닥 상승 종목이 더 많았지만 NYSE는 상승과 하락 종목 수가 비슷했습니다.",
       "refs": [
-        "index05",
-        "ap05",
+        "ap07",
+        "ndx07",
+        "breadth07",
         "apple03",
-        "ny05"
+        "ny05",
+        "cme_pause07"
       ],
       "quotes": [
         {
           "name": "S&P 500",
           "symbol": "SP:SPX",
-          "kind": "cash",
-          "value": "6,971.91 pt",
-          "delta": "+1.14%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "6,974.08 pt",
+          "delta": "+1.17%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "나스닥100",
           "symbol": "NASDAQ:NDX",
-          "kind": "cash",
-          "value": "26,227.24 pt",
-          "delta": "+1.94%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "26,308.43 pt",
+          "delta": "+2.25%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "다우 산업평균",
           "symbol": "DJ:DJI",
-          "kind": "cash",
-          "value": "47,952.16 pt",
-          "delta": "+0.50%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "47,916.42 pt",
+          "delta": "+0.43%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "러셀2000",
           "symbol": "TVC:RUT",
-          "kind": "cash",
-          "value": "2,607.42 pt",
-          "delta": "+0.85%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "2,606.77 pt",
+          "delta": "+0.82%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         }
       ]
@@ -389,105 +394,74 @@
   ],
   "news": [
     {
-      "tag": "미국 · 반도체",
-      "time": "12/16 23:15 KST",
-      "title": "마이크론·애플, 미국산 메모리 협력 확대",
-      "fact": "두 회사가 약 85억 달러의 직접 금융 약정을 발표했습니다. 마이크론 버지니아 공장에서 애플 자체 5G 모뎀용 LPDDR5X를 2028년부터 생산할 예정입니다.",
-      "why": "구매 약정이 버지니아 생산 확대를 뒷받침합니다. 실제 공급이 시작되면 애플의 미국 내 반도체 조달 범위가 넓어집니다.",
+      "tag": "뉴질랜드 · 성장",
+      "time": "12/17 06:45 KST",
+      "title": "뉴질랜드 3분기 GDP 0.3% 증가, 시장 전망 하회",
+      "fact": "Stats NZ 발표를 인용한 Reuters에 따르면 3분기 실질 GDP는 전분기 대비 0.3% 늘었습니다. Reuters 조사 전망은 0.5%였고 2분기 증가율은 0.2%에서 0.0%로 수정됐습니다.",
+      "why": "서비스 부문의 회복과 상품 생산의 위축이 엇갈렸습니다. 성장률 개선이 민간 수요 전반에 퍼졌는지는 소비와 건설의 후속 지표로 확인할 수 있습니다.",
       "refs": [
-        "apple03"
+        "nz_gdp07",
+        "nz_cal07"
       ],
-      "scope": "us"
-    },
-    {
-      "tag": "미국 · 생산",
-      "time": "12/16 23:15 KST",
-      "title": "미국 11월 산업생산 0.1% 감소",
-      "fact": "연준에 따르면 11월 산업생산은 전월보다 0.1% 줄었습니다. 제조업은 0.2%, 유틸리티는 2.2% 줄었고 광업은 2.1% 늘었습니다.",
-      "why": "광업 증가가 일부 상쇄했지만 제조업과 유틸리티가 함께 위축됐습니다. 생산 회복 판단에는 제조업의 후속 반등이 필요합니다.",
-      "refs": [
-        "g17_05",
-        "fed_calendar05"
-      ],
-      "scope": "us"
+      "scope": "asia"
     }
   ],
   "assets": [
     {
       "id": "equity",
       "label": "주식",
-      "headline": "미국 현물 지수와 정규장 시장 폭",
+      "headline": "미국 현물 지수 종가와 시장 폭",
       "detail": "",
       "refs": [
-        "alp03",
-        "soxx03",
         "q03_USIADD",
         "addq03",
         "q03_CME_MINIESH2027",
         "q03_CME_MININQH2027",
         "q03_CBOT_MINIYMH2027",
         "q03_CME_MINIRTYH2027",
-        "apple03",
-        "micron03",
         "ny03",
         "cme_break07",
-        "index05",
-        "ny05"
+        "ny05",
+        "ap07",
+        "ndx07",
+        "breadth07"
       ],
       "quotes": [
         {
           "name": "S&P 500",
           "symbol": "SP:SPX",
-          "kind": "cash",
-          "value": "6,971.91 pt",
-          "delta": "+1.14%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "6,974.08 pt",
+          "delta": "+1.17%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "나스닥100",
           "symbol": "NASDAQ:NDX",
-          "kind": "cash",
-          "value": "26,227.24 pt",
-          "delta": "+1.94%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "26,308.43 pt",
+          "delta": "+2.25%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "다우 산업평균",
           "symbol": "DJ:DJI",
-          "kind": "cash",
-          "value": "47,952.16 pt",
-          "delta": "+0.50%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "47,916.42 pt",
+          "delta": "+0.43%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
         },
         {
           "name": "러셀2000",
           "symbol": "TVC:RUT",
-          "kind": "cash",
-          "value": "2,607.42 pt",
-          "delta": "+0.85%",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
+          "kind": "close",
+          "value": "2,606.77 pt",
+          "delta": "+0.82%",
+          "time": "12/17 06:00 KST · 12/16 뉴욕 정규장 종가",
           "basis": "12/15 동일 지수 정규장 종가 대비"
-        },
-        {
-          "name": "마이크론",
-          "symbol": "NASDAQ:MU",
-          "value": "785.26 USD",
-          "delta": "+0.12%",
-          "time": "12/17 03:15 KST · 미국 SIP 정규장 · 체결 15분 완료 봉 · 마지막 확인",
-          "basis": "12/17 01:15 KST 동일 주식 완료 봉 대비",
-          "kind": "cash"
-        },
-        {
-          "name": "SOXX 반도체 ETF",
-          "symbol": "NASDAQ:SOXX",
-          "value": "134.04 USD",
-          "delta": "+0.73%",
-          "time": "12/17 03:15 KST · 미국 SIP 정규장 · 체결 15분 완료 봉 · 마지막 확인",
-          "basis": "12/17 01:15 KST 동일 ETF 완료 봉 대비",
-          "kind": "cash"
         },
         {
           "name": "NYSE 순상승 종목",
@@ -548,7 +522,7 @@
     {
       "id": "rates",
       "label": "금리·변동성·신용",
-      "headline": "미국 변동성 완화 · 하이일드 OAS 확대",
+      "headline": "미국 변동성·국채금리와 지역별 신용",
       "detail": "",
       "refs": [
         "q03_CBOEVXF2027",
@@ -562,17 +536,17 @@
         "cboe19",
         "cfe_spec21",
         "eurex03",
-        "index05",
-        "tres05"
+        "vix07",
+        "us_yield07"
       ],
       "quotes": [
         {
           "name": "VIX",
           "symbol": "CBOE:VIX",
-          "value": "23.57 pt",
-          "delta": "−1.83 pt",
-          "time": "12/17 04:44 KST · SquawkFlow 장중 시세 · 지연 가능",
-          "basis": "12/15 동일 지수 정규장 종가 대비",
+          "value": "23.45 pt",
+          "delta": "−1.95 pt",
+          "time": "12/17 05:35 KST · Cboe 지연 시세 · 마지막 확인",
+          "basis": "12/15 VIX 종가 25.40 대비",
           "kind": "cash"
         },
         {
@@ -596,10 +570,10 @@
         {
           "name": "미국 10년물",
           "symbol": "US10Y",
-          "value": "4.867%",
-          "delta": "",
-          "time": "12/17 01:28 KST · WSJ 장중 보도",
-          "basis": "미국 10년물 유통시장 수익률 · 장중 보도 시각",
+          "value": "4.895%",
+          "delta": "+5.6bp",
+          "time": "12/17 05:00 KST · Equibles · 15분 지연",
+          "basis": "12/15 동일 만기 뉴욕 종가 대비",
           "kind": "cash"
         },
         {
@@ -731,29 +705,33 @@
     {
       "id": "commodities",
       "label": "원자재",
-      "headline": "WTI와 금 · 마지막 확인",
-      "detail": "",
+      "headline": "WTI 정산가와 금 선물 관측값",
+      "detail": "미국 원유 재고 감소와 걸프 해역의 선박 피격 보도가 공급 차질 우려를 키웠습니다. 금에는 달러 강세와 미국 국채금리 상승이 비이자 자산의 보유 부담을 높이는 방향으로 작용했습니다.",
       "refs": [
         "q01_NYMEXCLF2027",
-        "q01_COMEXGCG2027"
+        "q01_COMEXGCG2027",
+        "oil07",
+        "gold07",
+        "gold_settle07",
+        "gold_story07"
       ],
       "quotes": [
         {
           "name": "WTI 2027년 1월물",
           "symbol": "NYMEX:CLF2027",
-          "value": "77.71 USD/bbl",
-          "delta": "−0.55%",
-          "time": "12/17 01:15 KST · NYMEX · 체결 15분 완료 봉 · 마지막 확인",
-          "basis": "WTI 원유 선물 · 12/16 23:15 KST 동일 계약 완료 봉 대비",
-          "kind": "futures"
+          "value": "78.34 USD/bbl",
+          "delta": "+2.97%",
+          "time": "12/17 04:30 KST · NYMEX 12/16 정산",
+          "basis": "WTI 원유 2027년 1월물 · 12/15 동일 계약 정산가 대비",
+          "kind": "close"
         },
         {
           "name": "금 2027년 2월물",
           "symbol": "COMEX:GCG2027",
-          "value": "3,648.30 USD/oz",
-          "delta": "−0.20%",
-          "time": "12/17 01:15 KST · COMEX · 체결 15분 완료 봉 · 마지막 확인",
-          "basis": "금 트로이온스 선물 · 12/16 23:15 KST 동일 계약 완료 봉 대비",
+          "value": "3,669.70 USD/oz",
+          "delta": "−1.83%",
+          "time": "12/17 05:57 KST · CME/COMEX 거래 화면 · 최종 체결 표시 · 10분 이상 지연",
+          "basis": "금 2027년 2월물 · 12/15 동일 계약 정산가 3,738.10 대비",
           "kind": "futures"
         }
       ]
@@ -764,35 +742,40 @@
       "headline": "비트코인 무기한",
       "detail": "",
       "refs": [
-        "bin05"
+        "bin07"
       ],
       "quotes": [
         {
           "name": "BTC 무기한",
           "symbol": "BINANCE:BTCUSDT.P",
-          "value": "43,761.20 USDT",
-          "delta": "+2.68%",
-          "time": "12/17 05:15 KST · Binance · 체결 15분 완료 봉",
-          "basis": "BTC/USDT · 12/17 03:15 KST 동일 계약 완료 봉 대비",
+          "value": "44,081.90 USDT",
+          "delta": "+0.73%",
+          "time": "12/17 07:15 KST · Binance · 체결 15분 완료 봉",
+          "basis": "BTC/USDT · 12/17 05:15 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         }
       ]
     }
   ],
   "outlook": {
-    "title": "미국 반등의 지속성은 마감 시장 폭이 가른다",
-    "lead": "나스닥100이 러셀2000보다 강하고 VIX는 전일 종가 아래여서 주식 쪽 긴장은 완화됐습니다. 뉴욕 마감까지 NYSE·나스닥 순상승 종목이 함께 양수로 돌아서고 러셀2000이 오후 수준을 지키면 반등이 넓어진 것으로 판단하겠습니다. VIX가 전일 종가 25.40을 다시 넘고 소형주도 상승분을 잃으면 경계를 높이겠습니다.",
+    "title": "아시아 개장 전, 기술주 반등의 확산은 아직 불확실",
+    "lead": "미국 반도체주 반등은 한국·일본 기술주에 우호적인 신호입니다. 다만 직전 도쿄장에서는 하락 종목이 많았고 뉴질랜드 소형주도 장 초반 약합니다. 한국·일본 개장 첫 30분에 기술주 강세와 함께 양국 시장에서 상승 종목이 하락 종목을 앞서고 달러/원·달러/엔이 개장 수준을 웃돌지 않으면 반등이 넓어진 것으로 판단하겠습니다.",
     "focus": [],
     "watch": [
       {
-        "label": "06:00 KST",
-        "title": "미국 정규장 마감",
-        "description": "NYSE·나스닥 순상승 종목과 러셀2000 마감 수준을 대조합니다."
+        "label": "09:00 KST",
+        "title": "한국·일본 현물 개장",
+        "description": "반도체뿐 아니라 시장 전반에 매수세가 퍼지는지 거래소 상승·하락 종목 수와 원·엔 환율을 확인합니다."
       },
       {
-        "label": "12/17 22:15 KST",
-        "title": "ECB 정책 발표",
-        "description": "정책 결정 뒤 독일 국채금리와 유럽 은행주의 동반 반응을 확인합니다."
+        "label": "09:30 KST",
+        "title": "호주 11월 고용",
+        "description": "고용과 실업률이 엇갈리는지 확인하고 호주 국채·호주달러 반응을 봅니다."
+      },
+      {
+        "label": "12/17~18",
+        "title": "일본은행 금융정책결정회의",
+        "description": "정책 결정과 향후 금리 경로가 엔화와 은행주에 미치는 영향을 확인합니다."
       }
     ]
   },
@@ -997,11 +980,6 @@
       "detail": "12/16 경기 활동과 고금리의 수요 영향",
       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/eurozone-flash-pmi-slips-to-six-month-low-in-december-as-higher-interest-rates-take-a-growing-toll"
     },
-    "alp03": {
-      "name": "Alpaca · 미국 주식 SIP 체결 데이터",
-      "detail": "12/17 01:15 및 03:15 KST 종료 15분 봉",
-      "url": "https://docs.alpaca.markets/docs/about-market-data-api"
-    },
     "ny03": {
       "name": "NYSE · 거래시간과 휴장일",
       "detail": "12/16 13:15 EST 정규장 중 · 16:00 EST 마감",
@@ -1052,11 +1030,6 @@
       "detail": "12/17 03:15 KST · CME · 체결 15분 완료 봉 · 12/17 01:15 KST 동일 계약 완료 봉 대비",
       "url": "https://www.tradingview.com/symbols/CME_MINI-ESH2027/"
     },
-    "soxx03": {
-      "name": "iShares · 반도체 ETF",
-      "detail": "SOXX의 투자 대상과 운용 목적",
-      "url": "https://www.ishares.com/us/products/239705/ishares-pihl-semiconductor-etf"
-    },
     "q03_CME_MININQH2027": {
       "name": "TradingView · CME_MINI:NQH2027",
       "detail": "12/17 03:15 KST · CME · 체결 15분 완료 봉 · 12/17 01:15 KST 동일 계약 완료 봉 대비",
@@ -1076,11 +1049,6 @@
       "name": "Apple · 마이크론 공동 발표",
       "detail": "12/16 전략 계약 및 버지니아 LPDDR5X 생산 계획",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-    },
-    "micron03": {
-      "name": "Micron · 투자자 공시",
-      "detail": "12/16 협력 계약과 약 85억 달러 직접 금융 약정",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
     },
     "cme_break07": {
       "name": "CME · 주요 미국 주가지수 선물 거래시간",
@@ -1147,60 +1115,100 @@
       "detail": "12/17 01:15 KST · COMEX · 체결 15분 완료 봉 · 금 트로이온스 선물 · 12/16 23:15 KST 동일 계약 완료 봉 대비",
       "url": "https://www.tradingview.com/symbols/COMEX-GCG2027/"
     },
-    "ecb03": {
-      "name": "ECB · 12월 17일 통화정책 기자회견",
-      "detail": "14:15 CET 정책 결정 공개",
-      "url": "https://www.ecb.europa.eu/press/press_conference/html/index.ff.html"
-    },
-    "index05": {
-      "name": "SquawkFlow · 미국 현물 지수 시세",
-      "detail": "12/16 14:44 EST · S&P 500, 나스닥100, 다우, 러셀2000 및 VIX · 지연 가능",
-      "url": "https://squawkflow.com/market-today"
-    },
-    "ap05": {
-      "name": "AP · 뉴욕 정규장 오후 원보도",
-      "detail": "12/16 14:45 EST 다우·S&P 500과 기술주 장중 반등",
-      "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf"
-    },
-    "breadth05": {
-      "name": "InsiderFinance · 거래소별 상승·하락 집계",
-      "detail": "12/16 13:44 EST 보통주·ADR 표본 · NYSE 954/874 · 나스닥 1428/1672",
-      "url": "https://www.insiderfinance.io/market-breadth"
-    },
-    "g17_05": {
-      "name": "미 연준 · 산업생산 G.17",
-      "detail": "11월 1차 추계 및 10월 수정치 · 12/16 09:15 EST",
-      "url": "https://www.federalreserve.gov/releases/g17/current/"
-    },
-    "fed_calendar05": {
-      "name": "미 연준 · 경제통계 발표 일정",
-      "detail": "12/16 G.17 09:15 EST",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-    },
     "ny05": {
       "name": "NYSE · 정규 거래시간과 휴장일",
       "detail": "12/16 정규 거래일 · 15:15 EST 현재 정규장, 16:00 EST 마감",
       "url": "https://www.nyse.com/trade/hours-calendars"
-    },
-    "tres05": {
-      "name": "WSJ · 국채금리 장중 원보도",
-      "detail": "12/16 11:28 EST 보도 · 미국 10년물 4.867%",
-      "url": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de"
     },
     "hk_close05": {
       "name": "HKEX · 항셍지수 시장 개요",
       "detail": "12/16 16:29 HKT 공개값 21,956.81",
       "url": "https://www.hkex.com.hk/?sc_lang=enHKEXWelcome"
     },
-    "bin05": {
-      "name": "Binance · BTCUSDT 무기한 체결 봉",
-      "detail": "12/17 03:15·05:15 KST 종료 15분 봉의 체결 종가",
-      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1797444000000&endTime=1797452099999&limit=12"
-    },
     "hsi_feed05": {
       "name": "MarketScreener · TTMZero 항셍지수 종가",
       "detail": "12/16 16:08:48 HKT 마감값 21,956.81",
       "url": "https://hk.marketscreener.com/quote/index/HONG-KONG-HANG-SENG-101835/"
+    },
+    "nzx07": {
+      "name": "NZX · S&P/NZX 50 및 섹터 지수",
+      "detail": "거래소 12/17 11:11 NZDT 공개값 · 20분 지연",
+      "url": "https://www.nzx.com/markets/indices?isin=NZ50"
+    },
+    "nz_gdp07": {
+      "name": "Reuters · 뉴질랜드 3분기 GDP 원보도",
+      "detail": "12/17 06:52 KST · Stats NZ 발표와 시장 전망 비교",
+      "url": "https://www.reuters.com/world/asia-pacific/new-zealand-economy-grows-q3-misses-forecasts-2026-12-16/"
+    },
+    "nz_cal07": {
+      "name": "Stats NZ · 발표 일정",
+      "detail": "12/17 10:45 NZDT · 06:45 KST 3분기 GDP",
+      "url": "https://www.stats.govt.nz/release-calendar/"
+    },
+    "boj07": {
+      "name": "일본은행 · 금융정책결정회의 일정",
+      "detail": "12/17~18 도쿄 · 정책 결정 회의",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    "abs07": {
+      "name": "호주 통계청 · 노동력 조사",
+      "detail": "11월 고용 12/17 11:30 AEDT · 09:30 KST",
+      "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia"
+    },
+    "ap07": {
+      "name": "AP · 12/16 미국 주요 지수 종가",
+      "detail": "12/17 06:00 KST 정규장 종가 · S&P 500·다우·러셀2000",
+      "url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073"
+    },
+    "ndx07": {
+      "name": "Yahoo Finance · Nasdaq GIDS 나스닥100 일별 시세",
+      "detail": "12/16 정규장 종가 26,308.43 · 12/15 종가 25,728.48",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+    },
+    "breadth07": {
+      "name": "Reuters · 미국 정규장 마감 원보도",
+      "detail": "12/16 마감 거래소별 상승/하락 종목 비율과 반도체주",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+    },
+    "vix07": {
+      "name": "Cboe · VIX 시세 대시보드",
+      "detail": "12/16 15:35:31 EST 지연 표시 관측 · 12/15 종가 25.40",
+      "url": "https://www.cboe.com/data/quotes/vix/metrics"
+    },
+    "us_yield07": {
+      "name": "Equibles · 미 국채 수익률 장중 시세",
+      "detail": "12/16 15:00 EST 10년물 4.895% · 15분 지연",
+      "url": "https://equibles.com/bond-yields"
+    },
+    "oil07": {
+      "name": "Reuters · 원유 선물 정산 원보도",
+      "detail": "12/16 WTI 근월물 정산과 재고·공급 우려",
+      "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+    },
+    "bin07": {
+      "name": "Binance · BTCUSDT 무기한 체결 봉",
+      "detail": "12/17 05:15·07:15 KST 종료 15분 체결 종가",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1797451200000&endTime=1797459299999&limit=12"
+    },
+    "cme_pause07": {
+      "name": "CME · E-mini S&P 500 계약 거래시간",
+      "detail": "미국 17:00~18:00 EST 일일 정지 · 07:00~08:00 KST",
+      "url": "https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500.contractSpecs.html"
+    },
+    "gold07": {
+      "name": "CME · COMEX 금 2월물",
+      "detail": "12/16 14:57:22 CST 표시값 · 지연 최소 10분",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold/specs?videoId=6369100509112"
+    },
+    "gold_settle07": {
+      "name": "CME · COMEX 금 정산",
+      "detail": "2027년 2월물 12/15 정산가 3,738.10 USD/oz",
+      "url": "https://www.cmegroup.com/markets/metals/precious/gold/settlements?videoId=6383579178112"
+    },
+    "gold_story07": {
+      "name": "Reuters · 금 시장 원보도",
+      "detail": "12/16 달러와 미 국채 수익률의 금 가격 영향",
+      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/"
     }
   }
 }
