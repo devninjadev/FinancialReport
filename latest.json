@@ -1,100 +1,82 @@
 {
   "meta": {
-    "asOf": "2026-12-17T21:15:00+09:00",
+    "asOf": "2026-12-17T23:15:00+09:00",
     "session": "us",
     "sessionLabel": "미국 · 프리마켓",
-    "headline": "미국 장전 지수 연계 계약 상승, 10년물 4.951%",
+    "headline": "미국 수입물가 상승, 개장 전 나스닥100 선물 약화",
     "lead": ""
   },
   "signals": [
     {
       "name": "나스닥100 연계 무기한",
-      "value": "26,750.00 USDT",
-      "delta": "+0.09%",
-      "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+      "value": "26,700.00 USDT",
+      "delta": "−0.19%",
+      "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
     },
     {
       "name": "S&P 500 연계 무기한",
-      "value": "7,057.20 USDT",
-      "delta": "+0.03%",
-      "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+      "value": "7,050.20 USDT",
+      "delta": "−0.10%",
+      "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
     },
     {
       "name": "다우 산업평균 연계 무기한",
-      "value": "48,233.51 USDT",
-      "delta": "+0.08%",
-      "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+      "value": "48,174.49 USDT",
+      "delta": "−0.12%",
+      "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
     },
     {
       "name": "러셀2000 연계 무기한",
-      "value": "2,612.62 USDT",
-      "delta": "+0.15%",
-      "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+      "value": "2,615.92 USDT",
+      "delta": "+0.13%",
+      "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
     }
   ],
   "risk": [
     {
       "id": "asia",
       "level": null,
-      "headline": "아시아 · 잠정 주의, 일본 변동성 완화와 홍콩 약세",
-      "body": "일본 변동성은 하락했으나 상승폭은 닛케이와 TOPIX에서 차이가 났고 홍콩은 약세로 마감했습니다. 도쿄 프라임 상승 우위는 오전 마감 기준이며 대만은 재할인율을 2.125%로 올렸습니다.",
-      "time": "12/17 21:15 KST · 아시아 마감 기준",
+      "headline": "아시아 · 잠정 주의, 일본 강세와 홍콩 약세가 엇갈림",
+      "body": "일본은 변동성이 낮아지며 상승했지만 홍콩은 하락 마감했습니다. 도쿄 프라임은 오전 마감 기준 상승 종목이 우세했고, 엔화는 직전 회차보다 강했습니다.",
+      "time": "12/17 23:15 KST · 현지 정규장 마감 및 이후 환율",
       "refs": [
-        "t17_KRXKOSPI",
-        "nikkei_off17",
-        "t17_TSETOPIX",
-        "t17_HSIHSI",
         "jp_vol17",
+        "nikkei_off17",
+        "t17_HSIHSI",
         "jp_breadth15",
-        "t17_FX_IDCUSDKRW",
-        "taiwan19",
-        "t19_FX_IDCUSDKRW"
+        "t23_FXUSDJPY"
       ]
     },
     {
       "id": "europe",
       "level": null,
-      "headline": "유럽 · 잠정 주의, 영국 동결에도 유로존 금리 부담",
-      "body": "유럽의 금리 부담은 이어집니다. 영란은행은 4%를 유지했고 독일 10년물은 3.149%(21:15 KST)로 올랐습니다. VSTOXX 2월물 21.05(21:15 KST), 유로 하이일드 OAS 3.67%p(12/15). 유럽 전체 상승·하락 종목 수는 미확인입니다.",
-      "time": "12/17 21:15 KST · 유럽 정규장",
+      "headline": "유럽 · 잠정 주의, ECB 인상 뒤 금리 부담",
+      "body": "독일 10년물은 3.160%로 올랐고 STOXX 600의 상승폭은 줄었습니다. VSTOXX 2월물 21.10(23:00 KST), 유로 하이일드 OAS 3.67%p(12/15). 유럽 전체 시장 폭은 미확인입니다.",
+      "time": "12/17 23:15 KST · 유럽 정규장",
       "refs": [
-        "reut_eu17",
-        "t17_TVCSXXP",
-        "t17_EUREXFVSG2027",
-        "t17_TVCDE10Y",
+        "ecb_reut23",
+        "t23_TVCDE10Y",
+        "t23_TVCSXXP",
+        "t23_EUREXFVSG2027",
         "oas_eu03",
-        "t19_TVCDE10Y",
-        "t19_EUREXFVSG2027",
-        "t19_TVCSXXP",
-        "t19_TVCSX7E",
-        "boe_dec21",
-        "t21_TVCDE10Y",
-        "t21_EUREXFVSG2027",
-        "t21_TVCSXXP"
+        "ecb_rate23"
       ]
     },
     {
       "id": "us",
       "level": 2,
-      "headline": "미국 · 주의, 선물 상승과 장기금리 상승 동반",
-      "body": "주의를 유지합니다. 장전 VIX 22.01·미 10년물 4.951%(21:15 KST). 나스닥 +376개·NYSE −55개(12/16 마감), OAS 3.91%p·SOFR 4.20%(12/15).",
-      "time": "12/17 21:15 KST · 뉴욕 프리마켓",
+      "headline": "미국 · 주의, 기술주 선물 약화에도 VIX는 전일 종가 아래",
+      "body": "주의를 유지합니다. 나스닥 선물이 밀렸고 VIX는 22.04, 미 10년물은 4.947%입니다. NYSE −55개·나스닥 +376개(12/16 마감), OAS 3.91%p(12/15)·SOFR 4.18%(12/16).",
+      "time": "12/17 23:15 KST · 뉴욕 프리마켓",
       "refs": [
-        "t17_CBOEVIX",
-        "t17_USIADD",
-        "t17_USIADDQ",
-        "t17_TVCUS10Y",
-        "oas_us03",
-        "ny_sofr23",
-        "t17_MEXCNAS100USDTP",
-        "mexc_index09",
-        "t19_TVCUS10Y",
-        "t19_MEXCNAS100USDTP",
+        "t23_CME_MININQH2027",
+        "t23_CBOEVIX",
+        "t23_TVCUS10Y",
         "vix_gth19",
-        "t19_CBOEVIX",
-        "t21_CBOEVIX",
-        "t21_TVCUS10Y",
-        "t21_CME_MININQH2027"
+        "breadth_add23",
+        "breadth_addq23",
+        "oas_us03",
+        "nyt_sofr23"
       ]
     }
   ],
@@ -104,96 +86,80 @@
       "name": "아시아",
       "english": "Asia",
       "session": "아시아 주요 현물 정규장 마감 · 일부 지수 연계 무기한 거래",
-      "headline": "한·일 강세 마감, 홍콩·상하이는 약세",
+      "headline": "한국·일본 상승 마감, 홍콩·중국 본토 약세",
       "analysis": "",
       "refs": [
-        "t17_BYBITEWYUSDTP",
-        "ewy17",
-        "ishares_ewy17",
-        "t17_TOOBITJPN225USDTP",
-        "toobit_index",
-        "t17_TOOBITHK50USDTP",
-        "hk_contract17",
-        "t17_TOOBITTW88USDTP",
-        "t17_TOOBITAUS200USDTP",
+        "t23_BYBITEWYUSDTP",
+        "t23_TOOBITJPN225USDTP",
+        "t23_TOOBITHK50USDTP",
+        "t23_TOOBITTW88USDTP",
+        "t23_TOOBITAUS200USDTP",
         "t17_KRXKOSPI",
         "nikkei_off17",
         "t17_HSIHSI",
         "t17_SSE000001",
         "t17_TSETOPIX",
         "t17_KRXKOSDAQ",
+        "twclose15",
+        "auclose15",
+        "nzclose15",
+        "ewy17",
+        "ishares_ewy17",
+        "toobit_index",
+        "hk_contract17",
         "krx_hours",
         "jpx_cash07",
         "twse_hours",
         "asx_sess15",
         "nzx_hours",
         "hk_hours13",
-        "sse_hours",
-        "jp_breadth15",
-        "kr_mid13",
-        "twclose15",
-        "auclose15",
-        "nzclose15",
-        "cbc13",
-        "boj07",
-        "aapl_micron17",
-        "t19_BYBITEWYUSDTP",
-        "t19_TOOBITJPN225USDTP",
-        "t19_TOOBITHK50USDTP",
-        "t19_TOOBITTW88USDTP",
-        "t19_TOOBITAUS200USDTP",
-        "taiwan19",
-        "t21_BYBITEWYUSDTP",
-        "t21_TOOBITJPN225USDTP",
-        "t21_TOOBITHK50USDTP",
-        "t21_TOOBITTW88USDTP",
-        "t21_TOOBITAUS200USDTP"
+        "sse_hours"
       ],
       "quotes": [
         {
           "name": "EWY 한국 주식 ETF 무기한",
           "symbol": "BYBIT:EWYUSDT.P",
           "kind": "perpetual",
-          "value": "124.47 USDT",
-          "delta": "+0.10%",
-          "time": "12/17 21:15 KST · Bybit · 체결 15분 완료 봉",
-          "basis": "iShares MSCI South Korea ETF(EWY) 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "123.88 USDT",
+          "delta": "−0.47%",
+          "time": "12/17 23:15 KST · Bybit · 체결 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF(EWY) 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "닛케이225 연계 무기한",
           "symbol": "TOOBIT:JPN225USDT.P",
           "kind": "perpetual",
-          "value": "372.15 USDT",
-          "delta": "+0.05%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Nikkei 225 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "371.69 USDT",
+          "delta": "−0.12%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Nikkei 225 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "항셍지수 연계 무기한",
           "symbol": "TOOBIT:HK50USDT.P",
           "kind": "perpetual",
-          "value": "2,793.55 USDT",
-          "delta": "0.00%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Hang Seng Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "2,797.79 USDT",
+          "delta": "+0.15%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Hang Seng Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "대만 가권 연계 무기한",
           "symbol": "TOOBIT:TW88USDT.P",
           "kind": "perpetual",
-          "value": "3,200.15 USDT",
+          "value": "3,200.21 USDT",
           "delta": "0.00%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Taiwan Weighted Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Taiwan Weighted Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "S&P/ASX 200 연계 무기한",
           "symbol": "TOOBIT:AUS200USDT.P",
           "kind": "perpetual",
-          "value": "5,609.83 USDT",
-          "delta": "+0.02%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "S&P/ASX 200 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "5,626.74 USDT",
+          "delta": "+0.30%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "S&P/ASX 200 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "코스피",
@@ -282,74 +248,60 @@
       "id": "europe",
       "name": "유럽",
       "english": "Europe",
-      "session": "유럽 정규장 · 런던 12:15 GMT · 중부유럽 13:15 CET",
-      "headline": "영란은행 4% 동결, ECB 결정 대기",
-      "analysis": "영란은행은 임금 상승 둔화와 에너지 가격 하락을 점검하며 금리를 동결했습니다. 인상에 표를 던진 위원도 네 명이어서 향후 긴축 경로에는 불확실성이 남았습니다.",
+      "session": "유럽 정규장 · 런던 14:15 GMT · 중부유럽 15:15 CET",
+      "headline": "ECB 인상 뒤 독일 금리 상승, 유럽 주가 상승폭 축소",
+      "analysis": "ECB는 에너지 가격 충격이 물가 전반으로 번지는 것을 막기 위해 금리를 올렸습니다. 독일 단기금리의 결정 직후 반응에서 추가 긴축 가능성이 반영됐을 수 있습니다.",
       "refs": [
-        "t17_TVCSXXP",
-        "t17_TVCSX5E",
-        "t17_FTSEUKX",
-        "t17_TVCSX7E",
-        "q03_XETRDAX",
-        "q11_EURONEXTPX1",
-        "reut_eu17",
+        "t23_TVCSXXP",
+        "t23_TVCSX5E",
+        "t23_XETRDAX",
+        "t23_EURONEXTPX1",
+        "t23_FTSEUKX",
+        "t23_TVCSX7E",
         "ecb17",
-        "boe17",
+        "ecb_reut23",
+        "boe_dec21",
         "eu_hours17",
         "xetra",
         "ftse_hours",
         "stoxx17",
         "euro_official",
-        "eu_close03",
-        "cac_1m17",
-        "t19_TVCSXXP",
-        "t19_TVCSX5E",
-        "t19_XETRDAX",
-        "t19_EURONEXTPX1",
-        "t19_FTSEUKX",
-        "t19_TVCSX7E",
-        "t21_TVCSXXP",
-        "t21_TVCSX5E",
-        "t21_XETRDAX",
-        "t21_EURONEXTPX1",
-        "t21_FTSEUKX",
-        "t21_TVCSX7E",
-        "boe_dec21"
+        "ecb_rate23"
       ],
       "quotes": [
         {
           "name": "STOXX 유럽 600",
           "symbol": "TVC:SXXP",
           "kind": "cash",
-          "value": "635.14 pt",
-          "delta": "+0.97%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "633.84 pt",
+          "delta": "+0.76%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "유로스톡스50",
           "symbol": "TVC:SX5E",
           "kind": "cash",
-          "value": "6,028.39 pt",
-          "delta": "+1.34%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "6,013.88 pt",
+          "delta": "+1.10%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "DAX",
           "symbol": "XETR:DAX",
-          "value": "25,067.71 pt",
-          "delta": "+0.98%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "25,059.87 pt",
+          "delta": "+0.95%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비",
           "kind": "cash"
         },
         {
           "name": "CAC 40",
           "symbol": "EURONEXT:PX1",
-          "value": "8,046.38 pt",
-          "delta": "+0.42%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "8,042.67 pt",
+          "delta": "+0.37%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비",
           "kind": "cash"
         },
@@ -357,18 +309,18 @@
           "name": "FTSE 100",
           "symbol": "FTSE:UKX",
           "kind": "cash",
-          "value": "10,563.88 pt",
-          "delta": "+0.64%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "10,547.99 pt",
+          "delta": "+0.49%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "유로스톡스 은행",
           "symbol": "TVC:SX7E",
           "kind": "cash",
-          "value": "269.06 pt",
-          "delta": "+1.83%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "267.77 pt",
+          "delta": "+1.34%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         }
       ]
@@ -377,195 +329,173 @@
       "id": "us",
       "name": "미국",
       "english": "US",
-      "session": "미국 프리마켓 · 뉴욕 07:15 EST · 현물 지수 정규장 전",
-      "headline": "미국 네 지수 연계 계약 모두 직전 회차보다 상승",
-      "analysis": "Reuters는 메모리 공급 계약과 대중 반도체 수출 완화 기대가 반도체주 매수에 힘을 보탰다고 전했습니다.",
+      "session": "미국 프리마켓 · 뉴욕 09:15 EST · 정규장 09:30 EST 개장",
+      "headline": "장전 나스닥100 약세, 러셀2000 연계 계약은 상승",
+      "analysis": "",
       "refs": [
-        "t17_MEXCSP500USDTP",
+        "t23_MEXCSP500USDTP",
+        "t23_MEXCNAS100USDTP",
+        "t23_MEXCUS30USDTP",
+        "t23_TOOBITUS2000USDTP",
         "mexc_index09",
-        "t17_MEXCNAS100USDTP",
-        "t17_MEXCUS30USDTP",
-        "t17_TOOBITUS2000USDTP",
         "toobit_index",
-        "ny05",
-        "cme_pause07",
-        "micron17",
-        "ibd17",
-        "t19_MEXCSP500USDTP",
-        "t19_MEXCNAS100USDTP",
-        "t19_MEXCUS30USDTP",
-        "t19_TOOBITUS2000USDTP",
         "arca19",
-        "us_mw19",
-        "aapl_micron17",
-        "t21_MEXCSP500USDTP",
-        "t21_MEXCNAS100USDTP",
-        "t21_MEXCUS30USDTP",
-        "t21_TOOBITUS2000USDTP",
-        "us_reut21"
+        "cme_pause07",
+        "bls23",
+        "dol23"
       ],
       "quotes": [
         {
           "name": "S&P 500 연계 무기한",
           "symbol": "MEXC:SP500USDT.P",
           "kind": "perpetual",
-          "value": "7,057.20 USDT",
-          "delta": "+0.03%",
-          "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉",
-          "basis": "S&P 500 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "7,050.20 USDT",
+          "delta": "−0.10%",
+          "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉",
+          "basis": "S&P 500 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "나스닥100 연계 무기한",
           "symbol": "MEXC:NAS100USDT.P",
           "kind": "perpetual",
-          "value": "26,750.00 USDT",
-          "delta": "+0.09%",
-          "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉",
-          "basis": "Nasdaq-100 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "26,700.00 USDT",
+          "delta": "−0.19%",
+          "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉",
+          "basis": "Nasdaq-100 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "다우 산업평균 연계 무기한",
           "symbol": "MEXC:US30USDT.P",
           "kind": "perpetual",
-          "value": "48,233.51 USDT",
-          "delta": "+0.08%",
-          "time": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉",
-          "basis": "Dow Jones Industrial Average 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "48,174.49 USDT",
+          "delta": "−0.12%",
+          "time": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉",
+          "basis": "Dow Jones Industrial Average 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "러셀2000 연계 무기한",
           "symbol": "TOOBIT:US2000USDT.P",
           "kind": "perpetual",
-          "value": "2,612.62 USDT",
-          "delta": "+0.15%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Russell 2000 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "2,615.92 USDT",
+          "delta": "+0.13%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Russell 2000 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         }
       ]
     }
   ],
   "news": [
     {
-      "tag": "미국 · 반도체",
-      "time": "12/17 19:19 KST 보도",
-      "title": "미국 반도체주 프리마켓 반등, Micron 실적 대기",
-      "fact": "Reuters는 Broadcom·Intel·AMD가 프리마켓에서 상승했다고 전했습니다. Micron 실적 설명회는 12/18 06:30 KST입니다.",
-      "why": "메모리 가격과 공급 전망을 확인하면 협력 발표에 반영된 수요 기대를 점검할 수 있습니다.",
+      "tag": "미국 · 물가",
+      "scope": "us",
+      "time": "12/17 22:30 KST 공표",
+      "title": "미국 수입물가 0.8% 상승, 연료 제외 0.9%",
+      "fact": "11월 수입물가는 전월보다 0.8% 올랐고, 연료 제외 수입물가는 0.9% 상승했습니다. 수출물가는 0.7% 내렸습니다.",
+      "why": "자본재 수입가격은 전월보다 1.8% 올랐습니다. 컴퓨터·반도체 등 장비 가격 상승이 기업의 설비투자 비용으로 이어지는지 볼 대목입니다.",
       "refs": [
-        "us_reut21",
-        "micron17",
-        "aapl_micron17"
-      ],
-      "scope": "us"
+        "bls23"
+      ]
+    },
+    {
+      "tag": "미국 · 고용",
+      "scope": "us",
+      "time": "12/17 22:30 KST 공표",
+      "title": "미국 신규 실업수당 청구 감소, 계속 청구 증가",
+      "fact": "12월 12일 종료 주간 신규 청구는 18만1천 건으로 수정된 직전 주보다 1만4천 건 줄었습니다. 12월 5일 종료 주간 계속 청구는 168만3천 건으로 3만 건 늘었습니다.",
+      "why": "신규 해고의 흐름과 실직자의 재취업 여건이 같은 방향으로 개선되는지 보려면 두 지표를 함께 확인해야 합니다.",
+      "refs": [
+        "dol23"
+      ]
+    },
+    {
+      "tag": "유럽 · 통화정책",
+      "scope": "europe",
+      "time": "12/17 22:15 KST 결정",
+      "title": "ECB, 예금금리를 2.75%로 인상",
+      "fact": "ECB는 예금금리를 2.50%에서 2.75%로 올리기로 했습니다. 새 금리는 12월 23일부터 적용됩니다. 영란은행은 이날 5대 4로 기준금리 4%를 유지했습니다.",
+      "why": "ECB는 에너지 가격 상승이 다른 품목 물가로 번지는 것을 경계합니다. 영국과 유로존의 정책 차이는 양쪽 단기금리에 다르게 반영될 수 있습니다.",
+      "refs": [
+        "ecb17",
+        "ecb_reut23",
+        "boe_dec21",
+        "ecb_rate23"
+      ]
     }
   ],
   "assets": [
     {
       "id": "equity",
       "label": "주식",
-      "headline": "미국 주요 지수 선물 직전 회차보다 상승",
+      "headline": "나스닥 선물 하락, 러셀2000 선물은 소폭 상승",
       "detail": "",
       "refs": [
-        "t17_TVCSXXP",
-        "t17_TVCSX5E",
-        "t17_FTSEUKX",
-        "t17_TVCSX7E",
-        "t17_BYBITEWYUSDTP",
-        "ewy17",
-        "ishares_ewy17",
-        "t17_TOOBITJPN225USDTP",
-        "toobit_index",
-        "t17_TOOBITHK50USDTP",
-        "hk_contract17",
-        "t17_TOOBITTW88USDTP",
-        "t17_TOOBITAUS200USDTP",
+        "t23_TVCSXXP",
+        "t23_TVCSX5E",
+        "t23_XETRDAX",
+        "t23_EURONEXTPX1",
+        "t23_FTSEUKX",
+        "t23_TVCSX7E",
+        "t23_BYBITEWYUSDTP",
+        "t23_TOOBITJPN225USDTP",
+        "t23_TOOBITHK50USDTP",
+        "t23_TOOBITTW88USDTP",
+        "t23_TOOBITAUS200USDTP",
+        "t23_CME_MINIESH2027",
+        "t23_CME_MININQH2027",
+        "t23_CBOT_MINIYMH2027",
+        "t23_CME_MINIRTYH2027",
         "t17_KRXKOSPI",
         "nikkei_off17",
         "t17_HSIHSI",
         "t17_SSE000001",
         "t17_TSETOPIX",
         "t17_KRXKOSDAQ",
-        "t17_USIADD",
-        "t17_USIADDQ",
-        "t17_CME_MINIESH2027",
-        "t17_CME_MININQH2027",
-        "t17_CBOT_MINIYMH2027",
-        "t17_CME_MINIRTYH2027",
-        "reut_eu17",
-        "ap07",
-        "ndx07",
-        "cme_pause07",
-        "ny05",
         "twclose15",
         "auclose15",
         "nzclose15",
-        "cac_1m17",
-        "q03_XETRDAX",
-        "t19_TVCSXXP",
-        "t19_TVCSX5E",
-        "t19_XETRDAX",
-        "t19_EURONEXTPX1",
-        "t19_FTSEUKX",
-        "t19_TVCSX7E",
-        "t19_BYBITEWYUSDTP",
-        "t19_TOOBITJPN225USDTP",
-        "t19_TOOBITHK50USDTP",
-        "t19_TOOBITTW88USDTP",
-        "t19_TOOBITAUS200USDTP",
-        "t19_CME_MINIESH2027",
-        "t19_CME_MININQH2027",
-        "t19_CBOT_MINIYMH2027",
-        "t19_CME_MINIRTYH2027",
-        "t21_TVCSXXP",
-        "t21_TVCSX5E",
-        "t21_XETRDAX",
-        "t21_EURONEXTPX1",
-        "t21_FTSEUKX",
-        "t21_TVCSX7E",
-        "t21_BYBITEWYUSDTP",
-        "t21_TOOBITJPN225USDTP",
-        "t21_TOOBITHK50USDTP",
-        "t21_TOOBITTW88USDTP",
-        "t21_TOOBITAUS200USDTP",
-        "t21_CME_MINIESH2027",
-        "t21_CME_MININQH2027",
-        "t21_CBOT_MINIYMH2027",
-        "t21_CME_MINIRTYH2027"
+        "ap07",
+        "ndx07",
+        "breadth_add23",
+        "breadth_addq23",
+        "cme_pause07",
+        "ewy17",
+        "toobit_index",
+        "hk_contract17"
       ],
       "quotes": [
         {
           "name": "STOXX 유럽 600",
           "symbol": "TVC:SXXP",
           "kind": "cash",
-          "value": "635.14 pt",
-          "delta": "+0.97%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "633.84 pt",
+          "delta": "+0.76%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "유로스톡스50",
           "symbol": "TVC:SX5E",
           "kind": "cash",
-          "value": "6,028.39 pt",
-          "delta": "+1.34%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "6,013.88 pt",
+          "delta": "+1.10%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "DAX",
           "symbol": "XETR:DAX",
-          "value": "25,067.71 pt",
-          "delta": "+0.98%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "25,059.87 pt",
+          "delta": "+0.95%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비",
           "kind": "cash"
         },
         {
           "name": "CAC 40",
           "symbol": "EURONEXT:PX1",
-          "value": "8,046.38 pt",
-          "delta": "+0.42%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "8,042.67 pt",
+          "delta": "+0.37%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비",
           "kind": "cash"
         },
@@ -573,64 +503,64 @@
           "name": "FTSE 100",
           "symbol": "FTSE:UKX",
           "kind": "cash",
-          "value": "10,563.88 pt",
-          "delta": "+0.64%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "10,547.99 pt",
+          "delta": "+0.49%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "유로스톡스 은행",
           "symbol": "TVC:SX7E",
           "kind": "cash",
-          "value": "269.06 pt",
-          "delta": "+1.83%",
-          "time": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉",
+          "value": "267.77 pt",
+          "delta": "+1.34%",
+          "time": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규장 종가 대비"
         },
         {
           "name": "EWY 한국 주식 ETF 무기한",
           "symbol": "BYBIT:EWYUSDT.P",
           "kind": "perpetual",
-          "value": "124.47 USDT",
-          "delta": "+0.10%",
-          "time": "12/17 21:15 KST · Bybit · 체결 15분 완료 봉",
-          "basis": "iShares MSCI South Korea ETF(EWY) 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "123.88 USDT",
+          "delta": "−0.47%",
+          "time": "12/17 23:15 KST · Bybit · 체결 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF(EWY) 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "닛케이225 연계 무기한",
           "symbol": "TOOBIT:JPN225USDT.P",
           "kind": "perpetual",
-          "value": "372.15 USDT",
-          "delta": "+0.05%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Nikkei 225 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "371.69 USDT",
+          "delta": "−0.12%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Nikkei 225 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "항셍지수 연계 무기한",
           "symbol": "TOOBIT:HK50USDT.P",
           "kind": "perpetual",
-          "value": "2,793.55 USDT",
-          "delta": "0.00%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Hang Seng Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "2,797.79 USDT",
+          "delta": "+0.15%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Hang Seng Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "대만 가권 연계 무기한",
           "symbol": "TOOBIT:TW88USDT.P",
           "kind": "perpetual",
-          "value": "3,200.15 USDT",
+          "value": "3,200.21 USDT",
           "delta": "0.00%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "Taiwan Weighted Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "Taiwan Weighted Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "S&P/ASX 200 연계 무기한",
           "symbol": "TOOBIT:AUS200USDT.P",
           "kind": "perpetual",
-          "value": "5,609.83 USDT",
-          "delta": "+0.02%",
-          "time": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉",
-          "basis": "S&P/ASX 200 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "5,626.74 USDT",
+          "delta": "+0.30%",
+          "time": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉",
+          "basis": "S&P/ASX 200 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "코스피",
@@ -771,83 +701,68 @@
           "name": "E-mini S&P 500 3월물",
           "symbol": "CME_MINI:ESH2027",
           "kind": "futures",
-          "value": "7,121.50 pt",
-          "delta": "+0.05%",
-          "time": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉",
-          "basis": "S&P 500 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "7,114.25 pt",
+          "delta": "−0.10%",
+          "time": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉",
+          "basis": "S&P 500 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "E-mini 나스닥100 3월물",
           "symbol": "CME_MINI:NQH2027",
           "kind": "futures",
-          "value": "27,031.00 pt",
-          "delta": "+0.11%",
-          "time": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉",
-          "basis": "나스닥100 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "26,980.50 pt",
+          "delta": "−0.19%",
+          "time": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉",
+          "basis": "나스닥100 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "E-mini 다우 3월물",
           "symbol": "CBOT_MINI:YMH2027",
           "kind": "futures",
-          "value": "48,622.00 pt",
-          "delta": "+0.06%",
-          "time": "12/17 21:15 KST · CBOT Globex · 체결 15분 완료 봉",
-          "basis": "다우 산업평균 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "48,569.00 pt",
+          "delta": "−0.11%",
+          "time": "12/17 23:15 KST · CBOT Globex · 체결 15분 완료 봉",
+          "basis": "다우 산업평균 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "E-mini 러셀2000 3월물",
           "symbol": "CME_MINI:RTYH2027",
           "kind": "futures",
-          "value": "2,641.80 pt",
-          "delta": "+0.09%",
-          "time": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉",
-          "basis": "Russell 2000 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "2,643.40 pt",
+          "delta": "+0.06%",
+          "time": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉",
+          "basis": "Russell 2000 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         }
       ]
     },
     {
       "id": "rates",
       "label": "금리·변동성·신용",
-      "headline": "미국 10년물 상승, VIX는 전일 종가 아래",
+      "headline": "미국 10년물 소폭 하락, 독일 10년물 상승",
       "detail": "",
       "refs": [
-        "t17_CBOEVIX",
-        "t17_TVCUS10Y",
-        "t17_CBOEVXF2027",
-        "t17_CBOEVXG2027",
-        "t17_TVCDE10Y",
-        "t17_EUREXFVSG2027",
+        "t23_CBOEVIX",
+        "t23_TVCUS10Y",
+        "t23_CBOEVXF2027",
+        "t23_CBOEVXG2027",
+        "t23_TVCDE10Y",
+        "t23_EUREXFVSG2027",
+        "t23_TVCJP10Y",
+        "vix_gth19",
         "jp_vol17",
         "t17_HSIVHSI",
-        "t17_TVCJP10Y",
         "q15_TVCAU02Y",
         "oas_us03",
-        "ny_sofr23",
         "oas_eu03",
-        "eurex03",
-        "t19_TVCUS10Y",
-        "t19_CBOEVXF2027",
-        "t19_CBOEVXG2027",
-        "t19_TVCDE10Y",
-        "t19_EUREXFVSG2027",
-        "t19_TVCJP10Y",
-        "vix_gth19",
-        "t19_CBOEVIX",
-        "t21_CBOEVIX",
-        "t21_TVCUS10Y",
-        "t21_CBOEVXF2027",
-        "t21_CBOEVXG2027",
-        "t21_TVCDE10Y",
-        "t21_EUREXFVSG2027",
-        "t21_TVCJP10Y"
+        "nyt_sofr23"
       ],
       "quotes": [
         {
           "name": "VIX",
           "symbol": "CBOE:VIX",
-          "value": "22.01 pt",
-          "delta": "−1.76 pt",
-          "time": "12/17 21:15 KST · Cboe 글로벌 산출 · 15분 완료 봉",
+          "value": "22.04 pt",
+          "delta": "−1.73 pt",
+          "time": "12/17 23:15 KST · Cboe 글로벌 산출 · 15분 완료 봉",
           "basis": "12/16 동일 지수 정규 산출 종가 23.77 대비",
           "kind": "cash"
         },
@@ -855,46 +770,46 @@
           "name": "미국 10년물",
           "symbol": "TVC:US10Y",
           "kind": "cash",
-          "value": "4.951%",
-          "delta": "+1.20bp",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "4.947%",
+          "delta": "−0.40bp",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "VIX 선물 1월물",
           "symbol": "CBOE:VXF2027",
           "kind": "futures",
-          "value": "22.15 pt",
-          "delta": "+0.41%",
-          "time": "12/17 21:15 KST · CFE · 체결 15분 완료 봉",
-          "basis": "VIX 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "22.20 pt",
+          "delta": "+0.23%",
+          "time": "12/17 23:15 KST · CFE · 체결 15분 완료 봉",
+          "basis": "VIX 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "VIX 선물 2월물",
           "symbol": "CBOE:VXG2027",
           "kind": "futures",
-          "value": "22.40 pt",
-          "delta": "+0.31%",
-          "time": "12/17 21:15 KST · CFE · 체결 15분 완료 봉",
-          "basis": "VIX 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "22.42 pt",
+          "delta": "+0.09%",
+          "time": "12/17 23:15 KST · CFE · 체결 15분 완료 봉",
+          "basis": "VIX 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "독일 10년물",
           "symbol": "TVC:DE10Y",
           "kind": "cash",
-          "value": "3.149%",
-          "delta": "+0.59bp",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "3.160%",
+          "delta": "+1.09bp",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "VSTOXX 2월물",
           "symbol": "EUREX:FVSG2027",
           "kind": "futures",
-          "value": "21.05 pt",
-          "delta": "+0.10 pt",
-          "time": "12/17 21:15 KST · Eurex · 체결 15분 완료 봉",
-          "basis": "유로스톡스50 변동성 선물 2월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "21.10 pt",
+          "delta": "+0.72%",
+          "time": "12/17 23:00 KST · Eurex · 체결 15분 완료 봉 · 마지막 확인",
+          "basis": "유로스톡스50 변동성 선물 2월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "닛케이225 변동성 지수",
@@ -928,9 +843,9 @@
           "symbol": "TVC:JP10Y",
           "kind": "cash",
           "value": "2.678%",
-          "delta": "+0.50bp",
-          "time": "12/17 20:45 KST · TradingView · 15분 완료 봉 · 마지막 확인",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "delta": "0.00bp",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 20:45 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "미국 하이일드 OAS",
@@ -944,10 +859,10 @@
         {
           "name": "SOFR",
           "symbol": "FRED:SOFR",
-          "value": "4.20%",
-          "delta": "+6bp",
-          "time": "12/15 관측",
-          "basis": "12/14 동일 지표 대비",
+          "value": "4.18%",
+          "delta": "−2bp",
+          "time": "12/16 관측",
+          "basis": "12/15 동일 지표 대비",
           "kind": "close"
         },
         {
@@ -964,106 +879,90 @@
     {
       "id": "fx",
       "label": "외환",
-      "headline": "파운드 약세, 달러지수 소폭 상승",
+      "headline": "엔화 강세, 달러지수 보합권",
       "detail": "",
       "refs": [
-        "t17_TVCDXY",
-        "t17_FXEURUSD",
-        "t17_FXGBPUSD",
-        "t17_FX_IDCUSDKRW",
-        "t17_FXUSDJPY",
-        "t17_FXUSDCNH",
-        "q15_FXAUDUSD",
-        "q15_FXNZDUSD",
-        "t19_TVCDXY",
-        "t19_FXEURUSD",
-        "t19_FXGBPUSD",
-        "t19_FX_IDCUSDKRW",
-        "t19_FXUSDJPY",
-        "t19_FXUSDCNH",
-        "t19_FXAUDUSD",
-        "t19_FXNZDUSD",
-        "t21_TVCDXY",
-        "t21_FXEURUSD",
-        "t21_FXGBPUSD",
-        "t21_FX_IDCUSDKRW",
-        "t21_FXUSDJPY",
-        "t21_FXUSDCNH",
-        "t21_FXAUDUSD",
-        "t21_FXNZDUSD"
+        "t23_TVCDXY",
+        "t23_FXEURUSD",
+        "t23_FXGBPUSD",
+        "t23_FX_IDCUSDKRW",
+        "t23_FXUSDJPY",
+        "t23_FXUSDCNH",
+        "t23_FXAUDUSD",
+        "t23_FXNZDUSD"
       ],
       "quotes": [
         {
           "name": "달러지수",
           "symbol": "TVC:DXY",
           "kind": "cash",
-          "value": "106.350 pt",
-          "delta": "+0.06%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "106.340 pt",
+          "delta": "−0.01%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "유로/달러",
           "symbol": "FX:EURUSD",
           "kind": "cash",
-          "value": "1.06975 USD",
-          "delta": "−0.03%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "1.06901 USD",
+          "delta": "−0.07%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "파운드/달러",
           "symbol": "FX:GBPUSD",
           "kind": "cash",
-          "value": "1.27407 USD",
-          "delta": "−0.32%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "1.27465 USD",
+          "delta": "+0.05%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "달러/원",
           "symbol": "FX_IDC:USDKRW",
           "kind": "cash",
-          "value": "1,347.11 KRW",
-          "delta": "+0.10%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "1,345.98 KRW",
+          "delta": "−0.08%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "달러/엔",
           "symbol": "FX:USDJPY",
           "kind": "cash",
-          "value": "161.908 JPY",
-          "delta": "−0.01%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "161.409 JPY",
+          "delta": "−0.31%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "달러/역외위안",
           "symbol": "FX:USDCNH",
           "kind": "cash",
-          "value": "6.71236 CNH",
-          "delta": "−0.02%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "6.71365 CNH",
+          "delta": "+0.02%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "호주달러/달러",
           "symbol": "FX:AUDUSD",
           "kind": "cash",
-          "value": "0.64173 USD",
-          "delta": "0.00%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "0.64198 USD",
+          "delta": "+0.04%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         },
         {
           "name": "뉴질랜드달러/달러",
           "symbol": "FX:NZDUSD",
           "kind": "cash",
-          "value": "0.53188 USD",
-          "delta": "0.00%",
-          "time": "12/17 21:15 KST · TradingView · 15분 완료 봉",
-          "basis": "12/17 19:15 KST 동일 지표 완료 봉 대비"
+          "value": "0.53210 USD",
+          "delta": "+0.04%",
+          "time": "12/17 23:15 KST · TradingView · 15분 완료 봉",
+          "basis": "12/17 21:15 KST 동일 지표 완료 봉 대비"
         }
       ]
     },
@@ -1073,69 +972,60 @@
       "headline": "WTI 상승, 금 하락",
       "detail": "",
       "refs": [
-        "t17_NYMEXCLF2027",
-        "t17_COMEXGCG2027",
-        "t19_NYMEXCLF2027",
-        "t19_COMEXGCG2027",
-        "t21_NYMEXCLF2027",
-        "t21_COMEXGCG2027"
+        "t23_NYMEXCLF2027",
+        "t23_COMEXGCG2027"
       ],
       "quotes": [
         {
           "name": "WTI 2027년 1월물",
           "symbol": "NYMEX:CLF2027",
           "kind": "futures",
-          "value": "80.60 USD/bbl",
-          "delta": "+1.14%",
-          "time": "12/17 21:15 KST · NYMEX · 체결 15분 완료 봉",
-          "basis": "WTI 2027년 1월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "81.21 USD/bbl",
+          "delta": "+0.76%",
+          "time": "12/17 23:15 KST · NYMEX · 체결 15분 완료 봉",
+          "basis": "WTI 2027년 1월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         },
         {
           "name": "금 2027년 2월물",
           "symbol": "COMEX:GCG2027",
           "kind": "futures",
-          "value": "3,697.50 USD/oz",
-          "delta": "−0.11%",
-          "time": "12/17 21:15 KST · COMEX · 체결 15분 완료 봉",
-          "basis": "금 2027년 2월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비"
+          "value": "3,688.40 USD/oz",
+          "delta": "−0.25%",
+          "time": "12/17 23:15 KST · COMEX · 체결 15분 완료 봉",
+          "basis": "금 2027년 2월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비"
         }
       ]
     },
     {
       "id": "crypto",
       "label": "디지털자산",
-      "headline": "BTC 무기한 상승",
+      "headline": "BTC 무기한 하락",
       "detail": "",
       "refs": [
-        "bin21"
+        "t23_BINANCEBTCUSDTP"
       ],
       "quotes": [
         {
           "name": "BTC 무기한",
           "symbol": "BINANCE:BTCUSDT.P",
-          "value": "45,718.30 USDT",
-          "delta": "+1.27%",
-          "time": "12/17 21:15 KST · Binance · 체결 15분 완료 봉",
-          "basis": "BTC/USDT · 12/17 19:15 KST 동일 계약 완료 봉 대비",
+          "value": "45,388.80 USDT",
+          "delta": "−0.72%",
+          "time": "12/17 23:15 KST · Binance · 체결 15분 완료 봉",
+          "basis": "BTC/USDT · 12/17 21:15 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         }
       ]
     }
   ],
   "outlook": {
-    "title": "미국 장전 반등의 확산 판단은 개장 뒤로",
-    "lead": "주가지수 선물의 상승세는 유지됐지만 장기금리도 올랐습니다. 22:30 KST 수출입물가 발표 뒤 국채금리가 더 오르면서 나스닥 선물이 21:15 KST 수준을 밑돌면 기술주 반등 판단을 낮추겠습니다. 개장 30분 뒤 NYSE·나스닥 순상승 종목 수와 러셀2000 현물 등락률이 모두 플러스면 반등이 넓어졌다고 보겠습니다.",
+    "title": "미국 기술주 반등 판단을 낮추고 개장 후 시장 폭을 확인",
+    "lead": "나스닥100 선물은 21:15 KST 수준을 밑돌았지만 러셀2000 선물은 소폭 올랐습니다. 개장 30분 뒤 나스닥과 NYSE의 순상승 종목 수가 모두 플러스이고 러셀2000도 전일 종가를 웃돌면 반등이 넓어졌다고 판단하겠습니다. 두 시장의 순하락과 함께 VIX가 전일 종가 23.77을 넘으면 주식 약세가 확산됐다고 보겠습니다.",
     "focus": [],
     "watch": [
       {
-        "label": "22:30 KST",
-        "title": "미국 11월 수출입물가",
-        "description": "발표 뒤 미국 10년물 금리와 나스닥 선물의 반응을 확인합니다."
-      },
-      {
         "label": "12/18 00:00 KST",
         "title": "미국 정규장 첫 30분",
-        "description": "첫 30분 완료 데이터로 NYSE·나스닥 시장 폭과 러셀2000 참여를 확인합니다."
+        "description": "NYSE·나스닥 시장 폭과 러셀2000의 전일 종가 대비 등락, VIX를 대조합니다."
       },
       {
         "label": "12/18 06:30 KST",
@@ -1145,6 +1035,176 @@
     ]
   },
   "sources": {
+    "jp_vol17": {
+      "name": "Nikkei · 닛케이225 변동성지수",
+      "detail": "12/17 15:50 JST 변동성지수 마감값 27.69 · 12/16 종가 30.80",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225vi"
+    },
+    "nikkei_off17": {
+      "name": "Nikkei · 닛케이225 공식 종가",
+      "detail": "12/17 현물 종가 59,765.96, 전일 대비 +1,732.85pt(+2.99%)",
+      "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225"
+    },
+    "t17_HSIHSI": {
+      "name": "TradingView · HSI:HSI",
+      "detail": "12/17 17:08~17:10 KST 경매 · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 21956.81",
+      "url": "https://www.tradingview.com/symbols/HSI-HSI/"
+    },
+    "jp_breadth15": {
+      "name": "가부탄 · 도쿄 프라임 시장 폭",
+      "detail": "12/17 11:30 JST 전장 마감 · 상승 1,006개·하락 483개·보합 55개",
+      "url": "https://s.kabutan.jp/news/n202612170501/"
+    },
+    "t23_FXUSDJPY": {
+      "name": "TradingView · FX:USDJPY",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 161.908",
+      "url": "https://www.tradingview.com/symbols/FX-USDJPY/"
+    },
+    "ecb_reut23": {
+      "name": "Reuters · ECB 금리 결정과 시장 반응 원보도",
+      "detail": "12/17 22:36 KST 보도 · 예금금리 2.50% → 2.75% · 독일 2년물의 결정 전후 반응",
+      "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/"
+    },
+    "t23_TVCDE10Y": {
+      "name": "TradingView · TVC:DE10Y",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 3.149",
+      "url": "https://www.tradingview.com/symbols/TVC-DE10Y/"
+    },
+    "t23_TVCSXXP": {
+      "name": "TradingView · TVC:SXXP",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 629.04",
+      "url": "https://www.tradingview.com/symbols/TVC-SXXP/"
+    },
+    "t23_EUREXFVSG2027": {
+      "name": "TradingView · EUREX:FVSG2027",
+      "detail": "12/17 23:00 KST · Eurex · 체결 15분 완료 봉 · 마지막 확인 · 유로스톡스50 변동성 선물 2월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 20.95",
+      "url": "https://www.tradingview.com/symbols/EUREX-FVSG2027/"
+    },
+    "oas_eu03": {
+      "name": "FRED · ICE BofA 유로 하이일드 OAS",
+      "detail": "12/15 3.67%p · 12/14 3.66%p",
+      "url": "https://fred.stlouisfed.org/data/BAMLHE00EHYIOAS"
+    },
+    "t23_CME_MININQH2027": {
+      "name": "TradingView · CME_MINI:NQH2027",
+      "detail": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉 · 나스닥100 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 27031",
+      "url": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/"
+    },
+    "t23_CBOEVIX": {
+      "name": "TradingView · CBOE:VIX",
+      "detail": "12/17 23:15 KST · Cboe 글로벌 산출 · 15분 완료 봉 · 12/16 동일 지수 정규 산출 종가 23.77 대비 · 비교값 23.77",
+      "url": "https://www.tradingview.com/symbols/CBOE-VIX/"
+    },
+    "t23_TVCUS10Y": {
+      "name": "TradingView · TVC:US10Y",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 4.951",
+      "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
+    },
+    "vix_gth19": {
+      "name": "Cboe · VIX 산출 방법",
+      "detail": "VIX 현물 지수의 글로벌 시간대 산출 03:15~09:25 EST",
+      "url": "https://cdn.cboe.com/resources/indices/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf#page=8"
+    },
+    "breadth_add23": {
+      "name": "TradingView · NYSE 시장 폭 일봉",
+      "detail": "12/16 뉴욕 정규장 마감, 상승−하락 −55개",
+      "url": "https://www.tradingview.com/symbols/USI-ADD/"
+    },
+    "breadth_addq23": {
+      "name": "TradingView · 나스닥 시장 폭 일봉",
+      "detail": "12/16 뉴욕 정규장 마감, 상승−하락 +376개",
+      "url": "https://www.tradingview.com/symbols/USI-ADDQ/"
+    },
+    "oas_us03": {
+      "name": "FRED · ICE BofA 미국 하이일드 OAS",
+      "detail": "12/15 3.91%p · 12/14 3.85%p",
+      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    },
+    "nyt_sofr23": {
+      "name": "뉴욕 연은 · SOFR 원자료",
+      "detail": "12/16 대상 거래일 4.18%, 12/15 4.20% · 12/17 뉴욕 연은 공표",
+      "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json"
+    },
+    "t23_BYBITEWYUSDTP": {
+      "name": "TradingView · BYBIT:EWYUSDT.P",
+      "detail": "12/17 23:15 KST · Bybit · 체결 15분 완료 봉 · iShares MSCI South Korea ETF(EWY) 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 124.47",
+      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
+    },
+    "t23_TOOBITJPN225USDTP": {
+      "name": "TradingView · TOOBIT:JPN225USDT.P",
+      "detail": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · Nikkei 225 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 372.15",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-JPN225USDT.P/"
+    },
+    "t23_TOOBITHK50USDTP": {
+      "name": "TradingView · TOOBIT:HK50USDT.P",
+      "detail": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · Hang Seng Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 2793.55",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-HK50USDT.P/"
+    },
+    "t23_TOOBITTW88USDTP": {
+      "name": "TradingView · TOOBIT:TW88USDT.P",
+      "detail": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · Taiwan Weighted Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 3200.15",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-TW88USDT.P/"
+    },
+    "t23_TOOBITAUS200USDTP": {
+      "name": "TradingView · TOOBIT:AUS200USDT.P",
+      "detail": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · S&P/ASX 200 Index 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 5609.83",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-AUS200USDT.P/"
+    },
+    "t17_KRXKOSPI": {
+      "name": "TradingView · KRX:KOSPI",
+      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 5039.69",
+      "url": "https://www.tradingview.com/symbols/KRX-KOSPI/"
+    },
+    "t17_SSE000001": {
+      "name": "TradingView · SSE:000001",
+      "detail": "12/17 16:00 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 3622.139",
+      "url": "https://www.tradingview.com/symbols/SSE-000001/"
+    },
+    "t17_TSETOPIX": {
+      "name": "TradingView · TSE:TOPIX",
+      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 3748.34",
+      "url": "https://www.tradingview.com/symbols/TSE-TOPIX/"
+    },
+    "t17_KRXKOSDAQ": {
+      "name": "TradingView · KRX:KOSDAQ",
+      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 732.52",
+      "url": "https://www.tradingview.com/symbols/KRX-KOSDAQ/"
+    },
+    "twclose15": {
+      "name": "TradingView · 대만 가권 일봉",
+      "detail": "12/17 정규장 종료 뒤 확인한 거래소 피드 일봉 종가 38,267.23 · 12/16 36,866.52 대비",
+      "url": "https://www.tradingview.com/symbols/TWSE-IX0001/"
+    },
+    "auclose15": {
+      "name": "The Australian · 호주 주식시장 마감",
+      "detail": "12/17 S&P/ASX 200 종가 8,724.40 · TradingView SP:XJO 일봉과 일치",
+      "url": "https://www.theaustralian.com.au/business/markets/aud-below-us64c-before-november-jobs-data-google-curbs-ai-search-for-kids-anz-agm/live-coverage/a191e7a6a057b78f20eb8f095a2a3ac3"
+    },
+    "nzclose15": {
+      "name": "NZX · S&P/NZX 50",
+      "detail": "12/17 마감값 14,208.33 · TradingView NZX:NZ50G 일봉과 일치",
+      "url": "https://www.nzx.com/markets/indices"
+    },
+    "ewy17": {
+      "name": "Bybit · EWYUSDT 무기한 계약",
+      "detail": "EWYUSDT 무기한 계약 · 기초 EWY 한국 주식 ETF",
+      "url": "https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-sep-11-2026--art85d833a97af0/"
+    },
+    "ishares_ewy17": {
+      "name": "iShares · MSCI South Korea ETF",
+      "detail": "EWY의 기초 노출은 MSCI 한국 주식 지수",
+      "url": "https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf"
+    },
+    "toobit_index": {
+      "name": "Toobit · 지수 무기한 선물 명세",
+      "detail": "US2000·TW88·AUS200·UK100의 기초지수와 USDT 결제 명세",
+      "url": "https://www.toobit.com/en-US/announcement/toobit-lists-multiple-index-equity-forex-metal-perpetual-contracts"
+    },
+    "hk_contract17": {
+      "name": "Toobit · HK50USDT 명세",
+      "detail": "Hang Seng Index 연계 무기한 · USDT 결제",
+      "url": "https://www.toobit.com/en-US/announcement/toobit-lists-multiple-index-metal-commodity-perpetual-contracts"
+    },
     "krx_hours": {
       "name": "한국거래소 · 증권시장 거래 안내",
       "detail": "주중 정규 거래",
@@ -1170,75 +1230,135 @@
       "detail": "뉴질랜드 서머타임 기준 12:45 KST 연속 매매 종료, 13:00 KST 전후 종가 경매",
       "url": "https://www.nzx.com/learning/issuer-participant-resources/nzx-trading/anatomy-of-a-trading-day"
     },
+    "hk_hours13": {
+      "name": "HKEX · 홍콩 현물 거래시간",
+      "detail": "12:00~13:00 HKT 주요 주식 점심 휴장 · 14:00 KST 오후장 재개",
+      "url": "https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en"
+    },
     "sse_hours": {
       "name": "상하이증권거래소 · 정규 거래",
       "detail": "상하이 09:30 개장 · 10:30 KST",
       "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/c/c_20260424_10816482.shtml"
     },
-    "toobit_index": {
-      "name": "Toobit · 지수 무기한 선물 명세",
-      "detail": "US2000·TW88·AUS200·UK100의 기초지수와 USDT 결제 명세",
-      "url": "https://www.toobit.com/en-US/announcement/toobit-lists-multiple-index-equity-forex-metal-perpetual-contracts"
+    "t23_TVCSX5E": {
+      "name": "TradingView · TVC:SX5E",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 5948.73",
+      "url": "https://www.tradingview.com/symbols/TVC-SX5E/"
     },
-    "eu_close03": {
-      "name": "Reuters · 유럽 주식시장 마감 원보도",
-      "detail": "12/16 STOXX 600 마감과 경기 둔화 배경",
-      "url": "https://www.reuters.com/business/media-telecom/european-shares-three-week-low-business-activity-data-rate-outlook-weigh-2026-12-16/"
-    },
-    "stoxx17": {
-      "name": "STOXX · 유럽 600 지수",
-      "detail": "유럽 광역 주가지수 산출 기관",
-      "url": "https://stoxx.com/index/sxxp/"
-    },
-    "q03_XETRDAX": {
+    "t23_XETRDAX": {
       "name": "TradingView · XETR:DAX",
-      "detail": "12/17 01:30 KST 연속매매 종료 · Xetra 마감 경매 반영 · 12/15 정규장 종가 대비",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 24823.37",
       "url": "https://www.tradingview.com/symbols/XETR-DAX/"
     },
-    "eurex03": {
-      "name": "Eurex · 정규 선물 거래시간",
-      "detail": "12/16 19:15 CET는 22:00 CET까지 이어지는 미국 시간대",
-      "url": "https://www.eurex.com/ex-en/trade/trading-hours"
+    "t23_EURONEXTPX1": {
+      "name": "TradingView · EURONEXT:PX1",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 8012.95",
+      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
     },
-    "xetra": {
-      "name": "도이체뵈르제 · 정규장 거래시간",
-      "detail": "Xetra 09:00 CET 개장",
-      "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours"
+    "t23_FTSEUKX": {
+      "name": "TradingView · FTSE:UKX",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 10496.61",
+      "url": "https://www.tradingview.com/symbols/FTSE-UKX/"
+    },
+    "t23_TVCSX7E": {
+      "name": "TradingView · TVC:SX7E",
+      "detail": "12/17 23:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 264.23",
+      "url": "https://www.tradingview.com/symbols/TVC-SX7E/"
+    },
+    "ecb17": {
+      "name": "ECB · 통화정책 일정",
+      "detail": "12/17 금리 결정 14:15 CET(22:15 KST), 기자회견 14:45 CET(22:45 KST)",
+      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html"
+    },
+    "boe_dec21": {
+      "name": "영란은행 · 12월 통화정책 결정",
+      "detail": "12/17 21:00 KST · 5대 4로 기준금리 4% 동결",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
     },
     "eu_hours17": {
       "name": "Euronext · 거래시간과 휴장일",
       "detail": "파리 09:00 CET 정규장 개장 · 12/16 거래일",
       "url": "https://www.euronext.com/en/trading/trading-hours-holidays"
     },
+    "xetra": {
+      "name": "도이체뵈르제 · 정규장 거래시간",
+      "detail": "Xetra 09:00 CET 개장",
+      "url": "https://www.cashmarket.deutsche-boerse.com/cash-en/trading/trading-calendar-and-trading-hours"
+    },
     "ftse_hours": {
       "name": "FTSE Russell · FTSE 100 거래 시간",
       "detail": "런던 현지 08:00–16:30",
       "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/ground-rules/ftse-uk-index-series-ground-rules.pdf#page=29"
     },
-    "oas_eu03": {
-      "name": "FRED · ICE BofA 유로 하이일드 OAS",
-      "detail": "12/15 3.67%p · 12/14 3.66%p",
-      "url": "https://fred.stlouisfed.org/data/BAMLHE00EHYIOAS"
+    "stoxx17": {
+      "name": "STOXX · 유럽 600 지수",
+      "detail": "유럽 광역 주가지수 산출 기관",
+      "url": "https://stoxx.com/index/sxxp/"
     },
-    "oas_us03": {
-      "name": "FRED · ICE BofA 미국 하이일드 OAS",
-      "detail": "12/15 3.91%p · 12/14 3.85%p",
-      "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2"
+    "euro_official": {
+      "name": "STOXX · EURO STOXX 50",
+      "detail": "유로존 대형주 대표 지수와 명세",
+      "url": "https://stoxx.com/index/sx5e/"
     },
-    "ny_sofr23": {
-      "name": "뉴욕 연은 · SOFR 원자료",
-      "detail": "12/15 대상 거래일 4.20%, 12/14 4.14% · 12/16 뉴욕 연은 공표",
-      "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json"
+    "t23_MEXCSP500USDTP": {
+      "name": "TradingView · MEXC:SP500USDT.P",
+      "detail": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 7057.2",
+      "url": "https://www.tradingview.com/symbols/MEXC-SP500USDT.P/"
     },
-    "ny05": {
-      "name": "NYSE · 정규 거래시간과 휴장일",
-      "detail": "미국 동부 12/16 정규 거래일 · 정규장 09:30~16:00 EST, 마감 12/17 06:00 KST",
+    "t23_MEXCNAS100USDTP": {
+      "name": "TradingView · MEXC:NAS100USDT.P",
+      "detail": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 26750",
+      "url": "https://www.tradingview.com/symbols/MEXC-NAS100USDT.P/"
+    },
+    "t23_MEXCUS30USDTP": {
+      "name": "TradingView · MEXC:US30USDT.P",
+      "detail": "12/17 23:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 48233.51",
+      "url": "https://www.tradingview.com/symbols/MEXC-US30USDT.P/"
+    },
+    "t23_TOOBITUS2000USDTP": {
+      "name": "TradingView · TOOBIT:US2000USDT.P",
+      "detail": "12/17 23:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 2612.62",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-US2000USDT.P/"
+    },
+    "mexc_index09": {
+      "name": "MEXC · 미국 지수 무기한 선물",
+      "detail": "S&P 500·나스닥100·다우 산업평균 연계 · USDT 결제 · 겨울 일일 휴지 22:00~00:00 UTC",
+      "url": "https://www.mexc.com/announcements/article/mexc-to-launch-stock-index-futures-starting-with-nas100-us30-sp500-usdt-m-pairs-on-jan-29-17827791533334"
+    },
+    "arca19": {
+      "name": "NYSE · 거래 시간",
+      "detail": "NYSE Arca 조기 거래 04:00~09:30 EST · 미국 정규장 09:30 EST",
       "url": "https://www.nyse.com/trade/hours-calendars"
     },
-    "boj07": {
-      "name": "일본은행 · 금융정책결정회의 일정",
-      "detail": "12/17~18 도쿄 · 정책 결정 회의",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    "cme_pause07": {
+      "name": "CME · E-mini S&P 500 계약 거래시간",
+      "detail": "미국 17:00~18:00 EST 일일 정지 · 07:00~08:00 KST",
+      "url": "https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500.contractSpecs.html"
+    },
+    "bls23": {
+      "name": "미 노동통계국 · 11월 수출입물가",
+      "detail": "12/17 22:30 KST 공표 · 수입물가 전월비 +0.8%, 연료 제외 +0.9%, 수출물가 −0.7% · 자본재 수입가격 +1.8%",
+      "url": "https://www.bls.gov/news.release/ximpim.nr0.htm"
+    },
+    "dol23": {
+      "name": "미 노동부 · 주간 실업보험 청구",
+      "detail": "12/17 22:30 KST 공표 · 12/12 주간 신규 18만1천 건, 12/5 주간 계속 168만3천 건",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    "t23_CME_MINIESH2027": {
+      "name": "TradingView · CME_MINI:ESH2027",
+      "detail": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉 · S&P 500 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 7121.5",
+      "url": "https://www.tradingview.com/symbols/CME_MINI-ESH2027/"
+    },
+    "t23_CBOT_MINIYMH2027": {
+      "name": "TradingView · CBOT_MINI:YMH2027",
+      "detail": "12/17 23:15 KST · CBOT Globex · 체결 15분 완료 봉 · 다우 산업평균 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 48622",
+      "url": "https://www.tradingview.com/symbols/CBOT_MINI-YMH2027/"
+    },
+    "t23_CME_MINIRTYH2027": {
+      "name": "TradingView · CME_MINI:RTYH2027",
+      "detail": "12/17 23:15 KST · CME Globex · 체결 15분 완료 봉 · Russell 2000 지수 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 2641.8",
+      "url": "https://www.tradingview.com/symbols/CME_MINI-RTYH2027/"
     },
     "ap07": {
       "name": "AP · 12/16 미국 주요 지수 종가",
@@ -1250,745 +1370,90 @@
       "detail": "12/16 정규장 종가 26,308.43 · 12/15 종가 25,728.48",
       "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
     },
-    "cme_pause07": {
-      "name": "CME · E-mini S&P 500 계약 거래시간",
-      "detail": "미국 17:00~18:00 EST 일일 정지 · 07:00~08:00 KST",
-      "url": "https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500.contractSpecs.html"
-    },
-    "mexc_index09": {
-      "name": "MEXC · 미국 지수 무기한 선물",
-      "detail": "S&P 500·나스닥100·다우 산업평균 연계 · USDT 결제 · 겨울 일일 휴지 22:00~00:00 UTC",
-      "url": "https://www.mexc.com/announcements/article/mexc-to-launch-stock-index-futures-starting-with-nas100-us30-sp500-usdt-m-pairs-on-jan-29-17827791533334"
-    },
-    "q11_EURONEXTPX1": {
-      "name": "TradingView · EURONEXT:PX1",
-      "detail": "TradingView 일봉 · 12/16 현지 거래일 종가",
-      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
-    },
-    "hk_hours13": {
-      "name": "HKEX · 홍콩 현물 거래시간",
-      "detail": "12:00~13:00 HKT 주요 주식 점심 휴장 · 14:00 KST 오후장 재개",
-      "url": "https://www.hkex.com.hk/Services/Trading-hours-and-Severe-Weather-Arrangements/Trading-Hours/Securities-Market?sc_lang=en"
-    },
-    "kr_mid13": {
-      "name": "연합뉴스 · 한국 증시 오전 장중 원보도",
-      "detail": "12/17 11:17 KST 보도 · 보험·전기전자 강세, 일부 자동차주 약세",
-      "url": "https://www.yna.co.kr/view/AKR20261217086400008?section=economy%2Fall"
-    },
-    "cbc13": {
-      "name": "대만 중앙은행 · 2026년 통화정책 회의 일정",
-      "detail": "12/17 정책 회의 · 종료 후 기자회견",
-      "url": "https://www.cbc.gov.tw/en/cp-448-189515-f1342-2.html"
-    },
-    "jp_breadth15": {
-      "name": "가부탄 · 도쿄 프라임 시장 폭",
-      "detail": "12/17 11:30 JST 전장 마감 · 상승 1,006개·하락 483개·보합 55개",
-      "url": "https://s.kabutan.jp/news/n202612170501/"
-    },
-    "twclose15": {
-      "name": "TradingView · 대만 가권 일봉",
-      "detail": "12/17 정규장 종료 뒤 확인한 거래소 피드 일봉 종가 38,267.23 · 12/16 36,866.52 대비",
-      "url": "https://www.tradingview.com/symbols/TWSE-IX0001/"
-    },
-    "auclose15": {
-      "name": "The Australian · 호주 주식시장 마감",
-      "detail": "12/17 S&P/ASX 200 종가 8,724.40 · TradingView SP:XJO 일봉과 일치",
-      "url": "https://www.theaustralian.com.au/business/markets/aud-below-us64c-before-november-jobs-data-google-curbs-ai-search-for-kids-anz-agm/live-coverage/a191e7a6a057b78f20eb8f095a2a3ac3"
-    },
-    "nzclose15": {
-      "name": "NZX · S&P/NZX 50",
-      "detail": "12/17 마감값 14,208.33 · TradingView NZX:NZ50G 일봉과 일치",
-      "url": "https://www.nzx.com/markets/indices"
-    },
-    "q15_TVCAU02Y": {
-      "name": "TradingView · TVC:AU02Y",
-      "detail": "12/17 15:15 KST · TradingView · 15분 완료 봉 · 12/17 13:15 KST 동일 지표 완료 봉 대비 · 비교값 4.526",
-      "url": "https://www.tradingview.com/symbols/TVC-AU02Y/"
-    },
-    "q15_FXAUDUSD": {
-      "name": "TradingView · FX:AUDUSD",
-      "detail": "12/17 15:15 KST · TradingView · 15분 완료 봉 · 12/17 13:15 KST 동일 지표 완료 봉 대비 · 비교값 0.64082",
-      "url": "https://www.tradingview.com/symbols/FX-AUDUSD/"
-    },
-    "q15_FXNZDUSD": {
-      "name": "TradingView · FX:NZDUSD",
-      "detail": "12/17 15:15 KST · TradingView · 15분 완료 봉 · 12/17 13:15 KST 동일 지표 완료 봉 대비 · 비교값 0.53214",
-      "url": "https://www.tradingview.com/symbols/FX-NZDUSD/"
-    },
-    "reut_eu17": {
-      "name": "Reuters · 유럽 증시 개장 원보도",
-      "detail": "12/17 유럽 장중 원보도 · 18:06 KST STOXX 600과 주요 업종 관측",
-      "url": "https://www.reuters.com/markets/europe/european-shares-rebound-tech-boost-ahead-ecb-decision-2026-12-17/"
-    },
-    "ecb17": {
-      "name": "ECB · 통화정책 일정",
-      "detail": "12/17 금리 결정 14:15 CET(22:15 KST), 기자회견 14:45 CET(22:45 KST)",
-      "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html"
-    },
-    "boe17": {
-      "name": "영란은행 · 통화정책 일정",
-      "detail": "12/17 MPC 결정·의사록 발표 예정",
-      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates/"
-    },
-    "bls17": {
-      "name": "미 노동통계국 · 수출입물가지수 공표 일정",
-      "detail": "12/17 08:30 EST(22:30 KST) 11월 수출입물가",
-      "url": "https://www.bls.gov/schedule/news_release/ximpim.htm"
-    },
-    "micron17": {
-      "name": "Micron · 실적 발표 일정",
-      "detail": "12/17 14:30 MST 컨퍼런스콜 · 12/18 06:30 KST",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
-    },
-    "aapl_micron17": {
-      "name": "Apple · Micron 메모리 협력 발표",
-      "detail": "12/16 미국 현지일 발표 · 약 85억 달러 구매 관련 약정 · 2028년 생산 개시 예상",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-    },
-    "ibd17": {
-      "name": "Investor’s Business Daily · 미국 장전 원보도",
-      "detail": "12/17 13:07 KST 보도 · Micron 실적 대기와 미국 지수 선물",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/"
-    },
-    "hk_contract17": {
-      "name": "Toobit · HK50USDT 명세",
-      "detail": "Hang Seng Index 연계 무기한 · USDT 결제",
-      "url": "https://www.toobit.com/en-US/announcement/toobit-lists-multiple-index-metal-commodity-perpetual-contracts"
-    },
-    "ewy17": {
-      "name": "Bybit · EWYUSDT 무기한 계약",
-      "detail": "EWYUSDT 무기한 계약 · 기초 EWY 한국 주식 ETF",
-      "url": "https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-sep-11-2026--art85d833a97af0/"
-    },
-    "ishares_ewy17": {
-      "name": "iShares · MSCI South Korea ETF",
-      "detail": "EWY의 기초 노출은 MSCI 한국 주식 지수",
-      "url": "https://www.ishares.com/us/products/239681/ishares-msci-south-korea-capped-etf"
-    },
-    "jp_vol17": {
-      "name": "Nikkei · 닛케이225 변동성지수",
-      "detail": "12/17 15:50 JST 변동성지수 마감값 27.69 · 12/16 종가 30.80",
-      "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225vi"
-    },
-    "t17_KRXKOSPI": {
-      "name": "TradingView · KRX:KOSPI",
-      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 5039.69",
-      "url": "https://www.tradingview.com/symbols/KRX-KOSPI/"
-    },
-    "t17_HSIHSI": {
-      "name": "TradingView · HSI:HSI",
-      "detail": "12/17 17:08~17:10 KST 경매 · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 21956.81",
-      "url": "https://www.tradingview.com/symbols/HSI-HSI/"
-    },
-    "t17_SSE000001": {
-      "name": "TradingView · SSE:000001",
-      "detail": "12/17 16:00 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 3622.139",
-      "url": "https://www.tradingview.com/symbols/SSE-000001/"
-    },
-    "t17_TSETOPIX": {
-      "name": "TradingView · TSE:TOPIX",
-      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 3748.34",
-      "url": "https://www.tradingview.com/symbols/TSE-TOPIX/"
-    },
-    "t17_KRXKOSDAQ": {
-      "name": "TradingView · KRX:KOSDAQ",
-      "detail": "12/17 15:30 KST · 현지 정규장 종가 · TradingView 일봉 · 비교 종가 732.52",
-      "url": "https://www.tradingview.com/symbols/KRX-KOSDAQ/"
-    },
-    "t17_BYBITEWYUSDTP": {
-      "name": "TradingView · BYBIT:EWYUSDT.P",
-      "detail": "12/17 17:15 KST · Bybit · 체결 15분 완료 봉 · iShares MSCI South Korea ETF(EWY) 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 123.44",
-      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
-    },
-    "t17_TOOBITJPN225USDTP": {
-      "name": "TradingView · TOOBIT:JPN225USDT.P",
-      "detail": "12/17 17:15 KST · Toobit · 체결 15분 완료 봉 · Nikkei 225 Index 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 368.73",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-JPN225USDT.P/"
-    },
-    "t17_TOOBITHK50USDTP": {
-      "name": "TradingView · TOOBIT:HK50USDT.P",
-      "detail": "12/17 17:15 KST · Toobit · 체결 15분 완료 봉 · Hang Seng Index 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 2793.55",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-HK50USDT.P/"
-    },
-    "t17_TOOBITTW88USDTP": {
-      "name": "TradingView · TOOBIT:TW88USDT.P",
-      "detail": "12/17 17:15 KST · Toobit · 체결 15분 완료 봉 · Taiwan Weighted Index 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 3119.37",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-TW88USDT.P/"
-    },
-    "t17_TOOBITAUS200USDTP": {
-      "name": "TradingView · TOOBIT:AUS200USDT.P",
-      "detail": "12/17 17:15 KST · Toobit · 체결 15분 완료 봉 · S&P/ASX 200 Index 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 5583.77",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-AUS200USDT.P/"
-    },
-    "t17_TVCSXXP": {
-      "name": "TradingView · TVC:SXXP",
-      "detail": "12/17 17:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 629.04",
-      "url": "https://www.tradingview.com/symbols/TVC-SXXP/"
-    },
-    "t17_TVCSX5E": {
-      "name": "TradingView · TVC:SX5E",
-      "detail": "12/17 17:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 5948.73",
-      "url": "https://www.tradingview.com/symbols/TVC-SX5E/"
-    },
-    "t17_FTSEUKX": {
-      "name": "TradingView · FTSE:UKX",
-      "detail": "12/17 17:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 10496.61",
-      "url": "https://www.tradingview.com/symbols/FTSE-UKX/"
-    },
-    "t17_TVCSX7E": {
-      "name": "TradingView · TVC:SX7E",
-      "detail": "12/17 17:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 264.23",
-      "url": "https://www.tradingview.com/symbols/TVC-SX7E/"
-    },
-    "t17_MEXCSP500USDTP": {
-      "name": "TradingView · MEXC:SP500USDT.P",
-      "detail": "12/17 17:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 7018.5",
-      "url": "https://www.tradingview.com/symbols/MEXC-SP500USDT.P/"
-    },
-    "t17_MEXCNAS100USDTP": {
-      "name": "TradingView · MEXC:NAS100USDT.P",
-      "detail": "12/17 17:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 26590",
-      "url": "https://www.tradingview.com/symbols/MEXC-NAS100USDT.P/"
-    },
-    "t17_MEXCUS30USDTP": {
-      "name": "TradingView · MEXC:US30USDT.P",
-      "detail": "12/17 17:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 48011.8",
-      "url": "https://www.tradingview.com/symbols/MEXC-US30USDT.P/"
-    },
-    "t17_TOOBITUS2000USDTP": {
-      "name": "TradingView · TOOBIT:US2000USDT.P",
-      "detail": "12/17 17:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 2602.68",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-US2000USDT.P/"
-    },
-    "t17_USIADD": {
-      "name": "TradingView · USI:ADD",
-      "detail": "12/16 미국 정규 세션 종료값 일봉",
-      "url": "https://www.tradingview.com/symbols/USI-ADD/"
-    },
-    "t17_USIADDQ": {
-      "name": "TradingView · USI:ADDQ",
-      "detail": "12/16 미국 정규 세션 종료값 일봉",
-      "url": "https://www.tradingview.com/symbols/USI-ADDQ/"
-    },
-    "t17_CBOEVIX": {
-      "name": "TradingView · CBOE:VIX",
-      "detail": "12/16 미국 정규 세션 종료값 일봉",
-      "url": "https://www.tradingview.com/symbols/CBOE-VIX/"
-    },
-    "t17_CME_MINIESH2027": {
-      "name": "TradingView · CME_MINI:ESH2027",
-      "detail": "12/17 17:15 KST · CME Globex · 체결 15분 완료 봉 · S&P 500 지수 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 7078",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-ESH2027/"
-    },
-    "t17_CME_MININQH2027": {
-      "name": "TradingView · CME_MINI:NQH2027",
-      "detail": "12/17 17:15 KST · CME Globex · 체결 15분 완료 봉 · 나스닥100 지수 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 26869",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/"
-    },
-    "t17_CBOT_MINIYMH2027": {
-      "name": "TradingView · CBOT_MINI:YMH2027",
-      "detail": "12/17 17:15 KST · CBOT Globex · 체결 15분 완료 봉 · 다우 산업평균 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 48394",
-      "url": "https://www.tradingview.com/symbols/CBOT_MINI-YMH2027/"
-    },
-    "t17_CME_MINIRTYH2027": {
-      "name": "TradingView · CME_MINI:RTYH2027",
-      "detail": "12/17 17:15 KST · CME Globex · 체결 15분 완료 봉 · Russell 2000 지수 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 2631.7",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-RTYH2027/"
-    },
-    "t17_TVCUS10Y": {
-      "name": "TradingView · TVC:US10Y",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 4.935",
-      "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
-    },
-    "t17_CBOEVXF2027": {
+    "t23_CBOEVXF2027": {
       "name": "TradingView · CBOE:VXF2027",
-      "detail": "12/17 17:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 22.4",
+      "detail": "12/17 23:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 22.15",
       "url": "https://www.tradingview.com/symbols/CBOE-VXF2027/"
     },
-    "t17_CBOEVXG2027": {
+    "t23_CBOEVXG2027": {
       "name": "TradingView · CBOE:VXG2027",
-      "detail": "12/17 17:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 22.6",
+      "detail": "12/17 23:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 22.4",
       "url": "https://www.tradingview.com/symbols/CBOE-VXG2027/"
     },
-    "t17_TVCDE10Y": {
-      "name": "TradingView · TVC:DE10Y",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 06:00 KST 동일 지표 완료 봉 대비 · 비교값 3.107",
-      "url": "https://www.tradingview.com/symbols/TVC-DE10Y/"
-    },
-    "t17_EUREXFVSG2027": {
-      "name": "TradingView · EUREX:FVSG2027",
-      "detail": "12/17 16:45 KST · Eurex · 체결 15분 완료 봉 · 마지막 확인 · 유로스톡스50 변동성 선물 2월물 · 12/17 15:00 KST 동일 계약 완료 봉 대비 · 비교값 21.15",
-      "url": "https://www.tradingview.com/symbols/EUREX-FVSG2027/"
+    "t23_TVCJP10Y": {
+      "name": "TradingView · TVC:JP10Y",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 20:45 KST 동일 지표 완료 봉 대비 · 비교값 2.678",
+      "url": "https://www.tradingview.com/symbols/TVC-JP10Y/"
     },
     "t17_HSIVHSI": {
       "name": "TradingView · HSI:VHSI",
       "detail": "12/17 17:00 KST · TradingView · 15분 완료 봉 · 마지막 확인 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 18.37",
       "url": "https://www.tradingview.com/symbols/HSI-VHSI/"
     },
-    "t17_TVCJP10Y": {
-      "name": "TradingView · TVC:JP10Y",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 2.656",
-      "url": "https://www.tradingview.com/symbols/TVC-JP10Y/"
+    "q15_TVCAU02Y": {
+      "name": "TradingView · TVC:AU02Y",
+      "detail": "12/17 15:15 KST · TradingView · 15분 완료 봉 · 12/17 13:15 KST 동일 지표 완료 봉 대비 · 비교값 4.526",
+      "url": "https://www.tradingview.com/symbols/TVC-AU02Y/"
     },
-    "t17_TVCDXY": {
+    "t23_TVCDXY": {
       "name": "TradingView · TVC:DXY",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 106.48",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 106.35",
       "url": "https://www.tradingview.com/symbols/TVC-DXY/"
     },
-    "t17_FXEURUSD": {
+    "t23_FXEURUSD": {
       "name": "TradingView · FX:EURUSD",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 1.06792",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 1.06975",
       "url": "https://www.tradingview.com/symbols/FX-EURUSD/"
     },
-    "t17_FXGBPUSD": {
+    "t23_FXGBPUSD": {
       "name": "TradingView · FX:GBPUSD",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 1.27697",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 1.27407",
       "url": "https://www.tradingview.com/symbols/FX-GBPUSD/"
     },
-    "t17_FX_IDCUSDKRW": {
+    "t23_FX_IDCUSDKRW": {
       "name": "TradingView · FX_IDC:USDKRW",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 1345.28",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 1347.11",
       "url": "https://www.tradingview.com/symbols/FX_IDC-USDKRW/"
     },
-    "t17_FXUSDJPY": {
-      "name": "TradingView · FX:USDJPY",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 162.097",
-      "url": "https://www.tradingview.com/symbols/FX-USDJPY/"
-    },
-    "t17_FXUSDCNH": {
+    "t23_FXUSDCNH": {
       "name": "TradingView · FX:USDCNH",
-      "detail": "12/17 17:15 KST · TradingView · 15분 완료 봉 · 12/17 15:15 KST 동일 지표 완료 봉 대비 · 비교값 6.71937",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 6.71236",
       "url": "https://www.tradingview.com/symbols/FX-USDCNH/"
     },
-    "t17_NYMEXCLF2027": {
-      "name": "TradingView · NYMEX:CLF2027",
-      "detail": "12/17 17:15 KST · NYMEX · 체결 15분 완료 봉 · WTI 2027년 1월물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 79.99",
-      "url": "https://www.tradingview.com/symbols/NYMEX-CLF2027/"
-    },
-    "t17_COMEXGCG2027": {
-      "name": "TradingView · COMEX:GCG2027",
-      "detail": "12/17 17:15 KST · COMEX · 체결 15분 완료 봉 · 금 2027년 2월물 · 12/17 15:15 KST 동일 계약 완료 봉 대비 · 비교값 3699.6",
-      "url": "https://www.tradingview.com/symbols/COMEX-GCG2027/"
-    },
-    "bin17": {
-      "name": "Binance · BTCUSDT 무기한 15분 체결 봉",
-      "detail": "12/17 15:15 및 17:15 KST 완료 봉",
-      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1797487200000&endTime=1797495299999&limit=10"
-    },
-    "nikkei_off17": {
-      "name": "Nikkei · 닛케이225 공식 종가",
-      "detail": "12/17 현물 종가 59,765.96, 전일 대비 +1,732.85pt(+2.99%)",
-      "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225"
-    },
-    "cac_1m17": {
-      "name": "TradingView · CAC 40",
-      "detail": "Euronext 정규장 최초 1분 완료 봉 17:01 KST · 전일 종가 8,012.95",
-      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
-    },
-    "euro_official": {
-      "name": "STOXX · EURO STOXX 50",
-      "detail": "유로존 대형주 대표 지수와 명세",
-      "url": "https://stoxx.com/index/sx5e/"
-    },
-    "t19_BYBITEWYUSDTP": {
-      "name": "TradingView · BYBIT:EWYUSDT.P",
-      "detail": "12/17 19:15 KST · Bybit · 체결 15분 완료 봉 · iShares MSCI South Korea ETF(EWY) 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 123.24",
-      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
-    },
-    "t19_TOOBITJPN225USDTP": {
-      "name": "TradingView · TOOBIT:JPN225USDT.P",
-      "detail": "12/17 19:15 KST · Toobit · 체결 15분 완료 봉 · Nikkei 225 Index 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 369.17",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-JPN225USDT.P/"
-    },
-    "t19_TOOBITHK50USDTP": {
-      "name": "TradingView · TOOBIT:HK50USDT.P",
-      "detail": "12/17 19:15 KST · Toobit · 체결 15분 완료 봉 · Hang Seng Index 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 2793.67",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-HK50USDT.P/"
-    },
-    "t19_TOOBITTW88USDTP": {
-      "name": "TradingView · TOOBIT:TW88USDT.P",
-      "detail": "12/17 19:15 KST · Toobit · 체결 15분 완료 봉 · Taiwan Weighted Index 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 3142.89",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-TW88USDT.P/"
-    },
-    "t19_TOOBITAUS200USDTP": {
-      "name": "TradingView · TOOBIT:AUS200USDT.P",
-      "detail": "12/17 19:15 KST · Toobit · 체결 15분 완료 봉 · S&P/ASX 200 Index 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 5592.46",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-AUS200USDT.P/"
-    },
-    "t19_TVCSXXP": {
-      "name": "TradingView · TVC:SXXP",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 629.04",
-      "url": "https://www.tradingview.com/symbols/TVC-SXXP/"
-    },
-    "t19_TVCSX5E": {
-      "name": "TradingView · TVC:SX5E",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 5948.73",
-      "url": "https://www.tradingview.com/symbols/TVC-SX5E/"
-    },
-    "t19_XETRDAX": {
-      "name": "TradingView · XETR:DAX",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 24823.37",
-      "url": "https://www.tradingview.com/symbols/XETR-DAX/"
-    },
-    "t19_EURONEXTPX1": {
-      "name": "TradingView · EURONEXT:PX1",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 8012.95",
-      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
-    },
-    "t19_FTSEUKX": {
-      "name": "TradingView · FTSE:UKX",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 10496.61",
-      "url": "https://www.tradingview.com/symbols/FTSE-UKX/"
-    },
-    "t19_TVCSX7E": {
-      "name": "TradingView · TVC:SX7E",
-      "detail": "12/17 19:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 264.23",
-      "url": "https://www.tradingview.com/symbols/TVC-SX7E/"
-    },
-    "t19_MEXCSP500USDTP": {
-      "name": "TradingView · MEXC:SP500USDT.P",
-      "detail": "12/17 19:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 7028.6",
-      "url": "https://www.tradingview.com/symbols/MEXC-SP500USDT.P/"
-    },
-    "t19_MEXCNAS100USDTP": {
-      "name": "TradingView · MEXC:NAS100USDT.P",
-      "detail": "12/17 19:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 26578",
-      "url": "https://www.tradingview.com/symbols/MEXC-NAS100USDT.P/"
-    },
-    "t19_MEXCUS30USDTP": {
-      "name": "TradingView · MEXC:US30USDT.P",
-      "detail": "12/17 19:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 48141.82",
-      "url": "https://www.tradingview.com/symbols/MEXC-US30USDT.P/"
-    },
-    "t19_TOOBITUS2000USDTP": {
-      "name": "TradingView · TOOBIT:US2000USDT.P",
-      "detail": "12/17 19:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 2602.66",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-US2000USDT.P/"
-    },
-    "t19_CME_MINIESH2027": {
-      "name": "TradingView · CME_MINI:ESH2027",
-      "detail": "12/17 19:15 KST · CME Globex · 체결 15분 완료 봉 · S&P 500 지수 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 7090",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-ESH2027/"
-    },
-    "t19_CME_MININQH2027": {
-      "name": "TradingView · CME_MINI:NQH2027",
-      "detail": "12/17 19:15 KST · CME Globex · 체결 15분 완료 봉 · 나스닥100 지수 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 26866.25",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/"
-    },
-    "t19_CBOT_MINIYMH2027": {
-      "name": "TradingView · CBOT_MINI:YMH2027",
-      "detail": "12/17 19:15 KST · CBOT Globex · 체결 15분 완료 봉 · 다우 산업평균 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 48537",
-      "url": "https://www.tradingview.com/symbols/CBOT_MINI-YMH2027/"
-    },
-    "t19_CME_MINIRTYH2027": {
-      "name": "TradingView · CME_MINI:RTYH2027",
-      "detail": "12/17 19:15 KST · CME Globex · 체결 15분 완료 봉 · Russell 2000 지수 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 2635.9",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-RTYH2027/"
-    },
-    "t19_TVCUS10Y": {
-      "name": "TradingView · TVC:US10Y",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 4.935",
-      "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
-    },
-    "t19_CBOEVXF2027": {
-      "name": "TradingView · CBOE:VXF2027",
-      "detail": "12/17 19:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 22.25",
-      "url": "https://www.tradingview.com/symbols/CBOE-VXF2027/"
-    },
-    "t19_CBOEVXG2027": {
-      "name": "TradingView · CBOE:VXG2027",
-      "detail": "12/17 19:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 22.47",
-      "url": "https://www.tradingview.com/symbols/CBOE-VXG2027/"
-    },
-    "t19_TVCDE10Y": {
-      "name": "TradingView · TVC:DE10Y",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 3.1368",
-      "url": "https://www.tradingview.com/symbols/TVC-DE10Y/"
-    },
-    "t19_EUREXFVSG2027": {
-      "name": "TradingView · EUREX:FVSG2027",
-      "detail": "12/17 19:15 KST · Eurex · 체결 15분 완료 봉 · 유로스톡스50 변동성 선물 2월물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 21.05",
-      "url": "https://www.tradingview.com/symbols/EUREX-FVSG2027/"
-    },
-    "t19_TVCJP10Y": {
-      "name": "TradingView · TVC:JP10Y",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 2.663",
-      "url": "https://www.tradingview.com/symbols/TVC-JP10Y/"
-    },
-    "t19_TVCDXY": {
-      "name": "TradingView · TVC:DXY",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 106.449",
-      "url": "https://www.tradingview.com/symbols/TVC-DXY/"
-    },
-    "t19_FXEURUSD": {
-      "name": "TradingView · FX:EURUSD",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 1.0684",
-      "url": "https://www.tradingview.com/symbols/FX-EURUSD/"
-    },
-    "t19_FXGBPUSD": {
-      "name": "TradingView · FX:GBPUSD",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 1.27659",
-      "url": "https://www.tradingview.com/symbols/FX-GBPUSD/"
-    },
-    "t19_FX_IDCUSDKRW": {
-      "name": "TradingView · FX_IDC:USDKRW",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 1347.98",
-      "url": "https://www.tradingview.com/symbols/FX_IDC-USDKRW/"
-    },
-    "t19_FXUSDJPY": {
-      "name": "TradingView · FX:USDJPY",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 162.119",
-      "url": "https://www.tradingview.com/symbols/FX-USDJPY/"
-    },
-    "t19_FXUSDCNH": {
-      "name": "TradingView · FX:USDCNH",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 6.71873",
-      "url": "https://www.tradingview.com/symbols/FX-USDCNH/"
-    },
-    "t19_FXAUDUSD": {
+    "t23_FXAUDUSD": {
       "name": "TradingView · FX:AUDUSD",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 0.63984",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 0.64173",
       "url": "https://www.tradingview.com/symbols/FX-AUDUSD/"
     },
-    "t19_FXNZDUSD": {
+    "t23_FXNZDUSD": {
       "name": "TradingView · FX:NZDUSD",
-      "detail": "12/17 19:15 KST · TradingView · 15분 완료 봉 · 12/17 17:15 KST 동일 지표 완료 봉 대비 · 비교값 0.53083",
+      "detail": "12/17 23:15 KST · TradingView · 15분 완료 봉 · 12/17 21:15 KST 동일 지표 완료 봉 대비 · 비교값 0.53188",
       "url": "https://www.tradingview.com/symbols/FX-NZDUSD/"
     },
-    "t19_NYMEXCLF2027": {
+    "t23_NYMEXCLF2027": {
       "name": "TradingView · NYMEX:CLF2027",
-      "detail": "12/17 19:15 KST · NYMEX · 체결 15분 완료 봉 · WTI 2027년 1월물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 79.95",
+      "detail": "12/17 23:15 KST · NYMEX · 체결 15분 완료 봉 · WTI 2027년 1월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 80.6",
       "url": "https://www.tradingview.com/symbols/NYMEX-CLF2027/"
     },
-    "t19_COMEXGCG2027": {
+    "t23_COMEXGCG2027": {
       "name": "TradingView · COMEX:GCG2027",
-      "detail": "12/17 19:15 KST · COMEX · 체결 15분 완료 봉 · 금 2027년 2월물 · 12/17 17:15 KST 동일 계약 완료 봉 대비 · 비교값 3692.3",
+      "detail": "12/17 23:15 KST · COMEX · 체결 15분 완료 봉 · 금 2027년 2월물 · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 3697.5",
       "url": "https://www.tradingview.com/symbols/COMEX-GCG2027/"
     },
-    "us_mw19": {
-      "name": "MarketWatch · 미국 주가지수 선물 원보도",
-      "detail": "12/17 17:51 KST · 미국 기술주 반등 배경과 Micron 실적 일정",
-      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-led-rebound-micron-results/card/nasdaq-set-to-lead-wall-street-higher-as-tech-stocks-extend-their-rebound-4HLah5DzOUaMh9KF4Z7M"
+    "t23_BINANCEBTCUSDTP": {
+      "name": "TradingView · BINANCE:BTCUSDT.P",
+      "detail": "12/17 23:15 KST · Binance · 체결 15분 완료 봉 · BTC/USDT · 12/17 21:15 KST 동일 계약 완료 봉 대비 · 비교값 45718.3",
+      "url": "https://www.tradingview.com/symbols/BINANCE-BTCUSDT.P/"
     },
-    "taiwan19": {
-      "name": "Reuters · 대만 기준금리 결정 원보도",
-      "detail": "12/17 17:54 KST 보도 · 재할인율 12.5bp 인상, 2.125%",
-      "url": "https://www.reuters.com/markets/asia/taiwan-hikes-benchmark-interest-rate-expected-2026-12-17/"
+    "micron17": {
+      "name": "Micron · 실적 발표 일정",
+      "detail": "12/17 14:30 MST 컨퍼런스콜 · 12/18 06:30 KST",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
     },
-    "arca19": {
-      "name": "NYSE · 거래 시간",
-      "detail": "NYSE Arca 조기 거래 04:00~09:30 EST · 미국 정규장 09:30 EST",
-      "url": "https://www.nyse.com/trade/hours-calendars"
-    },
-    "bin19": {
-      "name": "Binance · BTCUSDT 무기한 체결 봉",
-      "detail": "12/17 17:15·19:15 KST 15분 완료 봉",
-      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1797494400000&endTime=1797502499999&limit=10"
-    },
-    "vix_gth19": {
-      "name": "Cboe · VIX 산출 방법",
-      "detail": "VIX 현물 지수의 글로벌 시간대 산출 03:15~09:25 EST",
-      "url": "https://cdn.cboe.com/resources/indices/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf#page=8"
-    },
-    "t19_CBOEVIX": {
-      "name": "TradingView · CBOE:VIX",
-      "detail": "19:15 KST 종료 15분 봉 21.84, 12/16 정규 지수 산출 종가 23.77",
-      "url": "https://www.tradingview.com/symbols/CBOE-VIX/"
-    },
-    "t21_BYBITEWYUSDTP": {
-      "name": "TradingView · BYBIT:EWYUSDT.P",
-      "detail": "12/17 21:15 KST · Bybit · 체결 15분 완료 봉 · iShares MSCI South Korea ETF(EWY) 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 124.34",
-      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
-    },
-    "t21_TOOBITJPN225USDTP": {
-      "name": "TradingView · TOOBIT:JPN225USDT.P",
-      "detail": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · Nikkei 225 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 371.95",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-JPN225USDT.P/"
-    },
-    "t21_TOOBITHK50USDTP": {
-      "name": "TradingView · TOOBIT:HK50USDT.P",
-      "detail": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · Hang Seng Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 2793.52",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-HK50USDT.P/"
-    },
-    "t21_TOOBITTW88USDTP": {
-      "name": "TradingView · TOOBIT:TW88USDT.P",
-      "detail": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · Taiwan Weighted Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 3200.09",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-TW88USDT.P/"
-    },
-    "t21_TOOBITAUS200USDTP": {
-      "name": "TradingView · TOOBIT:AUS200USDT.P",
-      "detail": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · S&P/ASX 200 Index 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 5608.59",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-AUS200USDT.P/"
-    },
-    "t21_TVCSXXP": {
-      "name": "TradingView · TVC:SXXP",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 629.04",
-      "url": "https://www.tradingview.com/symbols/TVC-SXXP/"
-    },
-    "t21_TVCSX5E": {
-      "name": "TradingView · TVC:SX5E",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 5948.73",
-      "url": "https://www.tradingview.com/symbols/TVC-SX5E/"
-    },
-    "t21_XETRDAX": {
-      "name": "TradingView · XETR:DAX",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 24823.37",
-      "url": "https://www.tradingview.com/symbols/XETR-DAX/"
-    },
-    "t21_EURONEXTPX1": {
-      "name": "TradingView · EURONEXT:PX1",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 8012.95",
-      "url": "https://www.tradingview.com/symbols/EURONEXT-PX1/"
-    },
-    "t21_FTSEUKX": {
-      "name": "TradingView · FTSE:UKX",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 10496.61",
-      "url": "https://www.tradingview.com/symbols/FTSE-UKX/"
-    },
-    "t21_TVCSX7E": {
-      "name": "TradingView · TVC:SX7E",
-      "detail": "12/17 21:15 KST · TradingView 정규장 · 15분 완료 봉 · 12/16 동일 지수 정규장 종가 대비 · 비교값 264.23",
-      "url": "https://www.tradingview.com/symbols/TVC-SX7E/"
-    },
-    "t21_MEXCSP500USDTP": {
-      "name": "TradingView · MEXC:SP500USDT.P",
-      "detail": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · S&P 500 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 7054.9",
-      "url": "https://www.tradingview.com/symbols/MEXC-SP500USDT.P/"
-    },
-    "t21_MEXCNAS100USDTP": {
-      "name": "TradingView · MEXC:NAS100USDT.P",
-      "detail": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · Nasdaq-100 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 26725",
-      "url": "https://www.tradingview.com/symbols/MEXC-NAS100USDT.P/"
-    },
-    "t21_MEXCUS30USDTP": {
-      "name": "TradingView · MEXC:US30USDT.P",
-      "detail": "12/17 21:15 KST · MEXC · 체결 15분 완료 봉 · Dow Jones Industrial Average 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 48196.56",
-      "url": "https://www.tradingview.com/symbols/MEXC-US30USDT.P/"
-    },
-    "t21_TOOBITUS2000USDTP": {
-      "name": "TradingView · TOOBIT:US2000USDT.P",
-      "detail": "12/17 21:15 KST · Toobit · 체결 15분 완료 봉 · Russell 2000 지수 연계 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 2608.65",
-      "url": "https://www.tradingview.com/symbols/TOOBIT-US2000USDT.P/"
-    },
-    "t21_CME_MINIESH2027": {
-      "name": "TradingView · CME_MINI:ESH2027",
-      "detail": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉 · S&P 500 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 7118",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-ESH2027/"
-    },
-    "t21_CME_MININQH2027": {
-      "name": "TradingView · CME_MINI:NQH2027",
-      "detail": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉 · 나스닥100 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 27001.75",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/"
-    },
-    "t21_CBOT_MINIYMH2027": {
-      "name": "TradingView · CBOT_MINI:YMH2027",
-      "detail": "12/17 21:15 KST · CBOT Globex · 체결 15분 완료 봉 · 다우 산업평균 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 48592",
-      "url": "https://www.tradingview.com/symbols/CBOT_MINI-YMH2027/"
-    },
-    "t21_CME_MINIRTYH2027": {
-      "name": "TradingView · CME_MINI:RTYH2027",
-      "detail": "12/17 21:15 KST · CME Globex · 체결 15분 완료 봉 · Russell 2000 지수 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 2639.3",
-      "url": "https://www.tradingview.com/symbols/CME_MINI-RTYH2027/"
-    },
-    "t21_CBOEVIX": {
-      "name": "TradingView · CBOE:VIX",
-      "detail": "12/17 21:15 KST · Cboe 글로벌 산출 · 15분 완료 봉 · 12/16 동일 지수 정규 산출 종가 23.77 대비 · 비교값 23.77",
-      "url": "https://www.tradingview.com/symbols/CBOE-VIX/"
-    },
-    "t21_TVCUS10Y": {
-      "name": "TradingView · TVC:US10Y",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 4.939",
-      "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
-    },
-    "t21_CBOEVXF2027": {
-      "name": "TradingView · CBOE:VXF2027",
-      "detail": "12/17 21:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 22.06",
-      "url": "https://www.tradingview.com/symbols/CBOE-VXF2027/"
-    },
-    "t21_CBOEVXG2027": {
-      "name": "TradingView · CBOE:VXG2027",
-      "detail": "12/17 21:15 KST · CFE · 체결 15분 완료 봉 · VIX 선물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 22.33",
-      "url": "https://www.tradingview.com/symbols/CBOE-VXG2027/"
-    },
-    "t21_TVCDE10Y": {
-      "name": "TradingView · TVC:DE10Y",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 3.1431",
-      "url": "https://www.tradingview.com/symbols/TVC-DE10Y/"
-    },
-    "t21_EUREXFVSG2027": {
-      "name": "TradingView · EUREX:FVSG2027",
-      "detail": "12/17 21:15 KST · Eurex · 체결 15분 완료 봉 · 유로스톡스50 변동성 선물 2월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 20.95",
-      "url": "https://www.tradingview.com/symbols/EUREX-FVSG2027/"
-    },
-    "t21_TVCJP10Y": {
-      "name": "TradingView · TVC:JP10Y",
-      "detail": "12/17 20:45 KST · TradingView · 15분 완료 봉 · 마지막 확인 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 2.673",
-      "url": "https://www.tradingview.com/symbols/TVC-JP10Y/"
-    },
-    "t21_TVCDXY": {
-      "name": "TradingView · TVC:DXY",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 106.286",
-      "url": "https://www.tradingview.com/symbols/TVC-DXY/"
-    },
-    "t21_FXEURUSD": {
-      "name": "TradingView · FX:EURUSD",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 1.07005",
-      "url": "https://www.tradingview.com/symbols/FX-EURUSD/"
-    },
-    "t21_FXGBPUSD": {
-      "name": "TradingView · FX:GBPUSD",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 1.27819",
-      "url": "https://www.tradingview.com/symbols/FX-GBPUSD/"
-    },
-    "t21_FX_IDCUSDKRW": {
-      "name": "TradingView · FX_IDC:USDKRW",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 1345.73",
-      "url": "https://www.tradingview.com/symbols/FX_IDC-USDKRW/"
-    },
-    "t21_FXUSDJPY": {
-      "name": "TradingView · FX:USDJPY",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 161.932",
-      "url": "https://www.tradingview.com/symbols/FX-USDJPY/"
-    },
-    "t21_FXUSDCNH": {
-      "name": "TradingView · FX:USDCNH",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 6.71359",
-      "url": "https://www.tradingview.com/symbols/FX-USDCNH/"
-    },
-    "t21_FXAUDUSD": {
-      "name": "TradingView · FX:AUDUSD",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 0.64175",
-      "url": "https://www.tradingview.com/symbols/FX-AUDUSD/"
-    },
-    "t21_FXNZDUSD": {
-      "name": "TradingView · FX:NZDUSD",
-      "detail": "12/17 21:15 KST · TradingView · 15분 완료 봉 · 12/17 19:15 KST 동일 지표 완료 봉 대비 · 비교값 0.53187",
-      "url": "https://www.tradingview.com/symbols/FX-NZDUSD/"
-    },
-    "t21_NYMEXCLF2027": {
-      "name": "TradingView · NYMEX:CLF2027",
-      "detail": "12/17 21:15 KST · NYMEX · 체결 15분 완료 봉 · WTI 2027년 1월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 79.69",
-      "url": "https://www.tradingview.com/symbols/NYMEX-CLF2027/"
-    },
-    "t21_COMEXGCG2027": {
-      "name": "TradingView · COMEX:GCG2027",
-      "detail": "12/17 21:15 KST · COMEX · 체결 15분 완료 봉 · 금 2027년 2월물 · 12/17 19:15 KST 동일 계약 완료 봉 대비 · 비교값 3701.7",
-      "url": "https://www.tradingview.com/symbols/COMEX-GCG2027/"
-    },
-    "boe_dec21": {
-      "name": "영란은행 · 12월 통화정책 결정",
-      "detail": "12/17 21:00 KST · 5대 4로 기준금리 4% 동결",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
-    },
-    "us_reut21": {
-      "name": "Reuters · 미국 프리마켓 원보도",
-      "detail": "12/17 19:19 KST · 개장 전 반도체주 반등과 Micron 실적 일정",
-      "url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/"
-    },
-    "bin21": {
-      "name": "Binance · BTCUSDT 무기한 체결 봉",
-      "detail": "12/17 19:15·21:15 KST 종료 15분 체결 종가",
-      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=15m&startTime=1797501600000&endTime=1797509699999&limit=10"
+    "ecb_rate23": {
+      "name": "ECB · 공식 정책금리 이력",
+      "detail": "12/23 적용 예금금리 2.75%, 직전 2.50%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
     }
   }
 }
