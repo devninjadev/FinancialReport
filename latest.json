@@ -1,35 +1,35 @@
 {
   "meta": {
-    "asOf": "2026-12-19T09:15:00+09:00",
+    "asOf": "2026-12-19T11:11:00+09:00",
     "session": "closed",
     "sessionLabel": "주말 · 토큰화 무기한 선물",
-    "headline": "주말 지수 연계 무기한 거래 지속",
+    "headline": "주말 지수 연계 계약 거래 지속",
     "lead": ""
   },
   "signals": [
     {
       "name": "닛케이225 연계 무기한",
-      "value": "377.88 USDT",
-      "delta": "−0.04%",
-      "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉"
+      "value": "377.91 USDT",
+      "delta": "+0.01%",
+      "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉"
     },
     {
       "name": "EWY 한국 MSCI ETF 무기한",
-      "value": "125.86 USDT",
-      "delta": "+0.14%",
-      "time": "12/19 09:15 KST · BYBIT · 체결 15분 완료 봉"
+      "value": "126.28 USDT",
+      "delta": "+0.33%",
+      "time": "12/19 11:00 KST · BYBIT · 체결 15분 완료 봉"
     },
     {
       "name": "FTSE 100 연계 무기한",
-      "value": "13,716.75 USDT",
-      "delta": "+0.86%",
-      "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉"
+      "value": "13,655.71 USDT",
+      "delta": "−0.45%",
+      "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉"
     },
     {
       "name": "나스닥100 연계 무기한",
-      "value": "27,793.00 USDT",
-      "delta": "+0.07%",
-      "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉"
+      "value": "27,909.00 USDT",
+      "delta": "+0.40%",
+      "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉"
     }
   ],
   "risk": [
@@ -195,52 +195,57 @@
         "t0919_TOOBITJPN225USDTP",
         "t0919_BYBITEWYUSDTP",
         "t0919_TOOBITTW88USDTP",
-        "t0919_TOOBITAUS200USDTP"
+        "t0919_TOOBITAUS200USDTP",
+        "t1119w_TOOBITHK50USDTP",
+        "t1119w_TOOBITJPN225USDTP",
+        "t1119w_BYBITEWYUSDTP",
+        "t1119w_TOOBITTW88USDTP",
+        "t1119w_TOOBITAUS200USDTP"
       ],
       "quotes": [
         {
           "name": "항셍지수 연계 무기한",
           "symbol": "TOOBIT:HK50USDT.P",
-          "value": "2,825.47 USDT",
-          "delta": "+0.01%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Hang Seng Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "2,825.46 USDT",
+          "delta": "+0.00%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Hang Seng Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "닛케이225 연계 무기한",
           "symbol": "TOOBIT:JPN225USDT.P",
-          "value": "377.88 USDT",
-          "delta": "−0.04%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Nikkei 225 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "377.91 USDT",
+          "delta": "+0.01%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Nikkei 225 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "EWY 한국 MSCI ETF 무기한",
           "symbol": "BYBIT:EWYUSDT.P",
-          "value": "125.86 USDT",
-          "delta": "+0.14%",
-          "time": "12/19 09:15 KST · BYBIT · 체결 15분 완료 봉",
-          "basis": "iShares MSCI South Korea ETF 기초 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "126.28 USDT",
+          "delta": "+0.33%",
+          "time": "12/19 11:00 KST · BYBIT · 체결 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF 기초 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "대만 가권 연계 무기한",
           "symbol": "TOOBIT:TW88USDT.P",
-          "value": "3,194.50 USDT",
-          "delta": "−0.00%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Taiwan Weighted Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "3,194.53 USDT",
+          "delta": "0.00%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Taiwan Weighted Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "ASX 200 연계 무기한",
           "symbol": "TOOBIT:AUS200USDT.P",
-          "value": "5,709.11 USDT",
+          "value": "5,709.08 USDT",
           "delta": "−0.00%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "ASX 200 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "ASX 200 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
@@ -405,16 +410,17 @@
         "t0519_EUREXFXXPH2027",
         "t0519_EUREXFESXH2027",
         "t0519_EUREXFDAXH2027",
-        "t0919_TOOBITUK100USDTP"
+        "t0919_TOOBITUK100USDTP",
+        "t1119w_TOOBITUK100USDTP"
       ],
       "quotes": [
         {
           "name": "FTSE 100 연계 무기한",
           "symbol": "TOOBIT:UK100USDT.P",
-          "value": "13,716.75 USDT",
-          "delta": "+0.86%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "FTSE 100 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "13,655.71 USDT",
+          "delta": "−0.45%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "FTSE 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
@@ -537,44 +543,48 @@
         "t0919_MEXCSP500USDTP",
         "t0919_MEXCNAS100USDTP",
         "t0919_MEXCUS30USDTP",
-        "t0919_TOOBITUS2000USDTP"
+        "t0919_TOOBITUS2000USDTP",
+        "t1119w_MEXCSP500USDTP",
+        "t1119w_MEXCNAS100USDTP",
+        "t1119w_MEXCUS30USDTP",
+        "t1119w_TOOBITUS2000USDTP"
       ],
       "quotes": [
         {
           "name": "S&P 500 연계 무기한",
           "symbol": "MEXC:SP500USDT.P",
-          "basis": "S&P 500 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "S&P 500 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "7,307.40 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.10%"
+          "value": "7,325.20 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "+0.25%"
         },
         {
           "name": "나스닥100 연계 무기한",
           "symbol": "MEXC:NAS100USDT.P",
-          "basis": "Nasdaq 100 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Nasdaq 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "27,793.00 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.07%"
+          "value": "27,909.00 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "+0.40%"
         },
         {
           "name": "다우30 연계 무기한",
           "symbol": "MEXC:US30USDT.P",
-          "basis": "Dow Jones Industrial Average 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Dow Jones Industrial Average 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "49,608.78 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.00%"
+          "value": "49,622.39 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "−0.00%"
         },
         {
           "name": "러셀2000 연계 무기한",
           "symbol": "TOOBIT:US2000USDT.P",
-          "basis": "Russell 2000 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Russell 2000 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "2,679.06 USDT",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "delta": "+0.00%"
+          "value": "2,678.95 USDT",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "delta": "−0.00%"
         }
       ]
     }
@@ -861,52 +871,62 @@
         "t0919_MEXCUS30USDTP",
         "t0919_TOOBITUS2000USDTP",
         "t0919_USIADD",
-        "t0919_USIADDQ"
+        "t0919_USIADDQ",
+        "t1119w_TOOBITHK50USDTP",
+        "t1119w_TOOBITJPN225USDTP",
+        "t1119w_BYBITEWYUSDTP",
+        "t1119w_TOOBITTW88USDTP",
+        "t1119w_TOOBITAUS200USDTP",
+        "t1119w_TOOBITUK100USDTP",
+        "t1119w_MEXCSP500USDTP",
+        "t1119w_MEXCNAS100USDTP",
+        "t1119w_MEXCUS30USDTP",
+        "t1119w_TOOBITUS2000USDTP"
       ],
       "quotes": [
         {
           "name": "항셍지수 연계 무기한",
           "symbol": "TOOBIT:HK50USDT.P",
-          "value": "2,825.47 USDT",
-          "delta": "+0.01%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Hang Seng Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "2,825.46 USDT",
+          "delta": "+0.00%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Hang Seng Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "닛케이225 연계 무기한",
           "symbol": "TOOBIT:JPN225USDT.P",
-          "value": "377.88 USDT",
-          "delta": "−0.04%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Nikkei 225 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "377.91 USDT",
+          "delta": "+0.01%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Nikkei 225 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "EWY 한국 MSCI ETF 무기한",
           "symbol": "BYBIT:EWYUSDT.P",
-          "value": "125.86 USDT",
-          "delta": "+0.14%",
-          "time": "12/19 09:15 KST · BYBIT · 체결 15분 완료 봉",
-          "basis": "iShares MSCI South Korea ETF 기초 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "126.28 USDT",
+          "delta": "+0.33%",
+          "time": "12/19 11:00 KST · BYBIT · 체결 15분 완료 봉",
+          "basis": "iShares MSCI South Korea ETF 기초 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "대만 가권 연계 무기한",
           "symbol": "TOOBIT:TW88USDT.P",
-          "value": "3,194.50 USDT",
-          "delta": "−0.00%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "Taiwan Weighted Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "3,194.53 USDT",
+          "delta": "0.00%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "Taiwan Weighted Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
           "name": "ASX 200 연계 무기한",
           "symbol": "TOOBIT:AUS200USDT.P",
-          "value": "5,709.11 USDT",
+          "value": "5,709.08 USDT",
           "delta": "−0.00%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "ASX 200 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "ASX 200 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
@@ -993,10 +1013,10 @@
         {
           "name": "FTSE 100 연계 무기한",
           "symbol": "TOOBIT:UK100USDT.P",
-          "value": "13,716.75 USDT",
-          "delta": "+0.86%",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "basis": "FTSE 100 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "13,655.71 USDT",
+          "delta": "−0.45%",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "basis": "FTSE 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         },
         {
@@ -1047,38 +1067,38 @@
         {
           "name": "S&P 500 연계 무기한",
           "symbol": "MEXC:SP500USDT.P",
-          "basis": "S&P 500 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "S&P 500 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "7,307.40 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.10%"
+          "value": "7,325.20 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "+0.25%"
         },
         {
           "name": "나스닥100 연계 무기한",
           "symbol": "MEXC:NAS100USDT.P",
-          "basis": "Nasdaq 100 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Nasdaq 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "27,793.00 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.07%"
+          "value": "27,909.00 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "+0.40%"
         },
         {
           "name": "다우30 연계 무기한",
           "symbol": "MEXC:US30USDT.P",
-          "basis": "Dow Jones Industrial Average 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Dow Jones Industrial Average 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "49,608.78 USDT",
-          "time": "12/19 09:15 KST · MEXC · 체결 15분 완료 봉",
-          "delta": "+0.00%"
+          "value": "49,622.39 USDT",
+          "time": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉",
+          "delta": "−0.00%"
         },
         {
           "name": "러셀2000 연계 무기한",
           "symbol": "TOOBIT:US2000USDT.P",
-          "basis": "Russell 2000 Index 연계 · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "basis": "Russell 2000 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual",
-          "value": "2,679.06 USDT",
-          "time": "12/19 09:15 KST · TOOBIT · 체결 15분 완료 봉",
-          "delta": "+0.00%"
+          "value": "2,678.95 USDT",
+          "time": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉",
+          "delta": "−0.00%"
         },
         {
           "name": "S&P 500",
@@ -1583,35 +1603,36 @@
         "t01new_BINANCEBTCUSDTP",
         "t0319_BINANCEBTCUSDTP",
         "t0519_BINANCEBTCUSDTP",
-        "t0919_BINANCEBTCUSDTP"
+        "t0919_BINANCEBTCUSDTP",
+        "t1119w_BINANCEBTCUSDTP"
       ],
       "quotes": [
         {
           "name": "BTC 무기한",
           "symbol": "BINANCE:BTCUSDT.P",
-          "value": "45,807.90 USDT",
-          "delta": "−0.27%",
-          "time": "12/19 09:15 KST · BINANCE · 체결 15분 완료 봉",
-          "basis": "BTC/USDT · 12/19 07:15 KST 동일 계약 완료 봉 대비",
+          "value": "47,002.00 USDT",
+          "delta": "+2.81%",
+          "time": "12/19 11:00 KST · BINANCE · 체결 15분 완료 봉",
+          "basis": "BTC/USDT · 12/19 09:00 KST 동일 계약 완료 봉 대비",
           "kind": "perpetual"
         }
       ]
     }
   ],
   "outlook": {
-    "title": "현물 위험 완화 판단 유지",
-    "lead": "직전 미국 정규장 마감에서 상승 종목이 우세했고 변동성이 낮아졌습니다. 다음 정규장에 상승 참여가 급감하면서 VIX가 반등하거나 회사채 스프레드가 다시 벌어지면 위험 판단을 높입니다.",
+    "title": "직전 현물 위험 완화 판단 유지",
+    "lead": "미국 금요일 마감의 상승 참여와 낮아진 변동성에 비춰 주식시장 전반의 긴장은 완화됐습니다. 다음 정규장에서 상승·하락 종목의 격차가 음수로 돌아서고 VIX 또는 회사채 스프레드가 상승하면 위험 판단을 높입니다.",
     "focus": [],
     "watch": [
       {
         "label": "주말",
         "title": "지수 연계 무기한 선물",
-        "description": "같은 계약의 거래량과 완료 봉 가격을 확인"
+        "description": "동일 계약의 체결량과 완료 봉 가격 추적"
       },
       {
         "label": "다음 정규장",
-        "title": "시장 폭과 신용",
-        "description": "금요일 반등 이후의 확산 및 신용 스프레드 변화 확인"
+        "title": "현물 시장 폭과 신용",
+        "description": "상승 참여 지속 여부와 하이일드 OAS 재확대 여부 확인"
       }
     ]
   },
@@ -4184,6 +4205,61 @@
     "t0919_BINANCEBTCUSDTP": {
       "name": "TradingView · BINANCE:BTCUSDT.P",
       "detail": "12/19 09:15 KST · BINANCE · 체결 15분 완료 봉 · 45,807.90 USDT · BTC/USDT · 12/19 07:15 KST 동일 계약 완료 봉 대비 · 거래량 1680.161",
+      "url": "https://www.tradingview.com/symbols/BINANCE-BTCUSDT.P/"
+    },
+    "t1119w_TOOBITHK50USDTP": {
+      "name": "TradingView · TOOBIT:HK50USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 2,825.46 USDT · Hang Seng Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 0.094",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-HK50USDT.P/"
+    },
+    "t1119w_TOOBITJPN225USDTP": {
+      "name": "TradingView · TOOBIT:JPN225USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 377.91 USDT · Nikkei 225 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 1.02",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-JPN225USDT.P/"
+    },
+    "t1119w_BYBITEWYUSDTP": {
+      "name": "TradingView · BYBIT:EWYUSDT.P",
+      "detail": "12/19 11:00 KST · BYBIT · 체결 15분 완료 봉 · 126.28 USDT · iShares MSCI South Korea ETF 기초 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 76.12",
+      "url": "https://www.tradingview.com/symbols/BYBIT-EWYUSDT.P/"
+    },
+    "t1119w_TOOBITTW88USDTP": {
+      "name": "TradingView · TOOBIT:TW88USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 3,194.53 USDT · Taiwan Weighted Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 0.089",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-TW88USDT.P/"
+    },
+    "t1119w_TOOBITAUS200USDTP": {
+      "name": "TradingView · TOOBIT:AUS200USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 5,709.08 USDT · ASX 200 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 0.061",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-AUS200USDT.P/"
+    },
+    "t1119w_TOOBITUK100USDTP": {
+      "name": "TradingView · TOOBIT:UK100USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 13,655.71 USDT · FTSE 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 0.0112",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-UK100USDT.P/"
+    },
+    "t1119w_MEXCSP500USDTP": {
+      "name": "TradingView · MEXC:SP500USDT.P",
+      "detail": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉 · 7,325.20 USDT · S&P 500 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 5889",
+      "url": "https://www.tradingview.com/symbols/MEXC-SP500USDT.P/"
+    },
+    "t1119w_MEXCNAS100USDTP": {
+      "name": "TradingView · MEXC:NAS100USDT.P",
+      "detail": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉 · 27,909.00 USDT · Nasdaq 100 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 19668",
+      "url": "https://www.tradingview.com/symbols/MEXC-NAS100USDT.P/"
+    },
+    "t1119w_MEXCUS30USDTP": {
+      "name": "TradingView · MEXC:US30USDT.P",
+      "detail": "12/19 11:00 KST · MEXC · 체결 15분 완료 봉 · 49,622.39 USDT · Dow Jones Industrial Average 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 2206",
+      "url": "https://www.tradingview.com/symbols/MEXC-US30USDT.P/"
+    },
+    "t1119w_TOOBITUS2000USDTP": {
+      "name": "TradingView · TOOBIT:US2000USDT.P",
+      "detail": "12/19 11:00 KST · TOOBIT · 체결 15분 완료 봉 · 2,678.95 USDT · Russell 2000 Index 연계 · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 0.074",
+      "url": "https://www.tradingview.com/symbols/TOOBIT-US2000USDT.P/"
+    },
+    "t1119w_BINANCEBTCUSDTP": {
+      "name": "TradingView · BINANCE:BTCUSDT.P",
+      "detail": "12/19 11:00 KST · BINANCE · 체결 15분 완료 봉 · 47,002.00 USDT · BTC/USDT · 12/19 09:00 KST 동일 계약 완료 봉 대비 · 거래량 4302.253",
       "url": "https://www.tradingview.com/symbols/BINANCE-BTCUSDT.P/"
     }
   }
